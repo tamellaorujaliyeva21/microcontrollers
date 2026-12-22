@@ -73,16 +73,19 @@ typedef struct {                            /* one slot of the catch-up buffer *
 
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
-#define N_READINGS       20u     /* Lab 7b: 20 trials per setting. Lab 7c: use e.g. 120 (max 256) */
-#define SEND_PERIOD_MS   3000u   /* Lab 7c: 1000u is a good rate for the tin test */
+#define N_READINGS       180u     /* Lab 7b: 20 trials per setting. Lab 7c: use e.g. 120 (max 256) */
+#define SEND_PERIOD_MS   1000u   /* Lab 7c: 1000u is a good rate for the tin test */
 #define START_DELAY_MS   2000u   /* let the ESP32 boards boot and connect */
-#define RXQ_LEN          8u
+#define RXQ_LEN          16u
 #define SEQ_START        0u      /* try 65530u to watch the sequence number wrap */
 #define NBUF             64u     /* must divide 65536 (Act 9 oral) */
-#define ACK_PERIOD_MS    1000u   /* how often the STM32 says what it has */
+#define ACK_PERIOD_MS    500u   /* how often the STM32 says what it has */
 #define RESEND_GRACE_MS  1500u   /* do not resend what is probably still in flight */
-#define SUMMARY_WAIT_MS  3000u   /* Lab 7c: use 8000u so late resends can still arrive */
-#define RT_TEST          1u      /* 1 = after the latency run, time the reverse path */
+#define SUMMARY_WAIT_MS  8000u   /* Lab 7c: use 8000u so late resends can still arrive */
+#define RESEND_GAP_MS    60u     /* pause between two resends: 2 connection intervals at 30 ms */
+#define LATE_US          (RESEND_GRACE_MS * 1000u)  /* dt above this = a catch-up reading, not a live one */
+#define CATCHUP_ENABLE   1u      /* Point 2: 0 = no catch-up, lost readings stay lost. Point 3: 1 = catch-up ON */
+#define RT_TEST          0u      /* 1 = after the latency run, time the reverse path */
 #define RT_TRIALS        20u
 #define RT_PERIOD_MS     2000u
 /* USER CODE END PD */
@@ -105,6 +108,7 @@ static uint8_t   rx6_byte, rx1_byte;        /* one-byte interrupt receive */
 static rx_item_t rxq[RXQ_LEN];
 static volatile uint8_t q_head, q_tail;
 static volatile uint32_t rx6_bytes, rx6_frames, rx6_errs;   /* debug counters */
+static uint16_t  exp_seq = SEQ_START;
 
 /* set in the interrupts, used in the main loop */
 static volatile uint8_t  ack_flag;          /* an ack came over the air via board A */
@@ -126,7 +130,11 @@ static uint16_t  next_seq = SEQ_START;
 static uint16_t  rx_upto  = (uint16_t)(SEQ_START - 1u);   /* highest seq received with no gaps before it */
 static uint8_t   got[256];                                 /* arrived out of order, waiting for a gap to fill */
 static uint32_t  last_ack_ms;
-
+static uint16_t  rs_next;                                  /* resend cursor */
+static uint8_t   rs_active;
+static uint32_t  rs_last_ms;
+static uint16_t  n_resent, n_late, n_lat;                  /* resends sent / late arrivals / live latencies */
+static uint32_t  late_max;                                 /* longest delay of a catch-up reading, us */
 /* reverse path test */
 static uint16_t  rt_sent, rt_got;
 static uint32_t  rt_t0[RT_TRIALS], rt_dt[RT_TRIALS], rt_last_ms;
@@ -259,18 +267,50 @@ static void resend(entry_t *e)
 }
 
 /* the acknowledgement arrived over the air: resend everything after 'upto' */
+//static void on_ack(uint16_t upto)
+//{
+//	(void)upto;
+//	return;
+//
+//    uint32_t now = HAL_GetTick();
+//    for (uint16_t s = (uint16_t)(upto + 1u); newer(next_seq, s); s++) {
+//        if ((uint16_t)(next_seq - s) > NBUF) continue;           /* overwritten: gone for good */
+//        entry_t *e = &buf[s % NBUF];
+//        if (now - e->t_ms < RESEND_GRACE_MS) continue;           /* probably still in flight */
+//        resend(e);
+//        e->t_ms = now;
+//    }
+//}
+
 static void on_ack(uint16_t upto)
 {
-    uint32_t now = HAL_GetTick();
-    for (uint16_t s = (uint16_t)(upto + 1u); newer(next_seq, s); s++) {
+#if CATCHUP_ENABLE
+    rs_next   = (uint16_t)(upto + 1u);   /* walk from the first seq after the ack */
+    rs_active = 1;                       /* resend_pump() sends them, one per RESEND_GAP_MS */
+#else
+    (void)upto;
+#endif
+}
+/* called from the main loop: at most ONE resend every RESEND_GAP_MS, so board A's notify queue never overflows */
+static void resend_pump(uint32_t now)
+{
+    if (!rs_active || (now - rs_last_ms) < RESEND_GAP_MS) return;
+    while (newer(next_seq, rs_next)) {
+        uint16_t s = rs_next++;
         if ((uint16_t)(next_seq - s) > NBUF) continue;           /* overwritten: gone for good */
+        uint16_t k = (uint16_t)(s - SEQ_START);
+        if (k < n_sent && seen[k]) continue;                     /* already received (live, after the gap) */
         entry_t *e = &buf[s % NBUF];
         if (now - e->t_ms < RESEND_GRACE_MS) continue;           /* probably still in flight */
         resend(e);
         e->t_ms = now;
+        rs_last_ms = now;
+        n_resent++;
+        console("[%lu ms] < resend seq=%u\r\n", (unsigned long)now, (unsigned)s);
+        return;
     }
+    rs_active = 0;                                               /* nothing (more) to resend */
 }
-
 /* receive side: remember seq s and move rx_upto over every gap that is now filled */
 static void rx_mark(uint16_t s)
 {
@@ -371,6 +411,7 @@ int main(void)
     HAL_UART_Receive_IT(&huart1, &rx1_byte, 1);     /* NEW: listen to board A (the ack) */
     console("\r\nLab 7 host ready: %u readings, one every %u ms\r\n",
             N_READINGS, SEND_PERIOD_MS);
+    console("catch-up %s\r\n", CATCHUP_ENABLE ? "ON" : "OFF");
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -411,15 +452,34 @@ int main(void)
 	        if (seen[k]) continue;                               /* duplicate (a resend we already had) */
 	        seen[k] = 1;
 
+//	        uint32_t dt = it.t_rx - t_sent[k];                   /* Stop: wraps safely */
+//	        if (n_recv < N_READINGS) latency[n_recv] = dt;
+//	        n_recv++;
+//
+//	        int t = it.r.temp_x100;
+//	        console("> seq=%u t=%s%d.%02d dt=%lu.%03lu ms rssi=%d dBm\r\n",
+//	                s, (t < 0) ? "-" : "", abs(t) / 100, abs(t) % 100,
+//	                (unsigned long)(dt / 1000u), (unsigned long)(dt % 1000u),
+//	                it.r.rssi);
 	        uint32_t dt = it.t_rx - t_sent[k];                   /* Stop: wraps safely */
-	        if (n_recv < N_READINGS) latency[n_recv] = dt;
+	        if (dt > LATE_US) {                                  /* catch-up reading */
+	            n_late++;
+	            if (dt > late_max) late_max = dt;
+	        } else if (n_lat < N_READINGS) {
+	            latency[n_lat++] = dt;                           /* live reading */
+	        }
 	        n_recv++;
 
+	        if (newer(s, exp_seq))
+	            console("[%lu ms] GAP: seq %u..%u missing (%u readings)\r\n", (unsigned long)HAL_GetTick(),
+	                    (unsigned)exp_seq, (unsigned)(uint16_t)(s - 1u), (unsigned)(uint16_t)(s - exp_seq));
+	        if (!newer(exp_seq, s)) exp_seq = (uint16_t)(s + 1u);
+
 	        int t = it.r.temp_x100;
-	        console("> seq=%u t=%s%d.%02d dt=%lu.%03lu ms rssi=%d dBm\r\n",
+	        console("> seq=%u t=%s%d.%02d dt=%lu.%03lu ms rssi=%d dBm%s\r\n",
 	                s, (t < 0) ? "-" : "", abs(t) / 100, abs(t) % 100,
 	                (unsigned long)(dt / 1000u), (unsigned long)(dt % 1000u),
-	                it.r.rssi);
+	                it.r.rssi, (dt > LATE_US) ? " LATE" : "");
 	    }
 
 	    /* ---- 3. acknowledgement: tell board B what we have (B writes it to A over the air) ---- */
@@ -429,10 +489,14 @@ int main(void)
 	    }
 
 	    /* ---- 4. the same number came back over the air from board A: resend what is missing ---- */
+
 	    if (ack_flag) {
 	        ack_flag = 0;
 	        on_ack(ack_upto_rx);
 	    }
+		#if CATCHUP_ENABLE
+	    		resend_pump(now_ms);
+		#endif
 
 	    /* ---- 5. summary after the last reading has had time to arrive ---- */
 	    if (!summary_done && n_sent == N_READINGS && (now_ms - last_send_ms) > SUMMARY_WAIT_MS) {
@@ -450,16 +514,33 @@ int main(void)
 	                if (!seen[i]) console(" %u", (unsigned)(SEQ_START + i));
 	            console("\r\n");
 	        }
-	        if (n_recv) {
-	            sort_u32(latency, n_recv);
-	            uint32_t med = (n_recv & 1u) ? latency[n_recv / 2]
-	                         : (latency[n_recv / 2 - 1] + latency[n_recv / 2]) / 2u;
+//	        if (n_recv) {
+//	            sort_u32(latency, n_recv);
+//	            uint32_t med = (n_recv & 1u) ? latency[n_recv / 2]
+//	                         : (latency[n_recv / 2 - 1] + latency[n_recv / 2]) / 2u;
+//	            uint32_t mn  = latency[0];
+//	            uint32_t mx  = latency[n_recv - 1];
+//	            uint32_t p90 = latency[(n_recv * 9u + 9u) / 10u - 1u];   /* nearest-rank 90th percentile */
+//	            uint64_t sum = 0;
+//	            for (uint16_t i = 0; i < n_recv; i++) sum += latency[i];
+//	            uint32_t mean = (uint32_t)(sum / n_recv);
+//
+//	            console("min    = %lu.%03lu ms\r\n", (unsigned long)(mn   / 1000u), (unsigned long)(mn   % 1000u));
+//	            console("median = %lu.%03lu ms\r\n", (unsigned long)(med  / 1000u), (unsigned long)(med  % 1000u));
+//	            console("mean   = %lu.%03lu ms\r\n", (unsigned long)(mean / 1000u), (unsigned long)(mean % 1000u));
+//	            console("p90    = %lu.%03lu ms\r\n", (unsigned long)(p90  / 1000u), (unsigned long)(p90  % 1000u));
+//	            console("slowest= %lu.%03lu ms\r\n", (unsigned long)(mx   / 1000u), (unsigned long)(mx   % 1000u));
+//	        }
+	        if (n_lat) {
+	            sort_u32(latency, n_lat);
+	            uint32_t med = (n_lat & 1u) ? latency[n_lat / 2]
+	                         : (latency[n_lat / 2 - 1] + latency[n_lat / 2]) / 2u;
 	            uint32_t mn  = latency[0];
-	            uint32_t mx  = latency[n_recv - 1];
-	            uint32_t p90 = latency[(n_recv * 9u + 9u) / 10u - 1u];   /* nearest-rank 90th percentile */
+	            uint32_t mx  = latency[n_lat - 1];
+	            uint32_t p90 = latency[(n_lat * 9u + 9u) / 10u - 1u];   /* nearest-rank 90th percentile */
 	            uint64_t sum = 0;
-	            for (uint16_t i = 0; i < n_recv; i++) sum += latency[i];
-	            uint32_t mean = (uint32_t)(sum / n_recv);
+	            for (uint16_t i = 0; i < n_lat; i++) sum += latency[i];
+	            uint32_t mean = (uint32_t)(sum / n_lat);
 
 	            console("min    = %lu.%03lu ms\r\n", (unsigned long)(mn   / 1000u), (unsigned long)(mn   % 1000u));
 	            console("median = %lu.%03lu ms\r\n", (unsigned long)(med  / 1000u), (unsigned long)(med  % 1000u));
@@ -467,6 +548,8 @@ int main(void)
 	            console("p90    = %lu.%03lu ms\r\n", (unsigned long)(p90  / 1000u), (unsigned long)(p90  % 1000u));
 	            console("slowest= %lu.%03lu ms\r\n", (unsigned long)(mx   / 1000u), (unsigned long)(mx   % 1000u));
 	        }
+	        console("resent=%u late=%u late_max=%lu.%03lu ms\r\n", n_resent, n_late,
+	                (unsigned long)(late_max / 1000u), (unsigned long)(late_max % 1000u));
 	        if (RT_TEST) console("reverse-path test starts: %u writes, one every %u ms\r\n", RT_TRIALS, RT_PERIOD_MS);
 	    }
 
