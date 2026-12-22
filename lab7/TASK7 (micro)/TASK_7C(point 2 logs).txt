@@ -1,0 +1,145 @@
+18:23:00.947 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:23:02.913 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:23:04.942 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:23:18.226 -> A: starting (Lab 7C node). Type y = silent blackout (tin-like), x = clean blackout
+18:23:18.505 -> A: advertising ADV_IND as NODE-07, GATT table ready
+18:23:18.643 -> A: CONNECTED at 1944 ms
+18:23:18.676 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:23:20.691 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:23:22.702 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:23:24.668 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:23:26.700 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:23:28.667 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:23:30.690 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:23:32.688 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:23:34.688 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:23:36.713 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:23:38.710 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:23:40.701 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:23:53.223 -> A: starting (Lab 7C node). Type y = silent blackout (tin-like), x = clean blackout
+18:23:53.442 -> A: advertising ADV_IND as NODE-07, GATT table ready
+18:23:53.622 -> A: CONNECTED at 1919 ms
+18:23:53.706 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:23:55.698 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:23:57.714 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:23:59.694 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:01.690 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:03.702 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:05.700 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:07.693 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:09.705 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:11.703 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:13.697 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:15.706 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:28.506 -> A: starting (Lab 7C node). Type y = silent blackout (tin-like), x = clean blackout
+18:24:28.726 -> A: advertising ADV_IND as NODE-07, GATT table ready
+18:24:28.978 -> A: alive | connected=0 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:29.021 -> A: CONNECTED at 2037 ms
+18:24:30.953 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:32.997 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:34.993 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:36.970 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:36.970 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:38.953 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:40.982 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:42.983 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:44.982 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:46.953 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:48.992 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:50.952 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:52.987 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:54.992 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:56.978 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:24:58.965 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:25:00.985 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+18:25:02.983 -> A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+
+
+
+------------------------------------- BOARD B --------------------------------------------------------------------
+
+18:23:03.632 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:05.593 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:07.617 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:09.619 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:10.261 -> B: DISCONNECTED at 1615252 ms, reason=520
+18:23:10.261 -> B: link lost
+18:23:10.261 -> B: [1615252 ms] state -> BACKOFF
+18:23:11.245 -> B: [1616254 ms] state -> SCAN
+18:23:11.593 -> B alive: state=SCAN forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:13.635 -> B alive: state=SCAN forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:15.593 -> B alive: state=SCAN forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:17.598 -> B alive: state=SCAN forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:18.505 -> B: found NODE-07 at 90:70:69:34:b5:55
+18:23:18.505 -> B: [1623479 ms] state -> CONNECTING
+18:23:18.505 -> B: REQUEST  interval=30.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 60.0 ms -> LEGAL
+18:23:18.643 -> B: CONNECTED at 1623652 ms
+18:23:18.643 -> B: [1623653 ms] state -> DISCOVERING
+18:23:19.142 -> B: [1624132 ms] state -> SUBSCRIBING
+18:23:19.377 -> B: GRANTED  interval=30.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 60.0 ms -> LEGAL
+18:23:19.377 -> B: [1624372 ms] state -> STREAMING
+18:23:19.592 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:21.626 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:23.593 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:25.635 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:27.636 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:29.630 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:31.592 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:33.627 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:35.623 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:37.593 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:39.630 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:41.592 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:43.592 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:45.621 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:53.622 -> B: [1658632 ms] state -> DISCOVERING
+18:23:53.622 -> B alive: state=DISCOVERING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:54.101 -> B: [1659112 ms] state -> SUBSCRIBING
+18:23:54.360 -> B: GRANTED  interval=30.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 60.0 ms -> LEGAL
+18:23:54.360 -> B: [1659352 ms] state -> STREAMING
+18:23:55.651 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:57.622 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:23:59.647 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:01.623 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:03.655 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:05.652 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:07.622 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:09.622 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:11.656 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:13.651 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:15.660 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:17.621 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:19.622 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:20.667 -> B: DISCONNECTED at 1685662 ms, reason=520
+18:24:20.667 -> B: link lost
+18:24:20.667 -> B: [1685662 ms] state -> BACKOFF
+18:24:21.622 -> B alive: state=BACKOFF forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:21.663 -> B: [1686664 ms] state -> SCAN
+18:24:23.622 -> B alive: state=SCAN forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:25.655 -> B alive: state=SCAN forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:27.641 -> B alive: state=SCAN forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:28.774 -> B: found NODE-07 at 90:70:69:34:b5:55
+18:24:28.774 -> B: [1693743 ms] state -> CONNECTING
+18:24:28.774 -> B: REQUEST  interval=30.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 60.0 ms -> LEGAL
+18:24:29.021 -> B: CONNECTED at 1694032 ms
+18:24:29.021 -> B: [1694032 ms] state -> DISCOVERING
+18:24:29.528 -> B: [1694512 ms] state -> SUBSCRIBING
+18:24:29.760 -> B: GRANTED  interval=30.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 60.0 ms -> LEGAL
+18:24:29.760 -> B: [1694752 ms] state -> STREAMING
+18:24:29.760 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:31.782 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:33.777 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:35.772 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:37.741 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:39.741 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:41.778 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:43.740 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:45.763 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:47.786 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:49.758 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:51.779 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:53.746 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:55.760 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:57.779 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:24:59.783 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0
+18:25:01.762 -> B alive: state=STREAMING forwarded=118 echoes=20 | STM32 uart: bytes=1638 ok=273 crc fail=0

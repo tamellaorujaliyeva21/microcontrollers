@@ -1,0 +1,867 @@
+-------------- 15 ms ------------------------------------------------------------------------
+
+
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B: REQUEST  interval=15.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 30.0 ms -> LEGAL
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B: GRANTED  interval=15.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 30.0 ms -> LEGAL
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=527 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=567 ok=81 crc fail=1
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=567 ok=81 crc fail=1
+B: received seq=0  t=21.37 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: REQUEST  interval=15.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 30.0 ms -> LEGAL
+B alive: state=STREAMING forwarded=21 echoes=20 | STM32 uart: bytes=579 ok=83 crc fail=1
+B: GRANTED  interval=15.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 30.0 ms -> LEGAL
+B: received seq=1  t=21.38 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=22 echoes=20 | STM32 uart: bytes=591 ok=85 crc fail=1
+B alive: state=STREAMING forwarded=22 echoes=20 | STM32 uart: bytes=603 ok=87 crc fail=1
+B: received seq=2  t=21.39 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=23 echoes=20 | STM32 uart: bytes=615 ok=89 crc fail=1
+B: received seq=3  t=21.40 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=24 echoes=20 | STM32 uart: bytes=627 ok=91 crc fail=1
+B alive: state=STREAMING forwarded=24 echoes=20 | STM32 uart: bytes=639 ok=93 crc fail=1
+B: received seq=4  t=21.41 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=25 echoes=20 | STM32 uart: bytes=651 ok=95 crc fail=1
+B: received seq=5  t=21.42 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=26 echoes=20 | STM32 uart: bytes=663 ok=97 crc fail=1
+B alive: state=STREAMING forwarded=26 echoes=20 | STM32 uart: bytes=675 ok=99 crc fail=1
+B: received seq=6  t=21.43 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=27 echoes=20 | STM32 uart: bytes=687 ok=101 crc fail=1
+B: received seq=7  t=21.44 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=28 echoes=20 | STM32 uart: bytes=699 ok=103 crc fail=1
+B alive: state=STREAMING forwarded=28 echoes=20 | STM32 uart: bytes=711 ok=105 crc fail=1
+B: received seq=8  t=21.45 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=29 echoes=20 | STM32 uart: bytes=723 ok=107 crc fail=1
+B: received seq=9  t=21.46 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=30 echoes=20 | STM32 uart: bytes=735 ok=109 crc fail=1
+B alive: state=STREAMING forwarded=30 echoes=20 | STM32 uart: bytes=747 ok=111 crc fail=1
+B: received seq=10  t=21.47 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=31 echoes=20 | STM32 uart: bytes=759 ok=113 crc fail=1
+B: received seq=11  t=21.48 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=32 echoes=20 | STM32 uart: bytes=771 ok=115 crc fail=1
+B alive: state=STREAMING forwarded=32 echoes=20 | STM32 uart: bytes=783 ok=117 crc fail=1
+B: received seq=12  t=21.49 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=33 echoes=20 | STM32 uart: bytes=795 ok=119 crc fail=1
+B: received seq=13  t=21.50 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=34 echoes=20 | STM32 uart: bytes=807 ok=121 crc fail=1
+B alive: state=STREAMING forwarded=34 echoes=20 | STM32 uart: bytes=819 ok=123 crc fail=1
+B: received seq=14  t=21.51 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=35 echoes=20 | STM32 uart: bytes=831 ok=125 crc fail=1
+B: received seq=15  t=21.52 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=36 echoes=20 | STM32 uart: bytes=843 ok=127 crc fail=1
+B alive: state=STREAMING forwarded=36 echoes=20 | STM32 uart: bytes=855 ok=129 crc fail=1
+B: received seq=16  t=21.53 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=37 echoes=20 | STM32 uart: bytes=867 ok=131 crc fail=1
+B: received seq=17  t=21.54 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=38 echoes=20 | STM32 uart: bytes=879 ok=133 crc fail=1
+B alive: state=STREAMING forwarded=38 echoes=20 | STM32 uart: bytes=891 ok=135 crc fail=1
+B: received seq=18  t=21.55 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=39 echoes=20 | STM32 uart: bytes=903 ok=137 crc fail=1
+B: received seq=19  t=21.56 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=40 echoes=20 | STM32 uart: bytes=915 ok=139 crc fail=1
+B alive: state=STREAMING forwarded=40 echoes=20 | STM32 uart: bytes=927 ok=141 crc fail=1
+B: write interval=10 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=21 | STM32 uart: bytes=939 ok=143 crc fail=1
+B: write interval=11 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=22 | STM32 uart: bytes=945 ok=144 crc fail=1
+B: write interval=12 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=23 | STM32 uart: bytes=951 ok=145 crc fail=1
+B: write interval=13 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=24 | STM32 uart: bytes=957 ok=146 crc fail=1
+B: write interval=14 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=25 | STM32 uart: bytes=963 ok=147 crc fail=1
+B: write interval=15 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=26 | STM32 uart: bytes=969 ok=148 crc fail=1
+B: write interval=16 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=27 | STM32 uart: bytes=975 ok=149 crc fail=1
+B: write interval=17 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=28 | STM32 uart: bytes=981 ok=150 crc fail=1
+B: write interval=18 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=29 | STM32 uart: bytes=987 ok=151 crc fail=1
+B: write interval=19 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=30 | STM32 uart: bytes=993 ok=152 crc fail=1
+B: write interval=20 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=31 | STM32 uart: bytes=999 ok=153 crc fail=1
+B: write interval=21 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=32 | STM32 uart: bytes=1005 ok=154 crc fail=1
+B: write interval=22 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=33 | STM32 uart: bytes=1011 ok=155 crc fail=1
+B: write interval=23 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=34 | STM32 uart: bytes=1017 ok=156 crc fail=1
+B: write interval=24 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=35 | STM32 uart: bytes=1023 ok=157 crc fail=1
+B: write interval=25 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=36 | STM32 uart: bytes=1029 ok=158 crc fail=1
+B: write interval=26 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=37 | STM32 uart: bytes=1035 ok=159 crc fail=1
+B: write interval=27 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=38 | STM32 uart: bytes=1041 ok=160 crc fail=1
+B: write interval=28 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=39 | STM32 uart: bytes=1047 ok=161 crc fail=1
+B: write interval=29 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+
+STM32 SERIAL:
+
+Lab 7 host ready: 20 readings, one every 3000 ms
+> seq=0 t=21.37 dt=7.121 ms rssi=-27 dBm
+> seq=1 t=21.38 dt=10.786 ms rssi=-28 dBm
+> seq=2 t=21.39 dt=10.724 ms rssi=-27 dBm
+> seq=3 t=21.40 dt=10.644 ms rssi=-28 dBm
+> seq=4 t=21.41 dt=10.590 ms rssi=-27 dBm
+> seq=5 t=21.42 dt=10.506 ms rssi=-27 dBm
+> seq=6 t=21.43 dt=10.451 ms rssi=-27 dBm
+> seq=7 t=21.44 dt=10.369 ms rssi=-28 dBm
+> seq=8 t=21.45 dt=10.310 ms rssi=-27 dBm
+> seq=9 t=21.46 dt=10.226 ms rssi=-27 dBm
+> seq=10 t=21.47 dt=10.171 ms rssi=-27 dBm
+> seq=11 t=21.48 dt=10.088 ms rssi=-28 dBm
+> seq=12 t=21.49 dt=10.033 ms rssi=-27 dBm
+> seq=13 t=21.50 dt=9.945 ms rssi=-27 dBm
+> seq=14 t=21.51 dt=9.890 ms rssi=-28 dBm
+> seq=15 t=21.52 dt=9.808 ms rssi=-29 dBm
+> seq=16 t=21.53 dt=9.751 ms rssi=-28 dBm
+> seq=17 t=21.54 dt=9.668 ms rssi=-28 dBm
+> seq=18 t=21.55 dt=9.611 ms rssi=-27 dBm
+> seq=19 t=21.56 dt=9.529 ms rssi=-28 dBm
+dbg: bytes=300 frames=20 errs=0
+
+--- done: sent 20, received 20, lost 0 ---
+min    = 7.121 ms
+median = 10.129 ms
+mean   = 10.011 ms
+p90    = 10.644 ms
+slowest= 10.786 ms
+reverse-path test starts: 20 writes, one every 2000 ms
+rt 0: value 10 dt=32.286 ms
+rt 1: value 11 dt=32.906 ms
+rt 2: value 12 dt=27.866 ms
+rt 3: value 13 dt=22.818 ms
+rt 4: value 14 dt=32.775 ms
+rt 5: value 15 dt=27.718 ms
+rt 6: value 16 dt=22.675 ms
+rt 7: value 17 dt=32.629 ms
+rt 8: value 18 dt=27.583 ms
+rt 9: value 19 dt=22.534 ms
+rt 10: value 20 dt=32.496 ms
+rt 11: value 21 dt=27.444 ms
+rt 12: value 22 dt=22.393 ms
+rt 13: value 23 dt=32.352 ms
+rt 14: value 24 dt=27.299 ms
+rt 15: value 25 dt=22.258 ms
+rt 16: value 26 dt=32.204 ms
+rt 17: value 27 dt=27.162 ms
+rt 18: value 28 dt=22.112 ms
+rt 19: value 29 dt=32.071 ms
+--- reverse path: sent 20, answered 20 ---
+round trip: n=20 min=22.112 med=27.650 max=32.906 ms
+
+
+------------------------- 30 ms --------------------------------------------------------------
+
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+B: REQUEST  interval=30.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 60.0 ms -> LEGAL
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1053 ok=162 crc fail=1
+B: GRANTED  interval=30.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 60.0 ms -> LEGAL
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1090 ok=162 crc fail=1
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1090 ok=162 crc fail=1
+B: received seq=0  t=21.37 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=41 echoes=40 | STM32 uart: bytes=1102 ok=164 crc fail=1
+B: received seq=1  t=21.38 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=42 echoes=40 | STM32 uart: bytes=1114 ok=166 crc fail=1
+B alive: state=STREAMING forwarded=42 echoes=40 | STM32 uart: bytes=1126 ok=168 crc fail=1
+B: received seq=2  t=21.39 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=43 echoes=40 | STM32 uart: bytes=1138 ok=170 crc fail=1
+B: received seq=3  t=21.40 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=44 echoes=40 | STM32 uart: bytes=1150 ok=172 crc fail=1
+B alive: state=STREAMING forwarded=44 echoes=40 | STM32 uart: bytes=1162 ok=174 crc fail=1
+B: received seq=4  t=21.41 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=45 echoes=40 | STM32 uart: bytes=1174 ok=176 crc fail=1
+B: received seq=5  t=21.42 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=46 echoes=40 | STM32 uart: bytes=1186 ok=178 crc fail=1
+B alive: state=STREAMING forwarded=46 echoes=40 | STM32 uart: bytes=1198 ok=180 crc fail=1
+B: received seq=6  t=21.43 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=47 echoes=40 | STM32 uart: bytes=1210 ok=182 crc fail=1
+B: received seq=7  t=21.44 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=48 echoes=40 | STM32 uart: bytes=1222 ok=184 crc fail=1
+B alive: state=STREAMING forwarded=48 echoes=40 | STM32 uart: bytes=1234 ok=186 crc fail=1
+B: received seq=8  t=21.45 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=49 echoes=40 | STM32 uart: bytes=1246 ok=188 crc fail=1
+B: received seq=9  t=21.46 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=50 echoes=40 | STM32 uart: bytes=1258 ok=190 crc fail=1
+B alive: state=STREAMING forwarded=50 echoes=40 | STM32 uart: bytes=1270 ok=192 crc fail=1
+B: received seq=10  t=21.47 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=51 echoes=40 | STM32 uart: bytes=1282 ok=194 crc fail=1
+B: received seq=11  t=21.48 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=52 echoes=40 | STM32 uart: bytes=1294 ok=196 crc fail=1
+B alive: state=STREAMING forwarded=52 echoes=40 | STM32 uart: bytes=1306 ok=198 crc fail=1
+B: received seq=12  t=21.49 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=53 echoes=40 | STM32 uart: bytes=1318 ok=200 crc fail=1
+B: received seq=13  t=21.50 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=54 echoes=40 | STM32 uart: bytes=1330 ok=202 crc fail=1
+B alive: state=STREAMING forwarded=54 echoes=40 | STM32 uart: bytes=1342 ok=204 crc fail=1
+B: received seq=14  t=21.51 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=55 echoes=40 | STM32 uart: bytes=1354 ok=206 crc fail=1
+B: received seq=15  t=21.52 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=56 echoes=40 | STM32 uart: bytes=1366 ok=208 crc fail=1
+B alive: state=STREAMING forwarded=56 echoes=40 | STM32 uart: bytes=1378 ok=210 crc fail=1
+B: received seq=16  t=21.53 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=57 echoes=40 | STM32 uart: bytes=1390 ok=212 crc fail=1
+B: received seq=17  t=21.54 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=58 echoes=40 | STM32 uart: bytes=1402 ok=214 crc fail=1
+B alive: state=STREAMING forwarded=58 echoes=40 | STM32 uart: bytes=1414 ok=216 crc fail=1
+B: received seq=18  t=21.55 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=59 echoes=40 | STM32 uart: bytes=1426 ok=218 crc fail=1
+B: received seq=19  t=21.56 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=60 echoes=40 | STM32 uart: bytes=1438 ok=220 crc fail=1
+B alive: state=STREAMING forwarded=60 echoes=40 | STM32 uart: bytes=1450 ok=222 crc fail=1
+B: write interval=10 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=41 | STM32 uart: bytes=1462 ok=224 crc fail=1
+B: write interval=11 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=42 | STM32 uart: bytes=1468 ok=225 crc fail=1
+B: write interval=12 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=43 | STM32 uart: bytes=1474 ok=226 crc fail=1
+B: write interval=13 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=44 | STM32 uart: bytes=1480 ok=227 crc fail=1
+B: write interval=14 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=45 | STM32 uart: bytes=1486 ok=228 crc fail=1
+B: write interval=15 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=46 | STM32 uart: bytes=1492 ok=229 crc fail=1
+B: write interval=16 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=47 | STM32 uart: bytes=1498 ok=230 crc fail=1
+B: write interval=17 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=48 | STM32 uart: bytes=1504 ok=231 crc fail=1
+B: write interval=18 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=49 | STM32 uart: bytes=1510 ok=232 crc fail=1
+B: write interval=19 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=50 | STM32 uart: bytes=1516 ok=233 crc fail=1
+B: write interval=20 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=51 | STM32 uart: bytes=1522 ok=234 crc fail=1
+B: write interval=21 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=52 | STM32 uart: bytes=1528 ok=235 crc fail=1
+B: write interval=22 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=53 | STM32 uart: bytes=1534 ok=236 crc fail=1
+B: write interval=23 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=54 | STM32 uart: bytes=1540 ok=237 crc fail=1
+B: write interval=24 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=55 | STM32 uart: bytes=1546 ok=238 crc fail=1
+B: write interval=25 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=56 | STM32 uart: bytes=1552 ok=239 crc fail=1
+B: write interval=26 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=57 | STM32 uart: bytes=1558 ok=240 crc fail=1
+B: write interval=27 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=58 | STM32 uart: bytes=1564 ok=241 crc fail=1
+B: write interval=28 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=59 | STM32 uart: bytes=1570 ok=242 crc fail=1
+B: write interval=29 s -> ok
+B alive: state=STREAMING forwarded=60 echoes=60 | STM32 uart: bytes=1576 ok=243 crc fail=1
+B alive: state=STREAMING forwarded=60 echoes=60 | STM32 uart: bytes=1576 ok=243 crc fail=1
+B alive: state=STREAMING forwarded=60 echoes=60 | STM32 uart: bytes=1576 ok=243 crc fail=1
+B alive: state=STREAMING forwarded=60 echoes=60 | STM32 uart: bytes=1576 ok=243 crc fail=1
+B alive: state=STREAMING forwarded=60 echoes=60 | STM32 uart: bytes=1576 ok=243 crc fail=1
+B alive: state=STREAMING forwarded=60 echoes=60 | STM32 uart: bytes=1576 ok=243 crc fail=1
+
+
+
+STM32 SERIAL MONITOR:
+
+Lab 7 host ready: 20 readings, one every 3000 ms
+> seq=0 t=21.37 dt=16.915 ms rssi=-28 dBm
+> seq=1 t=21.38 dt=16.831 ms rssi=-27 dBm
+> seq=2 t=21.39 dt=16.774 ms rssi=-27 dBm
+> seq=3 t=21.40 dt=16.694 ms rssi=-28 dBm
+> seq=4 t=21.41 dt=16.631 ms rssi=-27 dBm
+> seq=5 t=21.42 dt=16.556 ms rssi=-27 dBm
+> seq=6 t=21.43 dt=16.494 ms rssi=-28 dBm
+> seq=7 t=21.44 dt=16.416 ms rssi=-27 dBm
+> seq=8 t=21.45 dt=16.354 ms rssi=-27 dBm
+> seq=9 t=21.46 dt=16.276 ms rssi=-27 dBm
+> seq=10 t=21.47 dt=16.213 ms rssi=-27 dBm
+> seq=11 t=21.48 dt=16.135 ms rssi=-27 dBm
+> seq=12 t=21.49 dt=16.072 ms rssi=-27 dBm
+> seq=13 t=21.50 dt=15.996 ms rssi=-27 dBm
+> seq=14 t=21.51 dt=15.936 ms rssi=-28 dBm
+> seq=15 t=21.52 dt=15.859 ms rssi=-27 dBm
+> seq=16 t=21.53 dt=15.795 ms rssi=-27 dBm
+> seq=17 t=21.54 dt=15.717 ms rssi=-27 dBm
+> seq=18 t=21.55 dt=15.654 ms rssi=-28 dBm
+> seq=19 t=21.56 dt=15.576 ms rssi=-27 dBm
+dbg: bytes=300 frames=20 errs=0
+
+--- done: sent 20, received 20, lost 0 ---
+min    = 15.576 ms
+median = 16.244 ms
+mean   = 16.244 ms
+p90    = 16.774 ms
+slowest= 16.915 ms
+reverse-path test starts: 20 writes, one every 2000 ms
+rt 0: value 10 dt=53.252 ms
+rt 1: value 11 dt=53.955 ms
+rt 2: value 12 dt=33.911 ms
+rt 3: value 13 dt=43.858 ms
+rt 4: value 14 dt=53.815 ms
+rt 5: value 15 dt=33.765 ms
+rt 6: value 16 dt=43.725 ms
+rt 7: value 17 dt=53.674 ms
+rt 8: value 18 dt=33.627 ms
+rt 9: value 19 dt=43.579 ms
+rt 10: value 20 dt=53.538 ms
+rt 11: value 21 dt=33.486 ms
+rt 12: value 22 dt=43.441 ms
+rt 13: value 23 dt=53.392 ms
+rt 14: value 24 dt=33.351 ms
+rt 15: value 25 dt=43.301 ms
+rt 16: value 26 dt=53.263 ms
+rt 17: value 27 dt=33.207 ms
+rt 18: value 28 dt=43.167 ms
+rt 19: value 29 dt=53.114 ms
+--- reverse path: sent 20, answered 20 ---
+round trip: n=20 min=33.207 med=43.652 max=53.955 ms
+
+------------------------- 100 ms --------------------------------------------------------------
+
+B alive: state=STREAMING forwarded=60 echoes=60 | STM32 uart: bytes=1576 ok=243 crc fail=1
+B alive: state=STREAMING forwarded=60 echoes=60 | STM32 uart: bytes=1576 ok=243 crc fail=1
+B: REQUEST  interval=100.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 200.0 ms -> LEGAL
+B alive: state=STREAMING forwarded=60 echoes=60 | STM32 uart: bytes=1576 ok=243 crc fail=1
+B: GRANTED  interval=100.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 200.0 ms -> LEGAL
+B alive: state=STREAMING forwarded=60 echoes=60 | STM32 uart: bytes=1615 ok=243 crc fail=1
+B alive: state=STREAMING forwarded=60 echoes=60 | STM32 uart: bytes=1615 ok=243 crc fail=1
+B: received seq=0  t=21.37 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=61 echoes=60 | STM32 uart: bytes=1627 ok=245 crc fail=1
+B: received seq=1  t=21.38 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=62 echoes=60 | STM32 uart: bytes=1639 ok=247 crc fail=1
+B alive: state=STREAMING forwarded=62 echoes=60 | STM32 uart: bytes=1651 ok=249 crc fail=1
+B: received seq=2  t=21.39 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=63 echoes=60 | STM32 uart: bytes=1663 ok=251 crc fail=1
+B: received seq=3  t=21.40 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=64 echoes=60 | STM32 uart: bytes=1675 ok=253 crc fail=1
+B alive: state=STREAMING forwarded=64 echoes=60 | STM32 uart: bytes=1687 ok=255 crc fail=1
+B: received seq=4  t=21.41 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=65 echoes=60 | STM32 uart: bytes=1699 ok=257 crc fail=1
+B: received seq=5  t=21.42 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=66 echoes=60 | STM32 uart: bytes=1711 ok=259 crc fail=1
+B alive: state=STREAMING forwarded=66 echoes=60 | STM32 uart: bytes=1723 ok=261 crc fail=1
+B: received seq=6  t=21.43 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=67 echoes=60 | STM32 uart: bytes=1735 ok=263 crc fail=1
+B: received seq=7  t=21.44 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=68 echoes=60 | STM32 uart: bytes=1747 ok=265 crc fail=1
+B alive: state=STREAMING forwarded=68 echoes=60 | STM32 uart: bytes=1759 ok=267 crc fail=1
+B: received seq=8  t=21.45 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=69 echoes=60 | STM32 uart: bytes=1771 ok=269 crc fail=1
+B: received seq=9  t=21.46 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=70 echoes=60 | STM32 uart: bytes=1783 ok=271 crc fail=1
+B alive: state=STREAMING forwarded=70 echoes=60 | STM32 uart: bytes=1795 ok=273 crc fail=1
+B: received seq=10  t=21.47 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=71 echoes=60 | STM32 uart: bytes=1807 ok=275 crc fail=1
+B: received seq=11  t=21.48 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=72 echoes=60 | STM32 uart: bytes=1819 ok=277 crc fail=1
+B alive: state=STREAMING forwarded=72 echoes=60 | STM32 uart: bytes=1831 ok=279 crc fail=1
+B: received seq=12  t=21.49 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=73 echoes=60 | STM32 uart: bytes=1843 ok=281 crc fail=1
+B: received seq=13  t=21.50 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=74 echoes=60 | STM32 uart: bytes=1855 ok=283 crc fail=1
+B alive: state=STREAMING forwarded=74 echoes=60 | STM32 uart: bytes=1867 ok=285 crc fail=1
+B: received seq=14  t=21.51 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=75 echoes=60 | STM32 uart: bytes=1879 ok=287 crc fail=1
+B: received seq=15  t=21.52 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=76 echoes=60 | STM32 uart: bytes=1891 ok=289 crc fail=1
+B alive: state=STREAMING forwarded=76 echoes=60 | STM32 uart: bytes=1903 ok=291 crc fail=1
+B: received seq=16  t=21.53 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=77 echoes=60 | STM32 uart: bytes=1915 ok=293 crc fail=1
+B: received seq=17  t=21.54 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=78 echoes=60 | STM32 uart: bytes=1927 ok=295 crc fail=1
+B alive: state=STREAMING forwarded=78 echoes=60 | STM32 uart: bytes=1939 ok=297 crc fail=1
+B: received seq=18  t=21.55 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=79 echoes=60 | STM32 uart: bytes=1951 ok=299 crc fail=1
+B: received seq=19  t=21.56 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=80 echoes=60 | STM32 uart: bytes=1963 ok=301 crc fail=1
+B alive: state=STREAMING forwarded=80 echoes=60 | STM32 uart: bytes=1975 ok=303 crc fail=1
+B: write interval=10 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=61 | STM32 uart: bytes=1987 ok=305 crc fail=1
+B: write interval=11 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=62 | STM32 uart: bytes=1993 ok=306 crc fail=1
+B: write interval=12 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=63 | STM32 uart: bytes=1999 ok=307 crc fail=1
+B: write interval=13 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=64 | STM32 uart: bytes=2005 ok=308 crc fail=1
+B: write interval=14 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=65 | STM32 uart: bytes=2011 ok=309 crc fail=1
+B: write interval=15 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=66 | STM32 uart: bytes=2017 ok=310 crc fail=1
+B: write interval=16 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=67 | STM32 uart: bytes=2023 ok=311 crc fail=1
+B: write interval=17 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=68 | STM32 uart: bytes=2029 ok=312 crc fail=1
+B: write interval=18 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=69 | STM32 uart: bytes=2035 ok=313 crc fail=1
+B: write interval=19 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=70 | STM32 uart: bytes=2041 ok=314 crc fail=1
+B: write interval=20 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=71 | STM32 uart: bytes=2047 ok=315 crc fail=1
+B: write interval=21 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=72 | STM32 uart: bytes=2053 ok=316 crc fail=1
+B: write interval=22 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=73 | STM32 uart: bytes=2059 ok=317 crc fail=1
+B: write interval=23 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=74 | STM32 uart: bytes=2065 ok=318 crc fail=1
+B: write interval=24 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=75 | STM32 uart: bytes=2071 ok=319 crc fail=1
+B: write interval=25 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=76 | STM32 uart: bytes=2077 ok=320 crc fail=1
+B: write interval=26 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=77 | STM32 uart: bytes=2083 ok=321 crc fail=1
+B: write interval=27 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=78 | STM32 uart: bytes=2089 ok=322 crc fail=1
+B: write interval=28 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=79 | STM32 uart: bytes=2095 ok=323 crc fail=1
+B: write interval=29 s -> ok
+B alive: state=STREAMING forwarded=80 echoes=80 | STM32 uart: bytes=2101 ok=324 crc fail=1
+B alive: state=STREAMING forwarded=80 echoes=80 | STM32 uart: bytes=2101 ok=324 crc fail=1
+B alive: state=STREAMING forwarded=80 echoes=80 | STM32 uart: bytes=2101 ok=324 crc fail=1
+B alive: state=STREAMING forwarded=80 echoes=80 | STM32 uart: bytes=2101 ok=324 crc fail=1
+B alive: state=STREAMING forwarded=80 echoes=80 | STM32 uart: bytes=2101 ok=324 crc fail=1
+
+STM32 SERIAL MONITOR:
+
+Lab 7 host ready: 20 readings, one every 3000 ms
+> seq=0 t=21.37 dt=78.239 ms rssi=-27 dBm
+> seq=1 t=21.38 dt=78.154 ms rssi=-27 dBm
+> seq=2 t=21.39 dt=78.093 ms rssi=-28 dBm
+> seq=3 t=21.40 dt=78.018 ms rssi=-29 dBm
+> seq=4 t=21.41 dt=77.960 ms rssi=-29 dBm
+> seq=5 t=21.42 dt=77.876 ms rssi=-29 dBm
+> seq=6 t=21.43 dt=77.815 ms rssi=-28 dBm
+> seq=7 t=21.44 dt=77.739 ms rssi=-27 dBm
+> seq=8 t=21.45 dt=77.679 ms rssi=-28 dBm
+> seq=9 t=21.46 dt=77.595 ms rssi=-27 dBm
+> seq=10 t=21.47 dt=77.536 ms rssi=-27 dBm
+> seq=11 t=21.48 dt=77.460 ms rssi=-28 dBm
+> seq=12 t=21.49 dt=77.403 ms rssi=-27 dBm
+> seq=13 t=21.50 dt=77.317 ms rssi=-27 dBm
+> seq=14 t=21.51 dt=77.255 ms rssi=-27 dBm
+> seq=15 t=21.52 dt=77.177 ms rssi=-28 dBm
+> seq=16 t=21.53 dt=77.118 ms rssi=-29 dBm
+> seq=17 t=21.54 dt=77.036 ms rssi=-28 dBm
+> seq=18 t=21.55 dt=76.978 ms rssi=-27 dBm
+> seq=19 t=21.56 dt=76.899 ms rssi=-27 dBm
+dbg: bytes=300 frames=20 errs=0
+
+--- done: sent 20, received 20, lost 0 ---
+min    = 76.899 ms
+median = 77.565 ms
+mean   = 77.567 ms
+p90    = 78.093 ms
+slowest= 78.239 ms
+reverse-path test starts: 20 writes, one every 2000 ms
+rt 0: value 10 dt=154.571 ms
+rt 1: value 11 dt=175.278 ms
+rt 2: value 12 dt=175.240 ms
+rt 3: value 13 dt=175.184 ms
+rt 4: value 14 dt=175.148 ms
+rt 5: value 15 dt=175.088 ms
+rt 6: value 16 dt=175.056 ms
+rt 7: value 17 dt=174.994 ms
+rt 8: value 18 dt=174.966 ms
+rt 9: value 19 dt=174.901 ms
+rt 10: value 20 dt=174.873 ms
+rt 11: value 21 dt=174.808 ms
+rt 12: value 22 dt=174.779 ms
+rt 13: value 23 dt=174.717 ms
+rt 14: value 24 dt=174.685 ms
+rt 15: value 25 dt=174.622 ms
+rt 16: value 26 dt=174.587 ms
+rt 17: value 27 dt=174.527 ms
+rt 18: value 28 dt=174.493 ms
+rt 19: value 29 dt=174.438 ms
+--- reverse path: sent 20, answered 20 ---
+round trip: n=20 min=154.571 med=174.840 max=175.278 ms
+
+
+--------------------------------- 500 ms ----------------------------------------------------
+
+B alive: state=STREAMING forwarded=0 echoes=0 | STM32 uart: bytes=0 ok=0 crc fail=0
+B alive: state=STREAMING forwarded=0 echoes=0 | STM32 uart: bytes=0 ok=0 crc fail=0
+B: REQUEST  interval=500.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 1000.0 ms -> LEGAL
+B alive: state=STREAMING forwarded=0 echoes=0 | STM32 uart: bytes=0 ok=0 crc fail=0
+B: GRANTED  interval=500.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 1000.0 ms -> LEGAL
+B alive: state=STREAMING forwarded=0 echoes=0 | STM32 uart: bytes=0 ok=0 crc fail=0
+B alive: state=STREAMING forwarded=0 echoes=0 | STM32 uart: bytes=31 ok=0 crc fail=0
+B alive: state=STREAMING forwarded=0 echoes=0 | STM32 uart: bytes=31 ok=0 crc fail=0
+B: received seq=0  t=21.37 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=1 echoes=0 | STM32 uart: bytes=43 ok=2 crc fail=0
+B: received seq=1  t=21.38 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=2 echoes=0 | STM32 uart: bytes=55 ok=4 crc fail=0
+B alive: state=STREAMING forwarded=2 echoes=0 | STM32 uart: bytes=67 ok=6 crc fail=0
+B: received seq=2  t=21.39 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-30 dBm
+B alive: state=STREAMING forwarded=3 echoes=0 | STM32 uart: bytes=79 ok=8 crc fail=0
+B: received seq=3  t=21.40 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-30 dBm
+B alive: state=STREAMING forwarded=4 echoes=0 | STM32 uart: bytes=91 ok=10 crc fail=0
+B alive: state=STREAMING forwarded=4 echoes=0 | STM32 uart: bytes=103 ok=12 crc fail=0
+B: received seq=4  t=21.41 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-30 dBm
+B alive: state=STREAMING forwarded=5 echoes=0 | STM32 uart: bytes=115 ok=14 crc fail=0
+B: received seq=5  t=21.42 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-30 dBm
+B alive: state=STREAMING forwarded=6 echoes=0 | STM32 uart: bytes=127 ok=16 crc fail=0
+B alive: state=STREAMING forwarded=6 echoes=0 | STM32 uart: bytes=139 ok=18 crc fail=0
+B: received seq=6  t=21.43 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=7 echoes=0 | STM32 uart: bytes=151 ok=20 crc fail=0
+B: received seq=7  t=21.44 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-30 dBm
+B alive: state=STREAMING forwarded=8 echoes=0 | STM32 uart: bytes=163 ok=22 crc fail=0
+B alive: state=STREAMING forwarded=8 echoes=0 | STM32 uart: bytes=175 ok=24 crc fail=0
+B: received seq=8  t=21.45 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=9 echoes=0 | STM32 uart: bytes=187 ok=26 crc fail=0
+B: received seq=9  t=21.46 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-30 dBm
+B alive: state=STREAMING forwarded=10 echoes=0 | STM32 uart: bytes=199 ok=28 crc fail=0
+B alive: state=STREAMING forwarded=10 echoes=0 | STM32 uart: bytes=211 ok=30 crc fail=0
+B: received seq=10  t=21.47 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=11 echoes=0 | STM32 uart: bytes=223 ok=32 crc fail=0
+B: received seq=11  t=21.48 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=12 echoes=0 | STM32 uart: bytes=235 ok=34 crc fail=0
+B alive: state=STREAMING forwarded=12 echoes=0 | STM32 uart: bytes=247 ok=36 crc fail=0
+B: received seq=12  t=21.49 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=13 echoes=0 | STM32 uart: bytes=259 ok=38 crc fail=0
+B: received seq=13  t=21.50 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=14 echoes=0 | STM32 uart: bytes=271 ok=40 crc fail=0
+B alive: state=STREAMING forwarded=14 echoes=0 | STM32 uart: bytes=283 ok=42 crc fail=0
+B: received seq=14  t=21.51 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=15 echoes=0 | STM32 uart: bytes=295 ok=44 crc fail=0
+B: received seq=15  t=21.52 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-30 dBm
+B alive: state=STREAMING forwarded=16 echoes=0 | STM32 uart: bytes=307 ok=46 crc fail=0
+B alive: state=STREAMING forwarded=16 echoes=0 | STM32 uart: bytes=319 ok=48 crc fail=0
+B: received seq=16  t=21.53 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-30 dBm
+B alive: state=STREAMING forwarded=17 echoes=0 | STM32 uart: bytes=331 ok=50 crc fail=0
+B: received seq=17  t=21.54 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=18 echoes=0 | STM32 uart: bytes=343 ok=52 crc fail=0
+B alive: state=STREAMING forwarded=18 echoes=0 | STM32 uart: bytes=355 ok=54 crc fail=0
+B: received seq=18  t=21.55 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=19 echoes=0 | STM32 uart: bytes=367 ok=56 crc fail=0
+B: received seq=19  t=21.56 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=20 echoes=0 | STM32 uart: bytes=379 ok=58 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=0 | STM32 uart: bytes=391 ok=60 crc fail=0
+B: write interval=10 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=1 | STM32 uart: bytes=403 ok=62 crc fail=0
+B: write interval=11 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=2 | STM32 uart: bytes=409 ok=63 crc fail=0
+B: write interval=12 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=3 | STM32 uart: bytes=415 ok=64 crc fail=0
+B: write interval=13 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=4 | STM32 uart: bytes=421 ok=65 crc fail=0
+B: write interval=14 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=5 | STM32 uart: bytes=427 ok=66 crc fail=0
+B: write interval=15 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=6 | STM32 uart: bytes=433 ok=67 crc fail=0
+B: write interval=16 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=7 | STM32 uart: bytes=439 ok=68 crc fail=0
+B: write interval=17 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=8 | STM32 uart: bytes=445 ok=69 crc fail=0
+B: write interval=18 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=9 | STM32 uart: bytes=451 ok=70 crc fail=0
+B: write interval=19 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=10 | STM32 uart: bytes=457 ok=71 crc fail=0
+B: write interval=20 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=11 | STM32 uart: bytes=463 ok=72 crc fail=0
+B: write interval=21 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=12 | STM32 uart: bytes=469 ok=73 crc fail=0
+B: write interval=22 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=13 | STM32 uart: bytes=475 ok=74 crc fail=0
+B: write interval=23 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=14 | STM32 uart: bytes=481 ok=75 crc fail=0
+B: write interval=24 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=15 | STM32 uart: bytes=487 ok=76 crc fail=0
+B: write interval=25 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=16 | STM32 uart: bytes=493 ok=77 crc fail=0
+B: write interval=26 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=17 | STM32 uart: bytes=499 ok=78 crc fail=0
+B: write interval=27 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=18 | STM32 uart: bytes=505 ok=79 crc fail=0
+B: write interval=28 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=19 | STM32 uart: bytes=511 ok=80 crc fail=0
+B: write interval=29 s -> ok
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=517 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=517 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=517 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=517 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=517 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=517 ok=81 crc fail=0
+
+STM32 SERIAL MONITOR:
+
+Lab 7 host ready: 20 readings, one every 3000 ms
+> seq=0 t=21.37 dt=34.972 ms rssi=-28 dBm
+> seq=1 t=21.38 dt=34.890 ms rssi=-29 dBm
+> seq=2 t=21.39 dt=34.819 ms rssi=-30 dBm
+> seq=3 t=21.40 dt=34.738 ms rssi=-30 dBm
+> seq=4 t=21.41 dt=34.677 ms rssi=-30 dBm
+> seq=5 t=21.42 dt=34.592 ms rssi=-30 dBm
+> seq=6 t=21.43 dt=34.534 ms rssi=-29 dBm
+> seq=7 t=21.44 dt=34.455 ms rssi=-30 dBm
+> seq=8 t=21.45 dt=34.393 ms rssi=-29 dBm
+> seq=9 t=21.46 dt=34.307 ms rssi=-30 dBm
+> seq=10 t=21.47 dt=34.245 ms rssi=-27 dBm
+> seq=11 t=21.48 dt=34.165 ms rssi=-29 dBm
+> seq=12 t=21.49 dt=34.104 ms rssi=-28 dBm
+> seq=13 t=21.50 dt=34.019 ms rssi=-29 dBm
+> seq=14 t=21.51 dt=33.962 ms rssi=-28 dBm
+> seq=15 t=21.52 dt=33.882 ms rssi=-30 dBm
+> seq=16 t=21.53 dt=33.820 ms rssi=-30 dBm
+> seq=17 t=21.54 dt=33.736 ms rssi=-28 dBm
+> seq=18 t=21.55 dt=33.674 ms rssi=-29 dBm
+> seq=19 t=21.56 dt=33.594 ms rssi=-29 dBm
+dbg: bytes=300 frames=20 errs=0
+
+--- done: sent 20, received 20, lost 0 ---
+min    = 33.594 ms
+median = 34.276 ms
+mean   = 34.278 ms
+p90    = 34.819 ms
+slowest= 34.972 ms
+reverse-path test starts: 20 writes, one every 2000 ms
+rt 0: value 10 dt=511.257 ms
+rt 1: value 11 dt=531.970 ms
+rt 2: value 12 dt=531.928 ms
+rt 3: value 13 dt=531.874 ms
+rt 4: value 14 dt=531.834 ms
+rt 5: value 15 dt=531.775 ms
+rt 6: value 16 dt=531.735 ms
+rt 7: value 17 dt=531.687 ms
+rt 8: value 18 dt=531.633 ms
+rt 9: value 19 dt=531.583 ms
+rt 10: value 20 dt=531.540 ms
+rt 11: value 21 dt=531.492 ms
+rt 12: value 22 dt=531.446 ms
+rt 13: value 23 dt=531.395 ms
+rt 14: value 24 dt=531.347 ms
+rt 15: value 25 dt=531.296 ms
+rt 16: value 26 dt=531.254 ms
+rt 17: value 27 dt=531.209 ms
+rt 18: value 28 dt=531.163 ms
+rt 19: value 29 dt=531.111 ms
+--- reverse path: sent 20, answered 20 ---
+round trip: n=20 min=511.257 med=531.516 max=531.970 ms
+
+---------------------------------------- 100 ms latency 4 ------------------------------------------------------------------
+
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=517 ok=81 crc fail=0
+B: REQUEST  interval=100.00 ms latency=4 timeout=4000 ms | 2 x interval x (1+latency) = 1000.0 ms -> LEGAL
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=517 ok=81 crc fail=0
+B: GRANTED  interval=500.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 1000.0 ms -> LEGAL
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=517 ok=81 crc fail=0
+B alive: state=STREAMING forwarded=20 echoes=20 | STM32 uart: bytes=550 ok=81 crc fail=0
+B: received seq=0  t=21.37 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=21 echoes=20 | STM32 uart: bytes=556 ok=82 crc fail=0
+B alive: state=STREAMING forwarded=21 echoes=20 | STM32 uart: bytes=568 ok=84 crc fail=0
+B: received seq=1  t=21.38 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=22 echoes=20 | STM32 uart: bytes=580 ok=86 crc fail=0
+B: received seq=2  t=21.39 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-30 dBm
+B alive: state=STREAMING forwarded=23 echoes=20 | STM32 uart: bytes=592 ok=88 crc fail=0
+B alive: state=STREAMING forwarded=23 echoes=20 | STM32 uart: bytes=604 ok=90 crc fail=0
+B: received seq=3  t=21.40 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=24 echoes=20 | STM32 uart: bytes=616 ok=92 crc fail=0
+B: received seq=4  t=21.41 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=25 echoes=20 | STM32 uart: bytes=628 ok=94 crc fail=0
+B alive: state=STREAMING forwarded=25 echoes=20 | STM32 uart: bytes=640 ok=96 crc fail=0
+B: received seq=5  t=21.42 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=26 echoes=20 | STM32 uart: bytes=652 ok=98 crc fail=0
+B: received seq=6  t=21.43 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=27 echoes=20 | STM32 uart: bytes=664 ok=100 crc fail=0
+B alive: state=STREAMING forwarded=27 echoes=20 | STM32 uart: bytes=676 ok=102 crc fail=0
+B: received seq=7  t=21.44 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=28 echoes=20 | STM32 uart: bytes=688 ok=104 crc fail=0
+B: received seq=8  t=21.45 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=29 echoes=20 | STM32 uart: bytes=700 ok=106 crc fail=0
+B alive: state=STREAMING forwarded=29 echoes=20 | STM32 uart: bytes=712 ok=108 crc fail=0
+B: received seq=9  t=21.46 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=30 echoes=20 | STM32 uart: bytes=724 ok=110 crc fail=0
+B: received seq=10  t=21.47 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=31 echoes=20 | STM32 uart: bytes=736 ok=112 crc fail=0
+B alive: state=STREAMING forwarded=31 echoes=20 | STM32 uart: bytes=748 ok=114 crc fail=0
+B: received seq=11  t=21.48 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=32 echoes=20 | STM32 uart: bytes=760 ok=116 crc fail=0
+B: received seq=12  t=21.49 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=33 echoes=20 | STM32 uart: bytes=772 ok=118 crc fail=0
+B alive: state=STREAMING forwarded=33 echoes=20 | STM32 uart: bytes=784 ok=120 crc fail=0
+B: received seq=13  t=21.50 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-30 dBm
+B alive: state=STREAMING forwarded=34 echoes=20 | STM32 uart: bytes=796 ok=122 crc fail=0
+B: received seq=14  t=21.51 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=35 echoes=20 | STM32 uart: bytes=808 ok=124 crc fail=0
+B alive: state=STREAMING forwarded=35 echoes=20 | STM32 uart: bytes=820 ok=126 crc fail=0
+B: received seq=15  t=21.52 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=36 echoes=20 | STM32 uart: bytes=832 ok=128 crc fail=0
+B: received seq=16  t=21.53 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=37 echoes=20 | STM32 uart: bytes=844 ok=130 crc fail=0
+B alive: state=STREAMING forwarded=37 echoes=20 | STM32 uart: bytes=856 ok=132 crc fail=0
+B: received seq=17  t=21.54 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-30 dBm
+B alive: state=STREAMING forwarded=38 echoes=20 | STM32 uart: bytes=868 ok=134 crc fail=0
+B: received seq=18  t=21.55 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=39 echoes=20 | STM32 uart: bytes=880 ok=136 crc fail=0
+B alive: state=STREAMING forwarded=39 echoes=20 | STM32 uart: bytes=892 ok=138 crc fail=0
+B: received seq=19  t=21.56 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=40 echoes=20 | STM32 uart: bytes=904 ok=140 crc fail=0
+B: write interval=10 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=20 | STM32 uart: bytes=922 ok=143 crc fail=0
+B: write interval=11 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=21 | STM32 uart: bytes=928 ok=144 crc fail=0
+B: write interval=12 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=23 | STM32 uart: bytes=934 ok=145 crc fail=0
+B: write interval=13 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=24 | STM32 uart: bytes=940 ok=146 crc fail=0
+B: write interval=14 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=25 | STM32 uart: bytes=946 ok=147 crc fail=0
+B: write interval=15 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=26 | STM32 uart: bytes=952 ok=148 crc fail=0
+B: write interval=16 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=26 | STM32 uart: bytes=958 ok=149 crc fail=0
+B: write interval=17 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=28 | STM32 uart: bytes=964 ok=150 crc fail=0
+B: write interval=18 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=29 | STM32 uart: bytes=970 ok=151 crc fail=0
+B: write interval=19 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=30 | STM32 uart: bytes=976 ok=152 crc fail=0
+B: write interval=20 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=31 | STM32 uart: bytes=982 ok=153 crc fail=0
+B: write interval=21 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=31 | STM32 uart: bytes=988 ok=154 crc fail=0
+B: write interval=22 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=33 | STM32 uart: bytes=994 ok=155 crc fail=0
+B: write interval=23 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=34 | STM32 uart: bytes=1000 ok=156 crc fail=0
+B: write interval=24 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=35 | STM32 uart: bytes=1006 ok=157 crc fail=0
+B: write interval=25 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=36 | STM32 uart: bytes=1012 ok=158 crc fail=0
+B: write interval=26 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=36 | STM32 uart: bytes=1018 ok=159 crc fail=0
+B: write interval=27 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=38 | STM32 uart: bytes=1024 ok=160 crc fail=0
+B: write interval=28 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=39 | STM32 uart: bytes=1030 ok=161 crc fail=0
+B: write interval=29 s -> ok
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1036 ok=162 crc fail=0
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1036 ok=162 crc fail=0
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1036 ok=162 crc fail=0
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1036 ok=162 crc fail=0
+B alive: state=STREAMING forwarded=40 echoes=40 | STM32 uart: bytes=1036 ok=162 crc fail=0
+
+
+STM32 SERIAL MONITOR:
+
+Lab 7 host ready: 20 readings, one every 3000 ms
+> seq=0 t=21.37 dt=92.439 ms rssi=-29 dBm
+> seq=1 t=21.38 dt=92.386 ms rssi=-29 dBm
+> seq=2 t=21.39 dt=92.304 ms rssi=-30 dBm
+> seq=3 t=21.40 dt=92.243 ms rssi=-28 dBm
+> seq=4 t=21.41 dt=92.156 ms rssi=-29 dBm
+> seq=5 t=21.42 dt=92.098 ms rssi=-29 dBm
+> seq=6 t=21.43 dt=92.019 ms rssi=-28 dBm
+> seq=7 t=21.44 dt=91.958 ms rssi=-29 dBm
+> seq=8 t=21.45 dt=91.875 ms rssi=-28 dBm
+> seq=9 t=21.46 dt=91.817 ms rssi=-29 dBm
+> seq=10 t=21.47 dt=91.737 ms rssi=-28 dBm
+> seq=11 t=21.48 dt=91.677 ms rssi=-28 dBm
+> seq=12 t=21.49 dt=91.592 ms rssi=-28 dBm
+> seq=13 t=21.50 dt=91.532 ms rssi=-30 dBm
+> seq=14 t=21.51 dt=91.453 ms rssi=-28 dBm
+> seq=15 t=21.52 dt=91.392 ms rssi=-28 dBm
+> seq=16 t=21.53 dt=91.308 ms rssi=-29 dBm
+> seq=17 t=21.54 dt=91.250 ms rssi=-30 dBm
+> seq=18 t=21.55 dt=91.171 ms rssi=-29 dBm
+> seq=19 t=21.56 dt=91.109 ms rssi=-28 dBm
+dbg: bytes=300 frames=20 errs=0
+
+--- done: sent 20, received 20, lost 0 ---
+min    = 91.109 ms
+median = 91.777 ms
+mean   = 91.775 ms
+p90    = 92.304 ms
+slowest= 92.439 ms
+reverse-path test starts: 20 writes, one every 2000 ms
+rt 0: value 10 dt=468.895 ms
+rt 1: value 11 dt=589.606 ms
+rt 2: value 12 dt=189.579 ms
+rt 3: value 13 dt=289.516 ms
+rt 4: value 14 dt=389.474 ms
+rt 5: value 15 dt=489.418 ms
+rt 6: value 16 dt=589.380 ms
+rt 7: value 17 dt=189.331 ms
+rt 8: value 18 dt=289.293 ms
+rt 9: value 19 dt=389.233 ms
+rt 10: value 20 dt=489.193 ms
+rt 11: value 21 dt=589.130 ms
+rt 12: value 22 dt=189.105 ms
+rt 13: value 23 dt=289.043 ms
+rt 14: value 24 dt=389.001 ms
+rt 15: value 25 dt=488.947 ms
+rt 16: value 26 dt=588.904 ms
+rt 17: value 27 dt=188.856 ms
+rt 18: value 28 dt=288.814 ms
+rt 19: value 29 dt=388.761 ms
+--- reverse path: sent 20, answered 20 ---
+round trip: n=20 min=188.856 med=389.117 max=589.606 ms
+
+
+
+
+
+
+

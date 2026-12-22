@@ -1,0 +1,1134 @@
+----------------------- BOARD A -----------------------------------------
+
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=4443 ok=60 crc fail=1 | served=60
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=6587 ok=60 crc fail=3 | served=60
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=8576 ok=60 crc fail=3 | served=60
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=9647 ok=60 crc fail=3 | served=60
+A: SERVED seq=0 t=21.37 C batt=3712 mV (notified)
+A: ack upto=65535 -> STM32
+A: ack upto=0 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=9667 ok=61 crc fail=3 | served=61
+A: SERVED seq=1 t=21.38 C batt=3712 mV (notified)
+A: ack upto=0 -> STM32
+A: ack upto=1 -> STM32
+A: SERVED seq=2 t=21.39 C batt=3712 mV (notified)
+A: ack upto=1 -> STM32
+A: ack upto=2 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=9707 ok=63 crc fail=3 | served=63
+A: SERVED seq=3 t=21.40 C batt=3712 mV (notified)
+A: ack upto=2 -> STM32
+A: ack upto=3 -> STM32
+A: SERVED seq=4 t=21.41 C batt=3712 mV (notified)
+A: ack upto=3 -> STM32
+A: ack upto=4 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=9747 ok=65 crc fail=3 | served=65
+A: SERVED seq=5 t=21.42 C batt=3712 mV (notified)
+A: ack upto=4 -> STM32
+A: ack upto=5 -> STM32
+A: SERVED seq=6 t=21.43 C batt=3712 mV (notified)
+A: ack upto=5 -> STM32
+A: ack upto=6 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=9787 ok=67 crc fail=3 | served=67
+A: SERVED seq=7 t=21.44 C batt=3712 mV (notified)
+A: ack upto=6 -> STM32
+A: ack upto=7 -> STM32
+A: SERVED seq=8 t=21.45 C batt=3712 mV (notified)
+A: ack upto=7 -> STM32
+A: ack upto=8 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=9827 ok=69 crc fail=3 | served=69
+A: SERVED seq=9 t=21.46 C batt=3712 mV (notified)
+A: ack upto=8 -> STM32
+A: ack upto=9 -> STM32
+A: SERVED seq=10 t=21.47 C batt=3712 mV (notified)
+A: ack upto=9 -> STM32
+A: ack upto=10 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=9867 ok=71 crc fail=3 | served=71
+A: SERVED seq=11 t=21.48 C batt=3712 mV (notified)
+A: ack upto=10 -> STM32
+A: ack upto=11 -> STM32
+A: SERVED seq=12 t=21.49 C batt=3712 mV (notified)
+A: ack upto=11 -> STM32
+A: starting (Lab 7C node). Type y = silent blackout (tin-like), x = clean blackout
+A: advertising ADV_IND as NODE-07, GATT table ready
+A: alive | connected=0 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+A: SERVED seq=15 t=21.52 C batt=3712 mV (advertised)
+A: SERVED seq=16 t=21.53 C batt=3712 mV (advertised)
+A: alive | connected=0 blackout=0 | STM32 uart: bytes=40 ok=2 crc fail=0 | served=2
+A: SERVED seq=17 t=21.54 C batt=3712 mV (advertised)
+A: CONNECTED at 4753 ms
+A: SERVED seq=18 t=21.55 C batt=3712 mV (notified)
+A: ack upto=12 -> STM32
+A: ack upto=12 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=80 ok=4 crc fail=0 | served=4
+A: SERVED seq=19 t=21.56 C batt=3712 mV (notified)
+A: ack upto=12 -> STM32
+A: RESEND seq=13 (notified)
+A: RESEND seq=14 (notified)
+A: RESEND seq=15 (notified)
+A: RESEND seq=16 (notified)
+A: RESEND seq=17 (notified)
+A: ack upto=17 -> STM32
+A: RESEND seq=18 (notified)
+A: SERVED seq=20 t=21.57 C batt=3712 mV (notified)
+A: ack upto=19 -> STM32
+A: starting (Lab 7C node). Type y = silent blackout (tin-like), x = clean blackout
+A: advertising ADV_IND as NODE-07, GATT table ready
+A: alive | connected=0 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+A: SERVED seq=23 t=21.60 C batt=3712 mV (advertised)
+A: CONNECTED at 3087 ms
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=123 ok=1 crc fail=0 | served=1
+A: SERVED seq=0 t=21.37 C batt=3712 mV (notified)
+A: ack upto=65535 -> STM32
+A: ack upto=0 -> STM32
+A: SERVED seq=1 t=21.38 C batt=3712 mV (notified)
+A: ack upto=0 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=163 ok=3 crc fail=0 | served=3
+A: ack upto=1 -> STM32
+A: SERVED seq=2 t=21.39 C batt=3712 mV (notified)
+A: ack upto=1 -> STM32
+A: ack upto=2 -> STM32
+A: SERVED seq=3 t=21.40 C batt=3712 mV (notified)
+A: ack upto=2 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=203 ok=5 crc fail=0 | served=5
+A: ack upto=3 -> STM32
+A: SERVED seq=4 t=21.41 C batt=3712 mV (notified)
+A: ack upto=3 -> STM32
+A: ack upto=4 -> STM32
+A: SERVED seq=5 t=21.42 C batt=3712 mV (notified)
+A: ack upto=4 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=243 ok=7 crc fail=0 | served=7
+A: ack upto=5 -> STM32
+A: SERVED seq=6 t=21.43 C batt=3712 mV (notified)
+A: ack upto=5 -> STM32
+A: ack upto=6 -> STM32
+A: SERVED seq=7 t=21.44 C batt=3712 mV (notified)
+A: ack upto=6 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=283 ok=9 crc fail=0 | served=9
+A: ack upto=7 -> STM32
+A: SERVED seq=8 t=21.45 C batt=3712 mV (notified)
+A: ack upto=7 -> STM32
+A: ack upto=8 -> STM32
+A: SERVED seq=9 t=21.46 C batt=3712 mV (notified)
+A: ack upto=8 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=323 ok=11 crc fail=0 | served=11
+A: ack upto=9 -> STM32
+A: SERVED seq=10 t=21.47 C batt=3712 mV (notified)
+A: ack upto=9 -> STM32
+A: ack upto=10 -> STM32
+A: SERVED seq=11 t=21.48 C batt=3712 mV (notified)
+A: ack upto=10 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=363 ok=13 crc fail=0 | served=13
+A: ack upto=11 -> STM32
+A: SERVED seq=12 t=21.49 C batt=3712 mV (notified)
+A: ack upto=11 -> STM32
+A: ack upto=12 -> STM32
+A: SERVED seq=13 t=21.50 C batt=3712 mV (notified)
+A: ack upto=12 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=403 ok=15 crc fail=0 | served=15
+A: ack upto=13 -> STM32
+A: SERVED seq=14 t=21.51 C batt=3712 mV (notified)
+A: ack upto=13 -> STM32
+A: ack upto=14 -> STM32
+A: SERVED seq=15 t=21.52 C batt=3712 mV (notified)
+A: ack upto=14 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=443 ok=17 crc fail=0 | served=17
+A: ack upto=15 -> STM32
+A: SERVED seq=16 t=21.53 C batt=3712 mV (notified)
+A: ack upto=15 -> STM32
+A: ack upto=16 -> STM32
+A: SERVED seq=17 t=21.54 C batt=3712 mV (notified)
+A: ack upto=16 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=483 ok=19 crc fail=0 | served=19
+A: ack upto=17 -> STM32
+A: SERVED seq=18 t=21.55 C batt=3712 mV (notified)
+A: ack upto=17 -> STM32
+A: ack upto=18 -> STM32
+A: SERVED seq=19 t=21.56 C batt=3712 mV (notified)
+A: ack upto=18 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=523 ok=21 crc fail=0 | served=21
+A: ack upto=19 -> STM32
+A: SERVED seq=20 t=21.57 C batt=3712 mV (notified)
+A: ack upto=19 -> STM32
+A: ack upto=20 -> STM32
+A: SERVED seq=21 t=21.58 C batt=3712 mV (notified)
+A: ack upto=20 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=563 ok=23 crc fail=0 | served=23
+A: ack upto=21 -> STM32
+A: SERVED seq=22 t=21.59 C batt=3712 mV (notified)
+A: ack upto=21 -> STM32
+A: ack upto=22 -> STM32
+A: SERVED seq=23 t=21.60 C batt=3712 mV (notified)
+A: ack upto=22 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=603 ok=25 crc fail=0 | served=25
+A: ack upto=23 -> STM32
+A: SERVED seq=24 t=21.61 C batt=3712 mV (notified)
+A: ack upto=23 -> STM32
+A: ack upto=24 -> STM32
+A: SERVED seq=25 t=21.62 C batt=3712 mV (notified)
+A: ack upto=24 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=643 ok=27 crc fail=0 | served=27
+A: ack upto=25 -> STM32
+A: SERVED seq=26 t=21.63 C batt=3712 mV (notified)
+A: ack upto=25 -> STM32
+A: ack upto=26 -> STM32
+A: SERVED seq=27 t=21.64 C batt=3712 mV (notified)
+A: ack upto=26 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=683 ok=29 crc fail=0 | served=29
+A: ack upto=27 -> STM32
+A: SERVED seq=28 t=21.65 C batt=3712 mV (notified)
+A: ack upto=27 -> STM32
+A: ack upto=28 -> STM32
+A: SERVED seq=29 t=21.66 C batt=3712 mV (notified)
+A: ack upto=28 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=723 ok=31 crc fail=0 | served=31
+A: ack upto=29 -> STM32
+A: SERVED seq=30 t=21.67 C batt=3712 mV (notified)
+A: ack upto=29 -> STM32
+A: ack upto=30 -> STM32
+A: SERVED seq=31 t=21.68 C batt=3712 mV (notified)
+A: ack upto=30 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=763 ok=33 crc fail=0 | served=33
+A: ack upto=31 -> STM32
+A: SERVED seq=32 t=21.69 C batt=3712 mV (notified)
+A: ack upto=31 -> STM32
+A: ack upto=32 -> STM32
+A: SERVED seq=33 t=21.70 C batt=3712 mV (notified)
+A: ack upto=32 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=803 ok=35 crc fail=0 | served=35
+A: ack upto=33 -> STM32
+A: SERVED seq=34 t=21.71 C batt=3712 mV (notified)
+A: ack upto=33 -> STM32
+A: ack upto=34 -> STM32
+A: SERVED seq=35 t=21.72 C batt=3712 mV (notified)
+A: ack upto=34 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=843 ok=37 crc fail=0 | served=37
+A: ack upto=35 -> STM32
+A: SERVED seq=36 t=21.73 C batt=3712 mV (notified)
+A: ack upto=35 -> STM32
+A: ack upto=36 -> STM32
+A: SERVED seq=37 t=21.74 C batt=3712 mV (notified)
+A: ack upto=36 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=883 ok=39 crc fail=0 | served=39
+A: ack upto=37 -> STM32
+A: SERVED seq=38 t=21.75 C batt=3712 mV (notified)
+A: ack upto=37 -> STM32
+A: ack upto=38 -> STM32
+A: SERVED seq=39 t=21.76 C batt=3712 mV (notified)
+A: ack upto=38 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=923 ok=41 crc fail=0 | served=41
+A: ack upto=39 -> STM32
+A: SERVED seq=40 t=21.77 C batt=3712 mV (notified)
+A: ack upto=39 -> STM32
+A: ack upto=40 -> STM32
+A: SERVED seq=41 t=21.78 C batt=3712 mV (notified)
+A: ack upto=40 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=963 ok=43 crc fail=0 | served=43
+A: ack upto=41 -> STM32
+A: SERVED seq=42 t=21.79 C batt=3712 mV (notified)
+A: ack upto=41 -> STM32
+A: ack upto=42 -> STM32
+A: SERVED seq=43 t=21.80 C batt=3712 mV (notified)
+A: ack upto=42 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=1003 ok=45 crc fail=0 | served=45
+A: ack upto=43 -> STM32
+A: SERVED seq=44 t=21.81 C batt=3712 mV (notified)
+A: ack upto=43 -> STM32
+A: ack upto=44 -> STM32
+A: SERVED seq=45 t=21.82 C batt=3712 mV (notified)
+A: ack upto=44 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=1043 ok=47 crc fail=0 | served=47
+A: ack upto=45 -> STM32
+A: SERVED seq=46 t=21.83 C batt=3712 mV (notified)
+A: ack upto=45 -> STM32
+A: ack upto=46 -> STM32
+A: SERVED seq=47 t=21.84 C batt=3712 mV (notified)
+A: ack upto=46 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=1083 ok=49 crc fail=0 | served=49
+A: ack upto=47 -> STM32
+A: SERVED seq=48 t=21.85 C batt=3712 mV (notified)
+A: ack upto=47 -> STM32
+A: ack upto=48 -> STM32
+A: SERVED seq=49 t=21.86 C batt=3712 mV (notified)
+A: ack upto=48 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=1123 ok=51 crc fail=0 | served=51
+A: ack upto=49 -> STM32
+A: SERVED seq=50 t=21.87 C batt=3712 mV (notified)
+A: ack upto=49 -> STM32
+A: ack upto=50 -> STM32
+A: SERVED seq=51 t=21.88 C batt=3712 mV (notified)
+A: ack upto=50 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=1163 ok=53 crc fail=0 | served=53
+A: ack upto=51 -> STM32
+A: SERVED seq=52 t=21.89 C batt=3712 mV (notified)
+A: ack upto=51 -> STM32
+A: ack upto=52 -> STM32
+A: SERVED seq=53 t=21.90 C batt=3712 mV (notified)
+A: ack upto=52 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=1203 ok=55 crc fail=0 | served=55
+A: ack upto=53 -> STM32
+A: SERVED seq=54 t=21.91 C batt=3712 mV (notified)
+A: ack upto=53 -> STM32
+A: ack upto=54 -> STM32
+A: SERVED seq=55 t=21.92 C batt=3712 mV (notified)
+A: ack upto=54 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=1243 ok=57 crc fail=0 | served=57
+A: starting (Lab 7C node). Type y = silent blackout (tin-like), x = clean blackout
+A: advertising ADV_IND as NODE-07, GATT table ready
+A: alive | connected=0 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+A: CONNECTED at 2037 ms
+A: SERVED seq=68 t=22.05 C batt=3712 mV (notified)
+A: ack upto=55 -> STM32
+A: RESEND seq=56 (notified)
+A: RESEND seq=57 (notified)
+A: RESEND seq=58 (notified)
+A: RESEND seq=59 (notified)
+A: SERVED seq=69 t=22.06 C batt=3712 mV (notified)
+A: ack upto=59 -> STM32
+A: RESEND seq=60 (notified)
+A: RESEND seq=61 (notified)
+A: RESEND seq=62 (notified)
+A: RESEND seq=63 (notified)
+A: RESEND seq=64 (notified)
+A: RESEND seq=65 (notified)
+A: RESEND seq=66 (notified)
+A: RESEND seq=67 (notified)
+A: RESEND seq=68 (notified)
+A: ack upto=67 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=300 ok=15 crc fail=0 | served=2
+A: SERVED seq=70 t=22.07 C batt=3712 mV (notified)
+A: ack upto=69 -> STM32
+A: ack upto=70 -> STM32
+A: SERVED seq=71 t=22.08 C batt=3712 mV (notified)
+A: ack upto=70 -> STM32
+A: ack upto=71 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=340 ok=17 crc fail=0 | served=4
+A: SERVED seq=72 t=22.09 C batt=3712 mV (notified)
+A: ack upto=71 -> STM32
+A: ack upto=72 -> STM32
+A: SERVED seq=73 t=22.10 C batt=3712 mV (notified)
+A: ack upto=72 -> STM32
+A: ack upto=73 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=380 ok=19 crc fail=0 | served=6
+A: SERVED seq=74 t=22.11 C batt=3712 mV (notified)
+A: ack upto=73 -> STM32
+A: ack upto=74 -> STM32
+A: SERVED seq=75 t=22.12 C batt=3712 mV (notified)
+A: ack upto=74 -> STM32
+A: ack upto=75 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=420 ok=21 crc fail=0 | served=8
+A: SERVED seq=76 t=22.13 C batt=3712 mV (notified)
+A: ack upto=75 -> STM32
+A: ack upto=76 -> STM32
+A: SERVED seq=77 t=22.14 C batt=3712 mV (notified)
+A: ack upto=76 -> STM32
+A: ack upto=77 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=460 ok=23 crc fail=0 | served=10
+A: SERVED seq=78 t=22.15 C batt=3712 mV (notified)
+A: ack upto=77 -> STM32
+A: ack upto=78 -> STM32
+A: SERVED seq=79 t=22.16 C batt=3712 mV (notified)
+A: ack upto=78 -> STM32
+A: ack upto=79 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=500 ok=25 crc fail=0 | served=12
+A: SERVED seq=80 t=22.17 C batt=3712 mV (notified)
+A: ack upto=79 -> STM32
+A: ack upto=80 -> STM32
+A: SERVED seq=81 t=22.18 C batt=3712 mV (notified)
+A: ack upto=80 -> STM32
+A: ack upto=81 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=540 ok=27 crc fail=0 | served=14
+A: SERVED seq=82 t=22.19 C batt=3712 mV (notified)
+A: ack upto=81 -> STM32
+A: ack upto=82 -> STM32
+A: SERVED seq=83 t=22.20 C batt=3712 mV (notified)
+A: ack upto=82 -> STM32
+A: ack upto=83 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=580 ok=29 crc fail=0 | served=16
+A: SERVED seq=84 t=22.21 C batt=3712 mV (notified)
+A: ack upto=83 -> STM32
+A: ack upto=84 -> STM32
+A: SERVED seq=85 t=22.22 C batt=3712 mV (notified)
+A: ack upto=84 -> STM32
+A: ack upto=85 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=620 ok=31 crc fail=0 | served=18
+A: SERVED seq=86 t=22.23 C batt=3712 mV (notified)
+A: ack upto=85 -> STM32
+A: ack upto=86 -> STM32
+A: SERVED seq=87 t=22.24 C batt=3712 mV (notified)
+A: ack upto=86 -> STM32
+A: ack upto=87 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=660 ok=33 crc fail=0 | served=20
+A: SERVED seq=88 t=22.25 C batt=3712 mV (notified)
+A: ack upto=87 -> STM32
+A: ack upto=88 -> STM32
+A: SERVED seq=89 t=22.26 C batt=3712 mV (notified)
+A: ack upto=88 -> STM32
+A: starting (Lab 7C node). Type y = silent blackout (tin-like), x = clean blackout
+A: advertising ADV_IND as NODE-07, GATT table ready
+A: CONNECTED at 1918 ms
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+A: SERVED seq=103 t=21.40 C batt=3712 mV (notified)
+A: ack upto=89 -> STM32
+A: ack upto=89 -> STM32
+A: RESEND seq=90 (notified)
+A: RESEND seq=91 (notified)
+A: RESEND seq=92 (notified)
+A: RESEND seq=93 (notified)
+A: RESEND seq=94 (notified)
+A: RESEND seq=95 (notified)
+A: RESEND seq=96 (notified)
+A: RESEND seq=97 (notified)
+A: SERVED seq=104 t=21.41 C batt=3712 mV (notified)
+A: RESEND seq=98 (notified)
+A: ack upto=97 -> STM32
+A: RESEND seq=99 (notified)
+A: RESEND seq=100 (notified)
+A: RESEND seq=101 (notified)
+A: RESEND seq=102 (notified)
+A: ack upto=102 -> STM32
+A: RESEND seq=103 (notified)
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=320 ok=16 crc fail=0 | served=2
+A: SERVED seq=105 t=21.42 C batt=3712 mV (notified)
+A: ack upto=104 -> STM32
+A: ack upto=105 -> STM32
+A: SERVED seq=106 t=21.43 C batt=3712 mV (notified)
+A: ack upto=105 -> STM32
+A: ack upto=106 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=360 ok=18 crc fail=0 | served=4
+A: SERVED seq=107 t=21.44 C batt=3712 mV (notified)
+A: ack upto=106 -> STM32
+A: ack upto=107 -> STM32
+A: SERVED seq=108 t=21.45 C batt=3712 mV (notified)
+A: ack upto=107 -> STM32
+A: ack upto=108 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=400 ok=20 crc fail=0 | served=6
+A: SERVED seq=109 t=21.46 C batt=3712 mV (notified)
+A: ack upto=108 -> STM32
+A: ack upto=109 -> STM32
+A: SERVED seq=110 t=21.47 C batt=3712 mV (notified)
+A: ack upto=109 -> STM32
+A: ack upto=110 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=440 ok=22 crc fail=0 | served=8
+A: SERVED seq=111 t=21.48 C batt=3712 mV (notified)
+A: ack upto=110 -> STM32
+A: ack upto=111 -> STM32
+A: SERVED seq=112 t=21.49 C batt=3712 mV (notified)
+A: ack upto=111 -> STM32
+A: ack upto=112 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=480 ok=24 crc fail=0 | served=10
+A: SERVED seq=113 t=21.50 C batt=3712 mV (notified)
+A: ack upto=112 -> STM32
+A: ack upto=113 -> STM32
+A: SERVED seq=114 t=21.51 C batt=3712 mV (notified)
+A: ack upto=113 -> STM32
+A: ack upto=114 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=520 ok=26 crc fail=0 | served=12
+A: SERVED seq=115 t=21.52 C batt=3712 mV (notified)
+A: ack upto=114 -> STM32
+A: ack upto=115 -> STM32
+A: SERVED seq=116 t=21.53 C batt=3712 mV (notified)
+A: ack upto=115 -> STM32
+A: ack upto=116 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=560 ok=28 crc fail=0 | served=14
+A: SERVED seq=117 t=21.54 C batt=3712 mV (notified)
+A: ack upto=116 -> STM32
+A: ack upto=117 -> STM32
+A: SERVED seq=118 t=21.55 C batt=3712 mV (notified)
+A: ack upto=117 -> STM32
+A: ack upto=118 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=600 ok=30 crc fail=0 | served=16
+A: SERVED seq=119 t=21.56 C batt=3712 mV (notified)
+A: ack upto=118 -> STM32
+A: ack upto=119 -> STM32
+A: SERVED seq=120 t=21.57 C batt=3712 mV (notified)
+A: ack upto=119 -> STM32
+A: ack upto=120 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=640 ok=32 crc fail=0 | served=18
+A: SERVED seq=121 t=21.58 C batt=3712 mV (notified)
+A: ack upto=120 -> STM32
+A: ack upto=121 -> STM32
+A: SERVED seq=122 t=21.59 C batt=3712 mV (notified)
+A: ack upto=121 -> STM32
+A: ack upto=122 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=680 ok=34 crc fail=0 | served=20
+A: SERVED seq=123 t=21.60 C batt=3712 mV (notified)
+A: ack upto=122 -> STM32
+A: ack upto=123 -> STM32
+A: SERVED seq=124 t=21.61 C batt=3712 mV (notified)
+A: ack upto=123 -> STM32
+A: ack upto=124 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=720 ok=36 crc fail=0 | served=22
+A: SERVED seq=125 t=21.62 C batt=3712 mV (notified)
+A: ack upto=124 -> STM32
+A: starting (Lab 7C node). Type y = silent blackout (tin-like), x = clean blackout
+A: advertising ADV_IND as NODE-07, GATT table ready
+A: alive | connected=0 blackout=0 | STM32 uart: bytes=0 ok=0 crc fail=0 | served=0
+A: SERVED seq=138 t=21.75 C batt=3712 mV (advertised)
+A: CONNECTED at 2424 ms
+A: ack upto=125 -> STM32
+A: RESEND seq=126 (notified)
+A: RESEND seq=127 (notified)
+A: RESEND seq=128 (notified)
+A: SERVED seq=139 t=21.76 C batt=3712 mV (notified)
+A: ack upto=128 -> STM32
+A: RESEND seq=129 (notified)
+A: RESEND seq=130 (notified)
+A: RESEND seq=131 (notified)
+A: RESEND seq=132 (notified)
+A: RESEND seq=133 (notified)
+A: RESEND seq=134 (notified)
+A: RESEND seq=135 (notified)
+A: RESEND seq=136 (notified)
+A: RESEND seq=137 (notified)
+A: ack upto=136 -> STM32
+A: RESEND seq=138 (notified)
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=300 ok=15 crc fail=0 | served=2
+A: SERVED seq=140 t=21.77 C batt=3712 mV (notified)
+A: ack upto=139 -> STM32
+A: ack upto=140 -> STM32
+A: SERVED seq=141 t=21.78 C batt=3712 mV (notified)
+A: ack upto=140 -> STM32
+A: ack upto=141 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=340 ok=17 crc fail=0 | served=4
+A: SERVED seq=142 t=21.79 C batt=3712 mV (notified)
+A: ack upto=141 -> STM32
+A: ack upto=142 -> STM32
+A: SERVED seq=143 t=21.80 C batt=3712 mV (notified)
+A: ack upto=142 -> STM32
+A: ack upto=143 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=380 ok=19 crc fail=0 | served=6
+A: SERVED seq=144 t=21.81 C batt=3712 mV (notified)
+A: ack upto=143 -> STM32
+A: ack upto=144 -> STM32
+A: SERVED seq=145 t=21.82 C batt=3712 mV (notified)
+A: ack upto=144 -> STM32
+A: ack upto=145 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=420 ok=21 crc fail=0 | served=8
+A: SERVED seq=146 t=21.83 C batt=3712 mV (notified)
+A: ack upto=145 -> STM32
+A: ack upto=146 -> STM32
+A: SERVED seq=147 t=21.84 C batt=3712 mV (notified)
+A: ack upto=146 -> STM32
+A: ack upto=147 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=460 ok=23 crc fail=0 | served=10
+A: SERVED seq=148 t=21.85 C batt=3712 mV (notified)
+A: ack upto=147 -> STM32
+A: ack upto=148 -> STM32
+A: SERVED seq=149 t=21.86 C batt=3712 mV (notified)
+A: ack upto=148 -> STM32
+A: ack upto=149 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=500 ok=25 crc fail=0 | served=12
+A: SERVED seq=150 t=21.87 C batt=3712 mV (notified)
+A: ack upto=149 -> STM32
+A: ack upto=150 -> STM32
+A: SERVED seq=151 t=21.88 C batt=3712 mV (notified)
+A: ack upto=150 -> STM32
+A: ack upto=151 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=540 ok=27 crc fail=0 | served=14
+A: SERVED seq=152 t=21.89 C batt=3712 mV (notified)
+A: ack upto=151 -> STM32
+A: ack upto=152 -> STM32
+A: SERVED seq=153 t=21.90 C batt=3712 mV (notified)
+A: ack upto=152 -> STM32
+A: ack upto=153 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=580 ok=29 crc fail=0 | served=16
+A: SERVED seq=154 t=21.91 C batt=3712 mV (notified)
+A: ack upto=153 -> STM32
+A: ack upto=154 -> STM32
+A: SERVED seq=155 t=21.92 C batt=3712 mV (notified)
+A: ack upto=154 -> STM32
+A: ack upto=155 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=620 ok=31 crc fail=0 | served=18
+A: SERVED seq=156 t=21.93 C batt=3712 mV (notified)
+A: ack upto=155 -> STM32
+A: ack upto=156 -> STM32
+A: SERVED seq=157 t=21.94 C batt=3712 mV (notified)
+A: ack upto=156 -> STM32
+A: ack upto=157 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=660 ok=33 crc fail=0 | served=20
+A: SERVED seq=158 t=21.95 C batt=3712 mV (notified)
+A: ack upto=157 -> STM32
+A: ack upto=158 -> STM32
+A: SERVED seq=159 t=21.96 C batt=3712 mV (notified)
+A: ack upto=158 -> STM32
+A: ack upto=159 -> STM32
+A: alive | connected=1 blackout=0 | STM32 uart: bytes=700 ok=35 crc fail=0 | served=22
+A: SERVED seq=160 t=21.97 C batt=3712 mV (notified)
+A: ack upto=159 -> STM32
+
+------------------------------------------ BOARD B ------------------------------------------
+
+B alive: state=STREAMING forwarded=60 echoes=0 | STM32 uart: bytes=2377 ok=120 crc fail=0
+B alive: state=STREAMING forwarded=60 echoes=0 | STM32 uart: bytes=2594 ok=120 crc fail=0
+B: [73372 ms] received seq=0  t=21.37 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=61 echoes=0 | STM32 uart: bytes=2606 ok=122 crc fail=0
+B: [74362 ms] received seq=1  t=21.38 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [75352 ms] received seq=2  t=21.39 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=63 echoes=0 | STM32 uart: bytes=2630 ok=126 crc fail=0
+B: [76372 ms] received seq=3  t=21.40 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [77362 ms] received seq=4  t=21.41 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=65 echoes=0 | STM32 uart: bytes=2654 ok=130 crc fail=0
+B: [78352 ms] received seq=5  t=21.42 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [79372 ms] received seq=6  t=21.43 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=67 echoes=0 | STM32 uart: bytes=2678 ok=134 crc fail=0
+B: [80362 ms] received seq=7  t=21.44 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [81352 ms] received seq=8  t=21.45 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=69 echoes=0 | STM32 uart: bytes=2702 ok=138 crc fail=0
+B: [82372 ms] received seq=9  t=21.46 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [83362 ms] received seq=10  t=21.47 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=71 echoes=0 | STM32 uart: bytes=2726 ok=142 crc fail=0
+B: [84352 ms] received seq=11  t=21.48 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [85372 ms] received seq=12  t=21.49 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=73 echoes=0 | STM32 uart: bytes=2750 ok=146 crc fail=0
+B alive: state=STREAMING forwarded=73 echoes=0 | STM32 uart: bytes=2774 ok=150 crc fail=0
+B: DISCONNECTED at 89782 ms, reason=520
+B: link lost
+B: [89782 ms] state -> BACKOFF
+B alive: state=BACKOFF forwarded=73 echoes=0 | STM32 uart: bytes=2798 ok=154 crc fail=0
+B: [90784 ms] state -> SCAN
+B: found NODE-07 at 90:70:69:34:b5:55
+B: [90869 ms] state -> CONNECTING
+B: REQUEST  interval=30.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 60.0 ms -> LEGAL
+B: CONNECTED at 91072 ms
+B: [91072 ms] state -> DISCOVERING
+B: [91552 ms] state -> SUBSCRIBING
+B: GRANTED  interval=30.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 60.0 ms -> LEGAL
+B: [91792 ms] state -> STREAMING
+B alive: state=STREAMING forwarded=73 echoes=0 | STM32 uart: bytes=2822 ok=158 crc fail=0
+B: [92362 ms] received seq=19  t=21.56 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [92392 ms] received seq=13  t=21.50 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [92452 ms] received seq=14  t=21.51 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [92512 ms] received seq=15  t=21.52 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [92572 ms] received seq=16  t=21.53 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [92632 ms] received seq=17  t=21.54 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [92872 ms] received seq=18  t=21.55 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-25 dBm
+B: [93352 ms] received seq=20  t=21.57 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-25 dBm
+B alive: state=STREAMING forwarded=81 echoes=0 | STM32 uart: bytes=2846 ok=162 crc fail=0
+B: starting (Lab 7 gateway, GATT client)
+B: keys 1..5 = 15/30/100/500 ms lat 0, 100 ms lat 4
+B: REQUEST  interval=30.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 60.0 ms -> LEGAL
+B: [1567 ms] state -> SCAN
+B: found NODE-07 at 90:70:69:34:b5:55
+B: [1630 ms] state -> CONNECTING
+B: REQUEST  interval=30.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 60.0 ms -> LEGAL
+B: CONNECTED at 1822 ms
+B: [1823 ms] state -> DISCOVERING
+B: [2302 ms] state -> SUBSCRIBING
+B alive: state=SUBSCRIBING forwarded=0 echoes=0 | STM32 uart: bytes=19 ok=0 crc fail=0
+B: GRANTED  interval=30.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 60.0 ms -> LEGAL
+B: [2542 ms] state -> STREAMING
+B: [3624 ms] received seq=0  t=21.37 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=1 echoes=0 | STM32 uart: bytes=31 ok=2 crc fail=0
+B: [4612 ms] received seq=1  t=21.38 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [5632 ms] received seq=2  t=21.39 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=3 echoes=0 | STM32 uart: bytes=55 ok=6 crc fail=0
+B: [6622 ms] received seq=3  t=21.40 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [7612 ms] received seq=4  t=21.41 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=5 echoes=0 | STM32 uart: bytes=79 ok=10 crc fail=0
+B: [8632 ms] received seq=5  t=21.42 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B: [9622 ms] received seq=6  t=21.43 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=7 echoes=0 | STM32 uart: bytes=103 ok=14 crc fail=0
+B: [10612 ms] received seq=7  t=21.44 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [11632 ms] received seq=8  t=21.45 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=9 echoes=0 | STM32 uart: bytes=127 ok=18 crc fail=0
+B: [12622 ms] received seq=9  t=21.46 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [13612 ms] received seq=10  t=21.47 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-32 dBm
+B alive: state=STREAMING forwarded=11 echoes=0 | STM32 uart: bytes=151 ok=22 crc fail=0
+B: [14632 ms] received seq=11  t=21.48 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-36 dBm
+B: [15622 ms] received seq=12  t=21.49 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=13 echoes=0 | STM32 uart: bytes=175 ok=26 crc fail=0
+B: [16612 ms] received seq=13  t=21.50 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-31 dBm
+B: [17632 ms] received seq=14  t=21.51 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-30 dBm
+B alive: state=STREAMING forwarded=15 echoes=0 | STM32 uart: bytes=199 ok=30 crc fail=0
+B: [18622 ms] received seq=15  t=21.52 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-35 dBm
+B: [19612 ms] received seq=16  t=21.53 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-30 dBm
+B alive: state=STREAMING forwarded=17 echoes=0 | STM32 uart: bytes=223 ok=34 crc fail=0
+B: [20632 ms] received seq=17  t=21.54 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [21622 ms] received seq=18  t=21.55 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-31 dBm
+B alive: state=STREAMING forwarded=19 echoes=0 | STM32 uart: bytes=247 ok=38 crc fail=0
+B: [22612 ms] received seq=19  t=21.56 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-44 dBm
+B: [23632 ms] received seq=20  t=21.57 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-43 dBm
+B alive: state=STREAMING forwarded=21 echoes=0 | STM32 uart: bytes=271 ok=42 crc fail=0
+B: [24622 ms] received seq=21  t=21.58 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-41 dBm
+B: [25612 ms] received seq=22  t=21.59 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-32 dBm
+B alive: state=STREAMING forwarded=23 echoes=0 | STM32 uart: bytes=295 ok=46 crc fail=0
+B: [26632 ms] received seq=23  t=21.60 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B: [27622 ms] received seq=24  t=21.61 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-25 dBm
+B alive: state=STREAMING forwarded=25 echoes=0 | STM32 uart: bytes=319 ok=50 crc fail=0
+B: [28612 ms] received seq=25  t=21.62 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [29632 ms] received seq=26  t=21.63 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=27 echoes=0 | STM32 uart: bytes=343 ok=54 crc fail=0
+B: [30622 ms] received seq=27  t=21.64 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [31612 ms] received seq=28  t=21.65 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B alive: state=STREAMING forwarded=29 echoes=0 | STM32 uart: bytes=367 ok=58 crc fail=0
+B: [32632 ms] received seq=29  t=21.66 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [33622 ms] received seq=30  t=21.67 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=31 echoes=0 | STM32 uart: bytes=391 ok=62 crc fail=0
+B: [34612 ms] received seq=31  t=21.68 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [35632 ms] received seq=32  t=21.69 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B alive: state=STREAMING forwarded=33 echoes=0 | STM32 uart: bytes=415 ok=66 crc fail=0
+B: [36622 ms] received seq=33  t=21.70 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [37612 ms] received seq=34  t=21.71 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B alive: state=STREAMING forwarded=35 echoes=0 | STM32 uart: bytes=439 ok=70 crc fail=0
+B: [38632 ms] received seq=35  t=21.72 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-25 dBm
+B: [39622 ms] received seq=36  t=21.73 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-25 dBm
+B alive: state=STREAMING forwarded=37 echoes=0 | STM32 uart: bytes=463 ok=74 crc fail=0
+B: [40612 ms] received seq=37  t=21.74 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [41632 ms] received seq=38  t=21.75 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-25 dBm
+B alive: state=STREAMING forwarded=39 echoes=0 | STM32 uart: bytes=487 ok=78 crc fail=0
+B: [42622 ms] received seq=39  t=21.76 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B: [43612 ms] received seq=40  t=21.77 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=41 echoes=0 | STM32 uart: bytes=511 ok=82 crc fail=0
+B: [44632 ms] received seq=41  t=21.78 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [45622 ms] received seq=42  t=21.79 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=43 echoes=0 | STM32 uart: bytes=535 ok=86 crc fail=0
+B: [46612 ms] received seq=43  t=21.80 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [47632 ms] received seq=44  t=21.81 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B alive: state=STREAMING forwarded=45 echoes=0 | STM32 uart: bytes=559 ok=90 crc fail=0
+B: [48622 ms] received seq=45  t=21.82 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [49612 ms] received seq=46  t=21.83 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B alive: state=STREAMING forwarded=47 echoes=0 | STM32 uart: bytes=583 ok=94 crc fail=0
+B: [50632 ms] received seq=47  t=21.84 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B: [51622 ms] received seq=48  t=21.85 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=49 echoes=0 | STM32 uart: bytes=607 ok=98 crc fail=0
+B: [52612 ms] received seq=49  t=21.86 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [53632 ms] received seq=50  t=21.87 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=51 echoes=0 | STM32 uart: bytes=631 ok=102 crc fail=0
+B: [54622 ms] received seq=51  t=21.88 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [55612 ms] received seq=52  t=21.89 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=53 echoes=0 | STM32 uart: bytes=655 ok=106 crc fail=0
+B: [56632 ms] received seq=53  t=21.90 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B: [57622 ms] received seq=54  t=21.91 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-30 dBm
+B alive: state=STREAMING forwarded=55 echoes=0 | STM32 uart: bytes=679 ok=110 crc fail=0
+B: [58612 ms] received seq=55  t=21.92 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=56 echoes=0 | STM32 uart: bytes=703 ok=114 crc fail=0
+B alive: state=STREAMING forwarded=56 echoes=0 | STM32 uart: bytes=727 ok=118 crc fail=0
+B: DISCONNECTED at 62842 ms, reason=520
+B: link lost
+B: [62843 ms] state -> BACKOFF
+B: [63845 ms] state -> SCAN
+B alive: state=SCAN forwarded=56 echoes=0 | STM32 uart: bytes=751 ok=122 crc fail=0
+B alive: state=SCAN forwarded=56 echoes=0 | STM32 uart: bytes=775 ok=126 crc fail=0
+B alive: state=SCAN forwarded=56 echoes=0 | STM32 uart: bytes=799 ok=130 crc fail=0
+B alive: state=SCAN forwarded=56 echoes=0 | STM32 uart: bytes=823 ok=134 crc fail=0
+B: found NODE-07 at 90:70:69:34:b5:55
+B: [71445 ms] state -> CONNECTING
+B: REQUEST  interval=30.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 60.0 ms -> LEGAL
+B: CONNECTED at 71632 ms
+B: [71633 ms] state -> DISCOVERING
+B: [72112 ms] state -> SUBSCRIBING
+B: GRANTED  interval=30.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 60.0 ms -> LEGAL
+B: [72352 ms] state -> STREAMING
+B alive: state=STREAMING forwarded=56 echoes=0 | STM32 uart: bytes=847 ok=138 crc fail=0
+B: [72412 ms] received seq=56  t=21.93 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [72472 ms] received seq=57  t=21.94 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [72532 ms] received seq=58  t=21.95 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [72592 ms] received seq=59  t=21.96 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [72622 ms] received seq=69  t=22.06 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [72652 ms] received seq=60  t=21.97 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [72712 ms] received seq=61  t=21.98 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [72772 ms] received seq=62  t=21.99 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [72832 ms] received seq=63  t=22.00 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [72892 ms] received seq=64  t=22.01 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [72952 ms] received seq=65  t=22.02 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [73012 ms] received seq=66  t=22.03 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [73072 ms] received seq=67  t=22.04 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [73132 ms] received seq=68  t=22.05 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [73612 ms] received seq=70  t=22.07 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-31 dBm
+B alive: state=STREAMING forwarded=71 echoes=0 | STM32 uart: bytes=871 ok=142 crc fail=0
+B: [74632 ms] received seq=71  t=22.08 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [75622 ms] received seq=72  t=22.09 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=73 echoes=0 | STM32 uart: bytes=895 ok=146 crc fail=0
+B: [76612 ms] received seq=73  t=22.10 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [77632 ms] received seq=74  t=22.11 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=75 echoes=0 | STM32 uart: bytes=919 ok=150 crc fail=0
+B: [78622 ms] received seq=75  t=22.12 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B: [79612 ms] received seq=76  t=22.13 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=77 echoes=0 | STM32 uart: bytes=943 ok=154 crc fail=0
+B: [80632 ms] received seq=77  t=22.14 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-30 dBm
+B: [81622 ms] received seq=78  t=22.15 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=79 echoes=0 | STM32 uart: bytes=967 ok=158 crc fail=0
+B: [82612 ms] received seq=79  t=22.16 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [83632 ms] received seq=80  t=22.17 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-31 dBm
+B alive: state=STREAMING forwarded=81 echoes=0 | STM32 uart: bytes=991 ok=162 crc fail=0
+B: [84622 ms] received seq=81  t=22.18 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-30 dBm
+B: [85612 ms] received seq=82  t=22.19 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-30 dBm
+B alive: state=STREAMING forwarded=83 echoes=0 | STM32 uart: bytes=1015 ok=166 crc fail=0
+B: [86632 ms] received seq=83  t=22.20 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [87622 ms] received seq=84  t=22.21 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=85 echoes=0 | STM32 uart: bytes=1039 ok=170 crc fail=0
+B: [88612 ms] received seq=85  t=22.22 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [89632 ms] received seq=86  t=22.23 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=87 echoes=0 | STM32 uart: bytes=1063 ok=174 crc fail=0
+B: [90622 ms] received seq=87  t=22.24 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B: [91612 ms] received seq=88  t=22.25 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=89 echoes=0 | STM32 uart: bytes=1087 ok=178 crc fail=0
+B: [92632 ms] received seq=89  t=22.26 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=90 echoes=0 | STM32 uart: bytes=1111 ok=182 crc fail=0
+B alive: state=STREAMING forwarded=90 echoes=0 | STM32 uart: bytes=1135 ok=186 crc fail=0
+B: DISCONNECTED at 97072 ms, reason=520
+B: link lost
+B: [97073 ms] state -> BACKOFF
+B: [98075 ms] state -> SCAN
+B alive: state=SCAN forwarded=90 echoes=0 | STM32 uart: bytes=1159 ok=190 crc fail=0
+B alive: state=SCAN forwarded=90 echoes=0 | STM32 uart: bytes=1183 ok=194 crc fail=0
+B alive: state=SCAN forwarded=90 echoes=0 | STM32 uart: bytes=1207 ok=198 crc fail=0
+B alive: state=SCAN forwarded=90 echoes=0 | STM32 uart: bytes=1231 ok=202 crc fail=0
+B: found NODE-07 at 90:70:69:34:b5:55
+B: [106076 ms] state -> CONNECTING
+B: REQUEST  interval=30.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 60.0 ms -> LEGAL
+B: CONNECTED at 106252 ms
+B: [106252 ms] state -> DISCOVERING
+B: [106732 ms] state -> SUBSCRIBING
+B alive: state=SUBSCRIBING forwarded=90 echoes=0 | STM32 uart: bytes=1255 ok=206 crc fail=0
+B: GRANTED  interval=30.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 60.0 ms -> LEGAL
+B: [106972 ms] state -> STREAMING
+B: [107152 ms] received seq=90  t=22.27 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [107212 ms] received seq=91  t=22.28 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [107272 ms] received seq=92  t=22.29 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [107332 ms] received seq=93  t=22.30 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [107392 ms] received seq=94  t=22.31 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [107452 ms] received seq=95  t=22.32 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [107512 ms] received seq=96  t=22.33 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [107572 ms] received seq=97  t=22.34 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [107632 ms] received seq=104  t=21.41 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [107634 ms] received seq=98  t=22.35 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [107692 ms] received seq=99  t=22.36 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [107752 ms] received seq=100  t=21.37 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [107812 ms] received seq=101  t=21.38 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [107872 ms] received seq=102  t=21.39 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [108142 ms] received seq=103  t=21.40 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [108622 ms] received seq=105  t=21.42 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=106 echoes=0 | STM32 uart: bytes=1285 ok=211 crc fail=0
+B: [109612 ms] received seq=106  t=21.43 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B: [110632 ms] received seq=107  t=21.44 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B alive: state=STREAMING forwarded=108 echoes=0 | STM32 uart: bytes=1309 ok=215 crc fail=0
+B: [111622 ms] received seq=108  t=21.45 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [112612 ms] received seq=109  t=21.46 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B alive: state=STREAMING forwarded=110 echoes=0 | STM32 uart: bytes=1333 ok=219 crc fail=0
+B: [113632 ms] received seq=110  t=21.47 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-30 dBm
+B: [114622 ms] received seq=111  t=21.48 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-33 dBm
+B alive: state=STREAMING forwarded=112 echoes=0 | STM32 uart: bytes=1357 ok=223 crc fail=0
+B: [115612 ms] received seq=112  t=21.49 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-43 dBm
+B: [116632 ms] received seq=113  t=21.50 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-53 dBm
+B alive: state=STREAMING forwarded=114 echoes=0 | STM32 uart: bytes=1381 ok=227 crc fail=0
+B: [117622 ms] received seq=114  t=21.51 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-24 dBm
+B: [118612 ms] received seq=115  t=21.52 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-25 dBm
+B alive: state=STREAMING forwarded=116 echoes=0 | STM32 uart: bytes=1405 ok=231 crc fail=0
+B: [119632 ms] received seq=116  t=21.53 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-25 dBm
+B: [120622 ms] received seq=117  t=21.54 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B alive: state=STREAMING forwarded=118 echoes=0 | STM32 uart: bytes=1429 ok=235 crc fail=0
+B: [121612 ms] received seq=118  t=21.55 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [122632 ms] received seq=119  t=21.56 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B alive: state=STREAMING forwarded=120 echoes=0 | STM32 uart: bytes=1453 ok=239 crc fail=0
+B: [123622 ms] received seq=120  t=21.57 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-25 dBm
+B: [124612 ms] received seq=121  t=21.58 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=122 echoes=0 | STM32 uart: bytes=1477 ok=243 crc fail=0
+B: [125632 ms] received seq=122  t=21.59 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-25 dBm
+B: [126622 ms] received seq=123  t=21.60 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B alive: state=STREAMING forwarded=124 echoes=0 | STM32 uart: bytes=1501 ok=247 crc fail=0
+B: [127612 ms] received seq=124  t=21.61 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-24 dBm
+B: [128632 ms] received seq=125  t=21.62 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-24 dBm
+B alive: state=STREAMING forwarded=126 echoes=0 | STM32 uart: bytes=1525 ok=251 crc fail=0
+B alive: state=STREAMING forwarded=126 echoes=0 | STM32 uart: bytes=1549 ok=255 crc fail=0
+B alive: state=STREAMING forwarded=126 echoes=0 | STM32 uart: bytes=1573 ok=259 crc fail=0
+B: DISCONNECTED at 133072 ms, reason=520
+B: link lost
+B: [133073 ms] state -> BACKOFF
+B: [134075 ms] state -> SCAN
+B alive: state=SCAN forwarded=126 echoes=0 | STM32 uart: bytes=1597 ok=263 crc fail=0
+B alive: state=SCAN forwarded=126 echoes=0 | STM32 uart: bytes=1621 ok=267 crc fail=0
+B alive: state=SCAN forwarded=126 echoes=0 | STM32 uart: bytes=1645 ok=271 crc fail=0
+B alive: state=SCAN forwarded=126 echoes=0 | STM32 uart: bytes=1669 ok=275 crc fail=0
+B: found NODE-07 at 90:70:69:34:b5:55
+B: [141001 ms] state -> CONNECTING
+B: REQUEST  interval=30.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 60.0 ms -> LEGAL
+B: CONNECTED at 141682 ms
+B: [141683 ms] state -> DISCOVERING
+B: [142162 ms] state -> SUBSCRIBING
+B: GRANTED  interval=30.00 ms latency=0 timeout=4000 ms | 2 x interval x (1+latency) = 60.0 ms -> LEGAL
+B: [142402 ms] state -> STREAMING
+B: [142462 ms] received seq=126  t=21.63 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [142522 ms] received seq=127  t=21.64 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [142582 ms] received seq=128  t=21.65 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [142612 ms] received seq=139  t=21.76 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [142642 ms] received seq=129  t=21.66 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [142702 ms] received seq=130  t=21.67 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=132 echoes=0 | STM32 uart: bytes=1693 ok=279 crc fail=0
+B: [142762 ms] received seq=131  t=21.68 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [142822 ms] received seq=132  t=21.69 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [142882 ms] received seq=133  t=21.70 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [142942 ms] received seq=134  t=21.71 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [143002 ms] received seq=135  t=21.72 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [143062 ms] received seq=136  t=21.73 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [143122 ms] received seq=137  t=21.74 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [143182 ms] received seq=138  t=21.75 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [143632 ms] received seq=140  t=21.77 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-25 dBm
+B: [144622 ms] received seq=141  t=21.78 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=142 echoes=0 | STM32 uart: bytes=1717 ok=283 crc fail=0
+B: [145612 ms] received seq=142  t=21.79 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [146632 ms] received seq=143  t=21.80 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=144 echoes=0 | STM32 uart: bytes=1741 ok=287 crc fail=0
+B: [147622 ms] received seq=144  t=21.81 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [148612 ms] received seq=145  t=21.82 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=146 echoes=0 | STM32 uart: bytes=1765 ok=291 crc fail=0
+B: [149632 ms] received seq=146  t=21.83 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B: [150622 ms] received seq=147  t=21.84 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-29 dBm
+B alive: state=STREAMING forwarded=148 echoes=0 | STM32 uart: bytes=1789 ok=295 crc fail=0
+B: [151612 ms] received seq=148  t=21.85 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [152632 ms] received seq=149  t=21.86 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=150 echoes=0 | STM32 uart: bytes=1813 ok=299 crc fail=0
+B: [153622 ms] received seq=150  t=21.87 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [154612 ms] received seq=151  t=21.88 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=152 echoes=0 | STM32 uart: bytes=1837 ok=303 crc fail=0
+B: [155632 ms] received seq=152  t=21.89 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [156622 ms] received seq=153  t=21.90 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=154 echoes=0 | STM32 uart: bytes=1861 ok=307 crc fail=0
+B: [157612 ms] received seq=154  t=21.91 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [158632 ms] received seq=155  t=21.92 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B alive: state=STREAMING forwarded=156 echoes=0 | STM32 uart: bytes=1885 ok=311 crc fail=0
+B: [159622 ms] received seq=156  t=21.93 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+B: [160612 ms] received seq=157  t=21.94 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=158 echoes=0 | STM32 uart: bytes=1909 ok=315 crc fail=0
+B: [161632 ms] received seq=158  t=21.95 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-27 dBm
+B: [162622 ms] received seq=159  t=21.96 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-28 dBm
+B alive: state=STREAMING forwarded=160 echoes=0 | STM32 uart: bytes=1933 ok=319 crc fail=0
+B: [163612 ms] received seq=160  t=21.97 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-26 dBm
+
+---------------------------------------- STM32 -----------------------------------------
+
+> seq=1 t=21.38 dt=24.176 ms rssi=-28 dBm
+> seq=2 t=21.39 dt=14.137 ms rssi=-27 dBm
+> seq=3 t=21.40 dt=34.131 ms rssi=-27 dBm
+> seq=4 t=21.41 dt=24.096 ms rssi=-28 dBm
+> seq=5 t=21.42 dt=14.086 ms rssi=-26 dBm
+> seq=6 t=21.43 dt=34.051 ms rssi=-27 dBm
+> seq=7 t=21.44 dt=24.040 ms rssi=-26 dBm
+> seq=8 t=21.45 dt=14.004 ms rssi=-27 dBm
+> seq=9 t=21.46 dt=33.995 ms rssi=-28 dBm
+> seq=10 t=21.47 dt=23.961 ms rssi=-27 dBm
+> seq=11 t=21.48 dt=13.951 ms rssi=-27 dBm
+> seq=12 t=21.49 dt=33.913 ms rssi=-28 dBm
+[21022 ms] < resend seq=13
+[21027 ms] GAP: seq 13..18 missing (6 readings)
+> seq=19 t=21.56 dt=23.760 ms rssi=-27 dBm
+> seq=13 t=21.50 dt=6053.603 ms rssi=-27 dBm LATE
+[21082 ms] < resend seq=14
+> seq=14 t=21.51 dt=5113.592 ms rssi=-27 dBm LATE
+[21142 ms] < resend seq=15
+> seq=15 t=21.52 dt=4173.578 ms rssi=-27 dBm LATE
+[21202 ms] < resend seq=16
+> seq=16 t=21.53 dt=3233.604 ms rssi=-27 dBm LATE
+[21262 ms] < resend seq=17
+> seq=17 t=21.54 dt=2293.591 ms rssi=-27 dBm LATE
+[21502 ms] < resend seq=18
+> seq=18 t=21.55 dt=1533.574 ms rssi=-25 dBm LATE
+> seq=20 t=21.57 dt=13.738 ms rssi=-25 dBm
+
+Lab 7 host ready: 180 readings, one every 1000 ms
+catch-up ON
+> seq=0 t=21.37 dt=24.824 ms rssi=-27 dBm
+> seq=1 t=21.38 dt=14.798 ms rssi=-26 dBm
+> seq=2 t=21.39 dt=34.773 ms rssi=-28 dBm
+> seq=3 t=21.40 dt=24.755 ms rssi=-26 dBm
+> seq=4 t=21.41 dt=14.725 ms rssi=-27 dBm
+> seq=5 t=21.42 dt=34.711 ms rssi=-29 dBm
+> seq=6 t=21.43 dt=24.684 ms rssi=-27 dBm
+> seq=7 t=21.44 dt=14.665 ms rssi=-28 dBm
+> seq=8 t=21.45 dt=34.634 ms rssi=-29 dBm
+> seq=9 t=21.46 dt=24.617 ms rssi=-27 dBm
+> seq=10 t=21.47 dt=14.588 ms rssi=-32 dBm
+> seq=11 t=21.48 dt=34.572 ms rssi=-36 dBm
+> seq=12 t=21.49 dt=24.544 ms rssi=-27 dBm
+> seq=13 t=21.50 dt=14.527 ms rssi=-31 dBm
+> seq=14 t=21.51 dt=34.498 ms rssi=-30 dBm
+> seq=15 t=21.52 dt=24.480 ms rssi=-35 dBm
+> seq=16 t=21.53 dt=14.452 ms rssi=-30 dBm
+> seq=17 t=21.54 dt=34.436 ms rssi=-28 dBm
+> seq=18 t=21.55 dt=24.409 ms rssi=-31 dBm
+> seq=19 t=21.56 dt=14.391 ms rssi=-44 dBm
+> seq=20 t=21.57 dt=34.361 ms rssi=-43 dBm
+> seq=21 t=21.58 dt=24.343 ms rssi=-41 dBm
+> seq=22 t=21.59 dt=14.314 ms rssi=-32 dBm
+> seq=23 t=21.60 dt=34.297 ms rssi=-29 dBm
+> seq=24 t=21.61 dt=24.269 ms rssi=-25 dBm
+> seq=25 t=21.62 dt=14.251 ms rssi=-27 dBm
+> seq=26 t=21.63 dt=34.221 ms rssi=-27 dBm
+> seq=27 t=21.64 dt=24.204 ms rssi=-26 dBm
+> seq=28 t=21.65 dt=14.176 ms rssi=-26 dBm
+> seq=29 t=21.66 dt=34.158 ms rssi=-27 dBm
+> seq=30 t=21.67 dt=24.130 ms rssi=-27 dBm
+> seq=31 t=21.68 dt=14.112 ms rssi=-27 dBm
+> seq=32 t=21.69 dt=34.084 ms rssi=-26 dBm
+> seq=33 t=21.70 dt=24.065 ms rssi=-27 dBm
+> seq=34 t=21.71 dt=14.038 ms rssi=-26 dBm
+> seq=35 t=21.72 dt=34.019 ms rssi=-25 dBm
+> seq=36 t=21.73 dt=23.992 ms rssi=-25 dBm
+> seq=37 t=21.74 dt=13.974 ms rssi=-27 dBm
+> seq=38 t=21.75 dt=33.944 ms rssi=-25 dBm
+> seq=39 t=21.76 dt=23.929 ms rssi=-29 dBm
+> seq=40 t=21.77 dt=13.901 ms rssi=-27 dBm
+> seq=41 t=21.78 dt=33.882 ms rssi=-27 dBm
+> seq=42 t=21.79 dt=23.855 ms rssi=-28 dBm
+> seq=43 t=21.80 dt=13.838 ms rssi=-27 dBm
+> seq=44 t=21.81 dt=33.809 ms rssi=-26 dBm
+> seq=45 t=21.82 dt=23.792 ms rssi=-27 dBm
+> seq=46 t=21.83 dt=13.764 ms rssi=-26 dBm
+> seq=47 t=21.84 dt=33.746 ms rssi=-29 dBm
+> seq=48 t=21.85 dt=23.719 ms rssi=-27 dBm
+> seq=49 t=21.86 dt=13.701 ms rssi=-27 dBm
+> seq=50 t=21.87 dt=33.672 ms rssi=-27 dBm
+> seq=51 t=21.88 dt=23.655 ms rssi=-28 dBm
+> seq=52 t=21.89 dt=13.626 ms rssi=-28 dBm
+> seq=53 t=21.90 dt=33.608 ms rssi=-29 dBm
+> seq=54 t=21.91 dt=23.580 ms rssi=-30 dBm
+> seq=55 t=21.92 dt=13.562 ms rssi=-29 dBm
+[70782 ms] < resend seq=56
+> seq=56 t=21.93 dt=12813.103 ms rssi=-27 dBm LATE
+[70842 ms] < resend seq=57
+> seq=57 t=21.94 dt=11873.090 ms rssi=-27 dBm LATE
+[70902 ms] < resend seq=58
+> seq=58 t=21.95 dt=10933.070 ms rssi=-27 dBm LATE
+[70962 ms] < resend seq=59
+> seq=59 t=21.96 dt=9993.095 ms rssi=-27 dBm LATE
+[71022 ms] < resend seq=60
+[71026 ms] GAP: seq 60..68 missing (9 readings)
+> seq=69 t=22.06 dt=23.244 ms rssi=-27 dBm
+> seq=60 t=21.97 dt=9053.101 ms rssi=-27 dBm LATE
+[71082 ms] < resend seq=61
+> seq=61 t=21.98 dt=8113.082 ms rssi=-27 dBm LATE
+[71142 ms] < resend seq=62
+> seq=62 t=21.99 dt=7173.063 ms rssi=-27 dBm LATE
+[71202 ms] < resend seq=63
+> seq=63 t=22.00 dt=6233.064 ms rssi=-27 dBm LATE
+[71262 ms] < resend seq=64
+> seq=64 t=22.01 dt=5293.059 ms rssi=-27 dBm LATE
+[71322 ms] < resend seq=65
+> seq=65 t=22.02 dt=4353.062 ms rssi=-27 dBm LATE
+[71382 ms] < resend seq=66
+> seq=66 t=22.03 dt=3413.056 ms rssi=-27 dBm LATE
+[71442 ms] < resend seq=67
+> seq=67 t=22.04 dt=2473.059 ms rssi=-27 dBm LATE
+[71502 ms] < resend seq=68
+> seq=68 t=22.05 dt=1533.221 ms rssi=-27 dBm LATE
+> seq=70 t=22.07 dt=13.224 ms rssi=-31 dBm
+> seq=71 t=22.08 dt=33.200 ms rssi=-27 dBm
+> seq=72 t=22.09 dt=23.172 ms rssi=-28 dBm
+> seq=73 t=22.10 dt=13.153 ms rssi=-26 dBm
+> seq=74 t=22.11 dt=33.125 ms rssi=-28 dBm
+> seq=75 t=22.12 dt=23.109 ms rssi=-29 dBm
+> seq=76 t=22.13 dt=13.082 ms rssi=-29 dBm
+> seq=77 t=22.14 dt=33.065 ms rssi=-30 dBm
+> seq=78 t=22.15 dt=23.035 ms rssi=-28 dBm
+> seq=79 t=22.16 dt=13.015 ms rssi=-28 dBm
+> seq=80 t=22.17 dt=32.989 ms rssi=-31 dBm
+> seq=81 t=22.18 dt=22.972 ms rssi=-30 dBm
+> seq=82 t=22.19 dt=12.941 ms rssi=-30 dBm
+> seq=83 t=22.20 dt=32.923 ms rssi=-27 dBm
+> seq=84 t=22.21 dt=22.895 ms rssi=-27 dBm
+> seq=85 t=22.22 dt=12.877 ms rssi=-28 dBm
+> seq=86 t=22.23 dt=32.852 ms rssi=-28 dBm
+> seq=87 t=22.24 dt=22.831 ms rssi=-29 dBm
+> seq=88 t=22.25 dt=12.804 ms rssi=-27 dBm
+> seq=89 t=22.26 dt=32.788 ms rssi=-28 dBm
+[105521 ms] < resend seq=90
+> seq=90 t=22.27 dt=13552.299 ms rssi=-26 dBm LATE
+[105581 ms] < resend seq=91
+> seq=91 t=22.28 dt=12612.297 ms rssi=-26 dBm LATE
+[105641 ms] < resend seq=92
+> seq=92 t=22.29 dt=11672.276 ms rssi=-26 dBm LATE
+[105701 ms] < resend seq=93
+> seq=93 t=22.30 dt=10732.267 ms rssi=-26 dBm LATE
+[105761 ms] < resend seq=94
+> seq=94 t=22.31 dt=9792.269 ms rssi=-26 dBm LATE
+[105821 ms] < resend seq=95
+> seq=95 t=22.32 dt=8852.263 ms rssi=-26 dBm LATE
+[105881 ms] < resend seq=96
+> seq=96 t=22.33 dt=7912.267 ms rssi=-26 dBm LATE
+[105941 ms] < resend seq=97
+> seq=97 t=22.34 dt=6972.299 ms rssi=-26 dBm LATE
+[106002 ms] < resend seq=98
+[106032 ms] GAP: seq 98..103 missing (6 readings)
+> seq=104 t=21.41 dt=32.450 ms rssi=-26 dBm
+> seq=98 t=22.35 dt=6033.750 ms rssi=-26 dBm LATE
+[106062 ms] < resend seq=99
+> seq=99 t=22.36 dt=5092.276 ms rssi=-26 dBm LATE
+[106122 ms] < resend seq=100
+> seq=100 t=21.37 dt=4152.270 ms rssi=-26 dBm LATE
+[106182 ms] < resend seq=101
+> seq=101 t=21.38 dt=3212.259 ms rssi=-26 dBm LATE
+[106242 ms] < resend seq=102
+> seq=102 t=21.39 dt=2272.261 ms rssi=-26 dBm LATE
+[106511 ms] < resend seq=103
+> seq=103 t=21.40 dt=1542.280 ms rssi=-27 dBm LATE
+> seq=105 t=21.42 dt=22.421 ms rssi=-27 dBm
+> seq=106 t=21.43 dt=12.387 ms rssi=-29 dBm
+> seq=107 t=21.44 dt=32.370 ms rssi=-26 dBm
+> seq=108 t=21.45 dt=22.340 ms rssi=-27 dBm
+> seq=109 t=21.46 dt=12.318 ms rssi=-26 dBm
+> seq=110 t=21.47 dt=32.293 ms rssi=-30 dBm
+> seq=111 t=21.48 dt=22.276 ms rssi=-33 dBm
+> seq=112 t=21.49 dt=12.244 ms rssi=-43 dBm
+> seq=113 t=21.50 dt=32.226 ms rssi=-53 dBm
+> seq=114 t=21.51 dt=22.198 ms rssi=-24 dBm
+> seq=115 t=21.52 dt=12.185 ms rssi=-25 dBm
+> seq=116 t=21.53 dt=32.154 ms rssi=-25 dBm
+> seq=117 t=21.54 dt=22.132 ms rssi=-26 dBm
+> seq=118 t=21.55 dt=12.107 ms rssi=-26 dBm
+> seq=119 t=21.56 dt=32.094 ms rssi=-26 dBm
+> seq=120 t=21.57 dt=22.062 ms rssi=-25 dBm
+> seq=121 t=21.58 dt=12.040 ms rssi=-27 dBm
+> seq=122 t=21.59 dt=32.016 ms rssi=-25 dBm
+> seq=123 t=21.60 dt=22.000 ms rssi=-26 dBm
+> seq=124 t=21.61 dt=11.970 ms rssi=-24 dBm
+> seq=125 t=21.62 dt=31.951 ms rssi=-24 dBm
+[140830 ms] < resend seq=126
+> seq=126 t=21.63 dt=12861.505 ms rssi=-28 dBm LATE
+[140890 ms] < resend seq=127
+> seq=127 t=21.64 dt=11921.488 ms rssi=-28 dBm LATE
+[140950 ms] < resend seq=128
+> seq=128 t=21.65 dt=10981.496 ms rssi=-28 dBm LATE
+[141010 ms] < resend seq=129
+[141014 ms] GAP: seq 129..138 missing (10 readings)
+> seq=139 t=21.76 dt=11.651 ms rssi=-28 dBm
+> seq=129 t=21.66 dt=10041.499 ms rssi=-28 dBm LATE
+[141070 ms] < resend seq=130
+> seq=130 t=21.67 dt=9101.477 ms rssi=-28 dBm LATE
+[141130 ms] < resend seq=131
+> seq=131 t=21.68 dt=8161.465 ms rssi=-28 dBm LATE
+[141190 ms] < resend seq=132
+> seq=132 t=21.69 dt=7221.466 ms rssi=-28 dBm LATE
+[141250 ms] < resend seq=133
+> seq=133 t=21.70 dt=6281.461 ms rssi=-28 dBm LATE
+[141310 ms] < resend seq=134
+> seq=134 t=21.71 dt=5341.463 ms rssi=-28 dBm LATE
+[141370 ms] < resend seq=135
+> seq=135 t=21.72 dt=4401.457 ms rssi=-28 dBm LATE
+[141430 ms] < resend seq=136
+> seq=136 t=21.73 dt=3461.460 ms rssi=-28 dBm LATE
+[141490 ms] < resend seq=137
+> seq=137 t=21.74 dt=2521.627 ms rssi=-28 dBm LATE
+[141550 ms] < resend seq=138
+> seq=138 t=21.75 dt=1581.479 ms rssi=-28 dBm LATE
+> seq=140 t=21.77 dt=31.624 ms rssi=-25 dBm
+> seq=141 t=21.78 dt=21.588 ms rssi=-27 dBm
+> seq=142 t=21.79 dt=11.567 ms rssi=-26 dBm
+> seq=143 t=21.80 dt=31.542 ms rssi=-28 dBm
+> seq=144 t=21.81 dt=21.524 ms rssi=-28 dBm
+> seq=145 t=21.82 dt=11.497 ms rssi=-27 dBm
+> seq=146 t=21.83 dt=31.475 ms rssi=-28 dBm
+> seq=147 t=21.84 dt=21.453 ms rssi=-29 dBm
+> seq=148 t=21.85 dt=11.431 ms rssi=-27 dBm
+> seq=149 t=21.86 dt=31.405 ms rssi=-27 dBm
+> seq=150 t=21.87 dt=21.385 ms rssi=-26 dBm
+> seq=151 t=21.88 dt=11.361 ms rssi=-27 dBm
+> seq=152 t=21.89 dt=31.339 ms rssi=-27 dBm
+> seq=153 t=21.90 dt=21.315 ms rssi=-28 dBm
+> seq=154 t=21.91 dt=11.292 ms rssi=-27 dBm
+> seq=155 t=21.92 dt=31.270 ms rssi=-27 dBm
+> seq=156 t=21.93 dt=21.249 ms rssi=-26 dBm
+> seq=157 t=21.94 dt=11.224 ms rssi=-28 dBm
+> seq=158 t=21.95 dt=31.202 ms rssi=-27 dBm
+> seq=159 t=21.96 dt=21.180 ms rssi=-28 dBm
+> seq=160 t=21.97 dt=11.158 ms rssi=-26 dBm
+

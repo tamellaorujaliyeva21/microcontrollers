@@ -1,0 +1,398 @@
+nRF Connect, 2026-11-17
+NODE-07 (90:70:69:34:B5:55)
+V	13:43:45.807	Connecting to 90:70:69:34:B5:55...
+D	13:43:45.807	gatt = device.connectGatt(autoConnect = false, TRANSPORT_LE, preferred PHY = LE 1M)
+D	13:43:46.109	[Broadcast] Action received: android.bluetooth.device.action.ACL_CONNECTED
+D	13:43:46.114	[Callback] Connection state changed with status: 0 and new state: CONNECTED (2)
+I	13:43:46.114	Connected to 90:70:69:34:B5:55
+V	13:43:46.131	Discovering services...
+D	13:43:46.131	gatt.discoverServices()
+I	13:43:46.490	Connection parameters updated (interval: 7.5ms, latency: 0, timeout: 5000ms)
+D	13:43:46.880	[Callback] Services discovered with status: 0
+I	13:43:46.880	Services discovered
+V	13:43:46.883	Generic Access (0x1800)
+- Device Name [R] (0x2A00)
+- Appearance [R] (0x2A01)
+Generic Attribute (0x1801)
+- Service Changed [I] (0x2A05)
+   Client Characteristic Configuration (0x2902)
+- Server Supported Features [R] (0x2B3A)
+- Client Supported Features [R W] (0x2B29)
+Environmental Sensing (0x181A)
+- Temperature [N R] (0x2A6E)
+   Client Characteristic Configuration (0x2902)
+- Humidity [N R] (0x2A6F)
+   Client Characteristic Configuration (0x2902)
+- Unknown Characteristic [N R] (bbda2e2b-8e65-429c-a991-b7459723b94f)
+   Client Characteristic Configuration (0x2902)
+Battery Service (0x180F)
+- Battery Level [N R] (0x2A19)
+   Client Characteristic Configuration (0x2902)
+Unknown Service (a8d17b23-cb47-43fc-b4b1-5e1534bdc5ef)
+- Unknown Characteristic [N R] (5dc5e397-6ff2-4838-8e23-a72ea15bb0ee)
+   Client Characteristic Configuration (0x2902)
+- Unknown Characteristic [N R W] (c570deea-e78c-4f56-a310-71cfa56656ff)
+   Client Characteristic Configuration (0x2902)
+- Unknown Characteristic [W WNR] (d911ef0c-d129-4e78-aebc-d5b231ac9dde)
+D	13:43:46.883	gatt.setCharacteristicNotification(00002a05-0000-1000-8000-00805f9b34fb, true)
+D	13:43:46.891	gatt.setCharacteristicNotification(00002a6e-0000-1000-8000-00805f9b34fb, true)
+D	13:43:46.893	gatt.setCharacteristicNotification(00002a6f-0000-1000-8000-00805f9b34fb, true)
+D	13:43:46.895	gatt.setCharacteristicNotification(bbda2e2b-8e65-429c-a991-b7459723b94f, true)
+D	13:43:46.896	gatt.setCharacteristicNotification(00002a19-0000-1000-8000-00805f9b34fb, true)
+D	13:43:46.897	gatt.setCharacteristicNotification(5dc5e397-6ff2-4838-8e23-a72ea15bb0ee, true)
+D	13:43:46.899	gatt.setCharacteristicNotification(c570deea-e78c-4f56-a310-71cfa56656ff, true)
+I	13:43:46.985	Connection parameters updated (interval: 45.0ms, latency: 0, timeout: 5000ms)
+V	13:46:08.488	Reading characteristic 00002a00-0000-1000-8000-00805f9b34fb
+D	13:46:08.488	gatt.readCharacteristic(00002a00-0000-1000-8000-00805f9b34fb)
+I	13:46:08.567	Read Response received from 00002a00-0000-1000-8000-00805f9b34fb, value: (0x) 4E-4F-44-45-2D-30-37, "NODE-07"
+A	13:46:08.567	"NODE-07" received
+V	13:46:09.770	Reading characteristic 00002a01-0000-1000-8000-00805f9b34fb
+D	13:46:09.770	gatt.readCharacteristic(00002a01-0000-1000-8000-00805f9b34fb)
+I	13:46:09.864	Read Response received from 00002a01-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:46:09.864	"[0] Unknown" received
+V	13:46:12.598	Enabling indications for 00002a05-0000-1000-8000-00805f9b34fb
+D	13:46:12.598	gatt.setCharacteristicNotification(00002a05-0000-1000-8000-00805f9b34fb, true)
+D	13:46:12.599	gatt.writeDescriptor(00002902-0000-1000-8000-00805f9b34fb, value=0x0200)
+I	13:46:12.656	Data written to descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 02-00
+A	13:46:12.656	"Indications enabled" sent
+V	13:46:12.658	Indications enabled for 00002a05-0000-1000-8000-00805f9b34fb
+V	13:46:13.616	Disabling indications for 00002a05-0000-1000-8000-00805f9b34fb
+D	13:46:13.616	gatt.setCharacteristicNotification(00002a05-0000-1000-8000-00805f9b34fb, false)
+D	13:46:13.617	gatt.writeDescriptor(00002902-0000-1000-8000-00805f9b34fb, value=0x0000)
+I	13:46:13.688	Data written to descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:46:13.688	"Notifications and indications disabled" sent
+V	13:46:13.689	Notifications and indications disabled for 00002a05-0000-1000-8000-00805f9b34fb
+V	13:46:15.170	Enabling indications for 00002a05-0000-1000-8000-00805f9b34fb
+D	13:46:15.170	gatt.setCharacteristicNotification(00002a05-0000-1000-8000-00805f9b34fb, true)
+D	13:46:15.172	gatt.writeDescriptor(00002902-0000-1000-8000-00805f9b34fb, value=0x0200)
+I	13:46:15.262	Data written to descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 02-00
+A	13:46:15.262	"Indications enabled" sent
+V	13:46:15.264	Indications enabled for 00002a05-0000-1000-8000-00805f9b34fb
+V	13:46:15.789	Disabling indications for 00002a05-0000-1000-8000-00805f9b34fb
+D	13:46:15.789	gatt.setCharacteristicNotification(00002a05-0000-1000-8000-00805f9b34fb, false)
+D	13:46:15.790	gatt.writeDescriptor(00002902-0000-1000-8000-00805f9b34fb, value=0x0000)
+I	13:46:15.847	Data written to descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:46:15.847	"Notifications and indications disabled" sent
+V	13:46:15.849	Notifications and indications disabled for 00002a05-0000-1000-8000-00805f9b34fb
+V	13:46:16.607	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:46:16.607	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:46:16.702	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:46:16.702	"Notifications and indications disabled" received
+V	13:46:17.676	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:46:17.676	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:46:17.737	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:46:17.737	"Notifications and indications disabled" received
+V	13:46:18.345	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:46:18.345	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:46:18.412	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:46:18.412	"Notifications and indications disabled" received
+V	13:46:18.778	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:46:18.778	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:46:18.862	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:46:18.862	"Notifications and indications disabled" received
+V	13:46:19.334	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:46:19.334	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:46:19.402	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:46:19.402	"Notifications and indications disabled" received
+V	13:46:19.764	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:46:19.764	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:46:19.852	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:46:19.852	"Notifications and indications disabled" received
+V	13:46:20.328	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:46:20.328	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:46:20.392	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:46:20.392	"Notifications and indications disabled" received
+V	13:46:21.038	Reading characteristic 00002b3a-0000-1000-8000-00805f9b34fb
+D	13:46:21.038	gatt.readCharacteristic(00002b3a-0000-1000-8000-00805f9b34fb)
+I	13:46:21.112	Read Response received from 00002b3a-0000-1000-8000-00805f9b34fb, value: (0x) 00
+A	13:46:21.112	"(0x) 00" received
+V	13:46:23.827	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:46:23.827	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:46:23.902	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:46:23.902	"Notifications and indications disabled" received
+V	13:46:24.586	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:46:24.587	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:46:24.667	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:46:24.667	"Notifications and indications disabled" received
+V	13:46:24.907	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:46:24.907	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:46:24.982	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:46:24.982	"Notifications and indications disabled" received
+V	13:46:25.060	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:46:25.061	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:46:25.117	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:46:25.117	"Notifications and indications disabled" received
+V	13:46:28.543	Reading characteristic 00002b29-0000-1000-8000-00805f9b34fb
+D	13:46:28.543	gatt.readCharacteristic(00002b29-0000-1000-8000-00805f9b34fb)
+I	13:46:28.627	Read Response received from 00002b29-0000-1000-8000-00805f9b34fb, value: (0x) 00
+A	13:46:28.627	"No features" received
+V	13:46:30.397	Reading characteristic 00002a6e-0000-1000-8000-00805f9b34fb
+D	13:46:30.397	gatt.readCharacteristic(00002a6e-0000-1000-8000-00805f9b34fb)
+I	13:46:30.472	Read Response received from 00002a6e-0000-1000-8000-00805f9b34fb, value: (0x) 59-08
+A	13:46:30.472	"21.37℃" received
+V	13:46:32.117	Reading characteristic 00002a6f-0000-1000-8000-00805f9b34fb
+D	13:46:32.117	gatt.readCharacteristic(00002a6f-0000-1000-8000-00805f9b34fb)
+I	13:46:32.182	Read Response received from 00002a6f-0000-1000-8000-00805f9b34fb, value: (0x) D4-12
+A	13:46:32.182	"48.20%" received
+V	13:46:33.295	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:46:33.295	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:46:33.352	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:46:33.352	"Notifications and indications disabled" received
+V	13:46:40.588	Reading characteristic 00002a6f-0000-1000-8000-00805f9b34fb
+D	13:46:40.588	gatt.readCharacteristic(00002a6f-0000-1000-8000-00805f9b34fb)
+I	13:46:40.643	Read Response received from 00002a6f-0000-1000-8000-00805f9b34fb, value: (0x) D4-12
+A	13:46:40.643	"48.20%" received
+V	13:46:41.160	Reading characteristic 00002a6f-0000-1000-8000-00805f9b34fb
+D	13:46:41.160	gatt.readCharacteristic(00002a6f-0000-1000-8000-00805f9b34fb)
+I	13:46:41.228	Read Response received from 00002a6f-0000-1000-8000-00805f9b34fb, value: (0x) D4-12
+A	13:46:41.228	"48.20%" received
+V	13:46:41.903	Reading characteristic 00002a6f-0000-1000-8000-00805f9b34fb
+D	13:46:41.903	gatt.readCharacteristic(00002a6f-0000-1000-8000-00805f9b34fb)
+I	13:46:41.992	Read Response received from 00002a6f-0000-1000-8000-00805f9b34fb, value: (0x) D4-12
+A	13:46:41.992	"48.20%" received
+V	13:46:42.363	Reading characteristic 00002a6f-0000-1000-8000-00805f9b34fb
+D	13:46:42.363	gatt.readCharacteristic(00002a6f-0000-1000-8000-00805f9b34fb)
+I	13:46:42.442	Read Response received from 00002a6f-0000-1000-8000-00805f9b34fb, value: (0x) D4-12
+A	13:46:42.442	"48.20%" received
+V	13:46:43.297	Reading characteristic 00002a6f-0000-1000-8000-00805f9b34fb
+D	13:46:43.297	gatt.readCharacteristic(00002a6f-0000-1000-8000-00805f9b34fb)
+I	13:46:43.387	Read Response received from 00002a6f-0000-1000-8000-00805f9b34fb, value: (0x) D4-12
+A	13:46:43.387	"48.20%" received
+V	13:46:43.707	Reading characteristic 00002a6f-0000-1000-8000-00805f9b34fb
+D	13:46:43.707	gatt.readCharacteristic(00002a6f-0000-1000-8000-00805f9b34fb)
+I	13:46:43.793	Read Response received from 00002a6f-0000-1000-8000-00805f9b34fb, value: (0x) D4-12
+A	13:46:43.793	"48.20%" received
+V	13:46:44.462	Enabling notifications for 00002a6f-0000-1000-8000-00805f9b34fb
+D	13:46:44.462	gatt.setCharacteristicNotification(00002a6f-0000-1000-8000-00805f9b34fb, true)
+D	13:46:44.464	gatt.writeDescriptor(00002902-0000-1000-8000-00805f9b34fb, value=0x0100)
+I	13:46:44.557	Data written to descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 01-00
+A	13:46:44.557	"Notifications enabled" sent
+V	13:46:44.559	Notifications enabled for 00002a6f-0000-1000-8000-00805f9b34fb
+V	13:46:45.893	Disabling notifications for 00002a6f-0000-1000-8000-00805f9b34fb
+D	13:46:45.893	gatt.setCharacteristicNotification(00002a6f-0000-1000-8000-00805f9b34fb, false)
+D	13:46:45.894	gatt.writeDescriptor(00002902-0000-1000-8000-00805f9b34fb, value=0x0000)
+I	13:46:45.953	Data written to descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:46:45.953	"Notifications and indications disabled" sent
+V	13:46:45.955	Notifications and indications disabled for 00002a6f-0000-1000-8000-00805f9b34fb
+V	13:46:46.955	Reading characteristic 00002a6f-0000-1000-8000-00805f9b34fb
+D	13:46:46.955	gatt.readCharacteristic(00002a6f-0000-1000-8000-00805f9b34fb)
+I	13:46:47.033	Read Response received from 00002a6f-0000-1000-8000-00805f9b34fb, value: (0x) D4-12
+A	13:46:47.033	"48.20%" received
+V	13:46:47.438	Reading characteristic 00002a6f-0000-1000-8000-00805f9b34fb
+D	13:46:47.438	gatt.readCharacteristic(00002a6f-0000-1000-8000-00805f9b34fb)
+I	13:46:47.527	Read Response received from 00002a6f-0000-1000-8000-00805f9b34fb, value: (0x) D4-12
+A	13:46:47.527	"48.20%" received
+V	13:46:48.418	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:46:48.418	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:46:48.473	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:46:48.473	"Notifications and indications disabled" received
+V	13:47:02.762	Reading characteristic bbda2e2b-8e65-429c-a991-b7459723b94f
+D	13:47:02.762	gatt.readCharacteristic(bbda2e2b-8e65-429c-a991-b7459723b94f)
+I	13:47:02.827	Read Response received from bbda2e2b-8e65-429c-a991-b7459723b94f, value: (0x) 3B-01
+A	13:47:02.827	"(0x) 3B-01" received
+V	13:47:05.396	Reading characteristic 00002a6f-0000-1000-8000-00805f9b34fb
+D	13:47:05.396	gatt.readCharacteristic(00002a6f-0000-1000-8000-00805f9b34fb)
+I	13:47:05.483	Read Response received from 00002a6f-0000-1000-8000-00805f9b34fb, value: (0x) D4-12
+A	13:47:05.483	"48.20%" received
+V	13:47:07.834	Reading characteristic 00002b29-0000-1000-8000-00805f9b34fb
+D	13:47:07.834	gatt.readCharacteristic(00002b29-0000-1000-8000-00805f9b34fb)
+I	13:47:07.912	Read Response received from 00002b29-0000-1000-8000-00805f9b34fb, value: (0x) 00
+A	13:47:07.912	"No features" received
+V	13:47:08.443	Reading characteristic 00002b29-0000-1000-8000-00805f9b34fb
+D	13:47:08.443	gatt.readCharacteristic(00002b29-0000-1000-8000-00805f9b34fb)
+I	13:47:08.497	Read Response received from 00002b29-0000-1000-8000-00805f9b34fb, value: (0x) 00
+A	13:47:08.497	"No features" received
+V	13:47:08.890	Reading characteristic 00002b29-0000-1000-8000-00805f9b34fb
+D	13:47:08.890	gatt.readCharacteristic(00002b29-0000-1000-8000-00805f9b34fb)
+I	13:47:08.947	Read Response received from 00002b29-0000-1000-8000-00805f9b34fb, value: (0x) 00
+A	13:47:08.948	"No features" received
+V	13:47:09.871	Reading characteristic 00002b3a-0000-1000-8000-00805f9b34fb
+D	13:47:09.871	gatt.readCharacteristic(00002b3a-0000-1000-8000-00805f9b34fb)
+I	13:47:09.937	Read Response received from 00002b3a-0000-1000-8000-00805f9b34fb, value: (0x) 00
+A	13:47:09.937	"(0x) 00" received
+V	13:47:10.310	Reading characteristic 00002b3a-0000-1000-8000-00805f9b34fb
+D	13:47:10.310	gatt.readCharacteristic(00002b3a-0000-1000-8000-00805f9b34fb)
+I	13:47:10.387	Read Response received from 00002b3a-0000-1000-8000-00805f9b34fb, value: (0x) 00
+A	13:47:10.387	"(0x) 00" received
+V	13:47:10.627	Reading characteristic 00002b3a-0000-1000-8000-00805f9b34fb
+D	13:47:10.627	gatt.readCharacteristic(00002b3a-0000-1000-8000-00805f9b34fb)
+I	13:47:10.702	Read Response received from 00002b3a-0000-1000-8000-00805f9b34fb, value: (0x) 00
+A	13:47:10.702	"(0x) 00" received
+V	13:47:11.312	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:47:11.312	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:47:11.378	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:47:11.378	"Notifications and indications disabled" received
+V	13:47:11.511	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:47:11.511	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:47:11.602	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:47:11.602	"Notifications and indications disabled" received
+V	13:47:12.744	Enabling indications for 00002a05-0000-1000-8000-00805f9b34fb
+D	13:47:12.744	gatt.setCharacteristicNotification(00002a05-0000-1000-8000-00805f9b34fb, true)
+D	13:47:12.745	gatt.writeDescriptor(00002902-0000-1000-8000-00805f9b34fb, value=0x0200)
+I	13:47:12.817	Data written to descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 02-00
+A	13:47:12.817	"Indications enabled" sent
+V	13:47:12.819	Indications enabled for 00002a05-0000-1000-8000-00805f9b34fb
+V	13:47:13.436	Disabling indications for 00002a05-0000-1000-8000-00805f9b34fb
+D	13:47:13.436	gatt.setCharacteristicNotification(00002a05-0000-1000-8000-00805f9b34fb, false)
+D	13:47:13.438	gatt.writeDescriptor(00002902-0000-1000-8000-00805f9b34fb, value=0x0000)
+I	13:47:13.492	Data written to descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:47:13.492	"Notifications and indications disabled" sent
+V	13:47:13.494	Notifications and indications disabled for 00002a05-0000-1000-8000-00805f9b34fb
+V	13:47:15.106	Reading characteristic 00002a01-0000-1000-8000-00805f9b34fb
+D	13:47:15.106	gatt.readCharacteristic(00002a01-0000-1000-8000-00805f9b34fb)
+I	13:47:15.158	Read Response received from 00002a01-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:47:15.158	"[0] Unknown" received
+V	13:47:15.602	Reading characteristic 00002a01-0000-1000-8000-00805f9b34fb
+D	13:47:15.602	gatt.readCharacteristic(00002a01-0000-1000-8000-00805f9b34fb)
+I	13:47:15.652	Read Response received from 00002a01-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:47:15.652	"[0] Unknown" received
+V	13:47:15.970	Reading characteristic 00002a01-0000-1000-8000-00805f9b34fb
+D	13:47:15.970	gatt.readCharacteristic(00002a01-0000-1000-8000-00805f9b34fb)
+I	13:47:16.057	Read Response received from 00002a01-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:47:16.057	"[0] Unknown" received
+V	13:47:16.454	Reading characteristic 00002a00-0000-1000-8000-00805f9b34fb
+D	13:47:16.455	gatt.readCharacteristic(00002a00-0000-1000-8000-00805f9b34fb)
+I	13:47:16.508	Read Response received from 00002a00-0000-1000-8000-00805f9b34fb, value: (0x) 4E-4F-44-45-2D-30-37, "NODE-07"
+A	13:47:16.508	"NODE-07" received
+V	13:47:16.638	Reading characteristic 00002a00-0000-1000-8000-00805f9b34fb
+D	13:47:16.638	gatt.readCharacteristic(00002a00-0000-1000-8000-00805f9b34fb)
+I	13:47:16.733	Read Response received from 00002a00-0000-1000-8000-00805f9b34fb, value: (0x) 4E-4F-44-45-2D-30-37, "NODE-07"
+A	13:47:16.733	"NODE-07" received
+V	13:47:19.080	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:47:19.080	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:47:19.162	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:47:19.162	"Notifications and indications disabled" received
+V	13:47:19.798	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:47:19.798	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:47:19.883	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:47:19.883	"Notifications and indications disabled" received
+V	13:47:21.067	Reading characteristic bbda2e2b-8e65-429c-a991-b7459723b94f
+D	13:47:21.067	gatt.readCharacteristic(bbda2e2b-8e65-429c-a991-b7459723b94f)
+I	13:47:21.143	Read Response received from bbda2e2b-8e65-429c-a991-b7459723b94f, value: (0x) 3B-01
+A	13:47:21.143	"(0x) 3B-01" received
+V	13:47:21.463	Reading characteristic bbda2e2b-8e65-429c-a991-b7459723b94f
+D	13:47:21.463	gatt.readCharacteristic(bbda2e2b-8e65-429c-a991-b7459723b94f)
+I	13:47:21.547	Read Response received from bbda2e2b-8e65-429c-a991-b7459723b94f, value: (0x) 3B-01
+A	13:47:21.547	"(0x) 3B-01" received
+V	13:47:22.733	Reading characteristic 00002a19-0000-1000-8000-00805f9b34fb
+D	13:47:22.733	gatt.readCharacteristic(00002a19-0000-1000-8000-00805f9b34fb)
+I	13:47:22.808	Read Response received from 00002a19-0000-1000-8000-00805f9b34fb, value: (0x) 3B, ";"
+A	13:47:22.808	"59%" received
+V	13:47:24.581	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:47:24.581	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:47:24.652	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:47:24.652	"Notifications and indications disabled" received
+V	13:47:26.273	Reading characteristic 5dc5e397-6ff2-4838-8e23-a72ea15bb0ee
+D	13:47:26.273	gatt.readCharacteristic(5dc5e397-6ff2-4838-8e23-a72ea15bb0ee)
+I	13:47:26.363	Read Response received from 5dc5e397-6ff2-4838-8e23-a72ea15bb0ee, value: (0x) 00-00-59-08-D4-12-3B-01-80-0E
+A	13:47:26.363	"(0x) 00-00-59-08-D4-12-3B-01-80-0E" received
+V	13:47:28.180	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:47:28.180	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:47:28.253	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:47:28.253	"Notifications and indications disabled" received
+V	13:47:29.562	Reading characteristic c570deea-e78c-4f56-a310-71cfa56656ff
+D	13:47:29.562	gatt.readCharacteristic(c570deea-e78c-4f56-a310-71cfa56656ff)
+I	13:47:29.648	Read Response received from c570deea-e78c-4f56-a310-71cfa56656ff, value: (0x) 10-0E
+A	13:47:29.648	"(0x) 10-0E" received
+V	13:47:31.803	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:47:31.803	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:47:31.898	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:47:31.898	"Notifications and indications disabled" received
+D	13:54:38.790	[Callback] Connection state changed with status: 8 and new state: DISCONNECTED (0)
+E	13:54:38.791	Error 8 (0x8): GATT CONN TIMEOUT
+I	13:54:38.791	Disconnected
+D	13:54:38.822	[Broadcast] Action received: android.bluetooth.device.action.ACL_DISCONNECTED
+D	13:57:19.023	gatt.close()
+D	13:57:19.023	wait(200)
+V	13:57:19.224	Connecting to 90:70:69:34:B5:55...
+D	13:57:19.224	gatt = device.connectGatt(autoConnect = false, TRANSPORT_LE, preferred PHY = LE 1M)
+D	13:57:19.444	[Callback] Connection state changed with status: 0 and new state: CONNECTED (2)
+I	13:57:19.444	Connected to 90:70:69:34:B5:55
+V	13:57:19.445	Discovering services...
+D	13:57:19.445	gatt.discoverServices()
+D	13:57:19.456	[Broadcast] Action received: android.bluetooth.device.action.ACL_CONNECTED
+I	13:57:19.826	Connection parameters updated (interval: 7.5ms, latency: 0, timeout: 5000ms)
+D	13:57:20.215	[Callback] Services discovered with status: 0
+I	13:57:20.216	Services discovered
+V	13:57:20.220	Generic Access (0x1800)
+- Device Name [R] (0x2A00)
+- Appearance [R] (0x2A01)
+Generic Attribute (0x1801)
+- Service Changed [I] (0x2A05)
+   Client Characteristic Configuration (0x2902)
+- Server Supported Features [R] (0x2B3A)
+- Client Supported Features [R W] (0x2B29)
+Environmental Sensing (0x181A)
+- Temperature [N R] (0x2A6E)
+   Client Characteristic Configuration (0x2902)
+- Humidity [N R] (0x2A6F)
+   Client Characteristic Configuration (0x2902)
+- Unknown Characteristic [N R] (bbda2e2b-8e65-429c-a991-b7459723b94f)
+   Client Characteristic Configuration (0x2902)
+Battery Service (0x180F)
+- Battery Level [N R] (0x2A19)
+   Client Characteristic Configuration (0x2902)
+Unknown Service (a8d17b23-cb47-43fc-b4b1-5e1534bdc5ef)
+- Unknown Characteristic [N R] (5dc5e397-6ff2-4838-8e23-a72ea15bb0ee)
+   Client Characteristic Configuration (0x2902)
+- Unknown Characteristic [N R W] (c570deea-e78c-4f56-a310-71cfa56656ff)
+   Client Characteristic Configuration (0x2902)
+- Unknown Characteristic [W WNR] (d911ef0c-d129-4e78-aebc-d5b231ac9dde)
+D	13:57:20.221	gatt.setCharacteristicNotification(00002a05-0000-1000-8000-00805f9b34fb, true)
+D	13:57:20.223	gatt.setCharacteristicNotification(00002a6e-0000-1000-8000-00805f9b34fb, true)
+D	13:57:20.224	gatt.setCharacteristicNotification(00002a6f-0000-1000-8000-00805f9b34fb, true)
+D	13:57:20.226	gatt.setCharacteristicNotification(bbda2e2b-8e65-429c-a991-b7459723b94f, true)
+D	13:57:20.228	gatt.setCharacteristicNotification(00002a19-0000-1000-8000-00805f9b34fb, true)
+D	13:57:20.229	gatt.setCharacteristicNotification(5dc5e397-6ff2-4838-8e23-a72ea15bb0ee, true)
+D	13:57:20.230	gatt.setCharacteristicNotification(c570deea-e78c-4f56-a310-71cfa56656ff, true)
+I	13:57:20.321	Connection parameters updated (interval: 45.0ms, latency: 0, timeout: 5000ms)
+V	13:57:49.791	Reading characteristic bbda2e2b-8e65-429c-a991-b7459723b94f
+D	13:57:49.791	gatt.readCharacteristic(bbda2e2b-8e65-429c-a991-b7459723b94f)
+I	13:57:49.886	Read Response received from bbda2e2b-8e65-429c-a991-b7459723b94f, value: (0x) 3B-01
+A	13:57:49.886	"(0x) 3B-01" received
+V	13:57:51.911	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	13:57:51.911	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	13:57:52.001	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	13:57:52.001	"Notifications and indications disabled" received
+V	14:03:47.254	Reading characteristic 00002a6f-0000-1000-8000-00805f9b34fb
+D	14:03:47.254	gatt.readCharacteristic(00002a6f-0000-1000-8000-00805f9b34fb)
+I	14:03:47.322	Read Response received from 00002a6f-0000-1000-8000-00805f9b34fb, value: (0x) D4-12
+A	14:03:47.322	"48.20%" received
+V	14:03:50.610	Reading characteristic bbda2e2b-8e65-429c-a991-b7459723b94f
+D	14:03:50.610	gatt.readCharacteristic(bbda2e2b-8e65-429c-a991-b7459723b94f)
+I	14:03:50.696	Read Response received from bbda2e2b-8e65-429c-a991-b7459723b94f, value: (0x) 3B-01
+A	14:03:50.696	"(0x) 3B-01" received
+V	14:03:52.834	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	14:03:52.834	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	14:03:52.901	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	14:03:52.901	"Notifications and indications disabled" received
+V	14:03:53.435	Reading descriptor 00002902-0000-1000-8000-00805f9b34fb
+D	14:03:53.435	gatt.readDescriptor(00002902-0000-1000-8000-00805f9b34fb)
+I	14:03:53.486	Read Response received from descr. 00002902-0000-1000-8000-00805f9b34fb, value: (0x) 00-00
+A	14:03:53.486	"Notifications and indications disabled" received
+V	14:03:54.020	Reading characteristic bbda2e2b-8e65-429c-a991-b7459723b94f
+D	14:03:54.020	gatt.readCharacteristic(bbda2e2b-8e65-429c-a991-b7459723b94f)
+I	14:03:54.071	Read Response received from bbda2e2b-8e65-429c-a991-b7459723b94f, value: (0x) 3B-01
+A	14:03:54.072	"(0x) 3B-01" received
+V	14:03:54.187	Reading characteristic bbda2e2b-8e65-429c-a991-b7459723b94f
+D	14:03:54.187	gatt.readCharacteristic(bbda2e2b-8e65-429c-a991-b7459723b94f)
+I	14:03:54.251	Read Response received from bbda2e2b-8e65-429c-a991-b7459723b94f, value: (0x) 3B-01
+A	14:03:54.251	"(0x) 3B-01" received
+
+
+
+
+SERIAL MONITOR (HANDLERS):
+
+---- GATT HANDLES ----
+Environmental Sensing svc handle = 0xFFFF
+Temperature          value handle = 0x0010
+Humidity             value handle = 0x0013
+Soil moisture        value handle = 0x0016
+Battery svc handle = 0xFFFF
+Battery Level        value handle = 0x001A
+ADA Link svc handle = 0xFFFF
+Reading            value handle = 0x001E
+Sampling Interval  value handle = 0x0021
+ACK                value handle = 0x0024
+----------------------
