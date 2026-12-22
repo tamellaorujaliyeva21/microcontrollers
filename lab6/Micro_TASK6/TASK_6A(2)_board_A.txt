@@ -1,0 +1,503 @@
+A: alive | STM32 uart: bytes=15218 frames ok=800 crc fail=0 | sent=601 | SELF_TEST=0
+A: alive | STM32 uart: bytes=15218 frames ok=800 crc fail=0 | sent=601 | SELF_TEST=0
+A: alive | STM32 uart: bytes=15218 frames ok=800 crc fail=0 | sent=601 | SELF_TEST=0
+A: alive | STM32 uart: bytes=15218 frames ok=800 crc fail=0 | sent=601 | SELF_TEST=0
+A: alive | STM32 uart: bytes=15218 frames ok=800 crc fail=0 | sent=601 | SELF_TEST=0
+A: alive | STM32 uart: bytes=15218 frames ok=800 crc fail=0 | sent=601 | SELF_TEST=0
+A: alive | STM32 uart: bytes=15218 frames ok=800 crc fail=0 | sent=601 | SELF_TEST=0
+A: alive | STM32 uart: bytes=15218 frames ok=800 crc fail=0 | sent=601 | SELF_TEST=0
+A: alive | STM32 uart: bytes=15218 frames ok=800 crc fail=0 | sent=601 | SELF_TEST=0
+A: alive | STM32 uart: bytes=15218 frames ok=800 crc fail=0 | sent=601 | SELF_TEST=0
+A: alive | STM32 uart: bytes=15223 frames ok=800 crc fail=0 | sent=601 | SELF_TEST=0
+A: SENT #602 [STM32] seq=0  t=21.37 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 00 59 08 D4 12 3B 01 80 0E
+A: SENT #603 [STM32] seq=1  t=21.38 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 01 5A 08 D4 12 3B 01 80 0E
+A: SENT #604 [STM32] seq=2  t=21.39 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 02 5B 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=15280 frames ok=803 crc fail=0 | sent=604 | SELF_TEST=0
+A: SENT #605 [STM32] seq=3  t=21.40 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 03 5C 08 D4 12 3B 01 80 0E
+A: SENT #606 [STM32] seq=4  t=21.41 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 04 5D 08 D4 12 3B 01 80 0E
+A: SENT #607 [STM32] seq=5  t=21.42 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 05 5E 08 D4 12 3B 01 80 0E
+A: SENT #608 [STM32] seq=6  t=21.43 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 06 5F 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=15356 frames ok=807 crc fail=0 | sent=608 | SELF_TEST=0
+A: SENT #609 [STM32] seq=7  t=21.44 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 07 60 08 D4 12 3B 01 80 0E
+A: SENT #610 [STM32] seq=8  t=21.45 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 08 61 08 D4 12 3B 01 80 0E
+A: SENT #611 [STM32] seq=9  t=21.46 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 09 62 08 D4 12 3B 01 80 0E
+A: SENT #612 [STM32] seq=10  t=21.47 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 0A 63 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=15432 frames ok=811 crc fail=0 | sent=612 | SELF_TEST=0
+A: SENT #613 [STM32] seq=11  t=21.48 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 0B 64 08 D4 12 3B 01 80 0E
+A: SENT #614 [STM32] seq=12  t=21.49 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 0C 65 08 D4 12 3B 01 80 0E
+A: SENT #615 [STM32] seq=13  t=21.50 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 0D 66 08 D4 12 3B 01 80 0E
+A: SENT #616 [STM32] seq=14  t=21.51 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 0E 67 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=15508 frames ok=815 crc fail=0 | sent=616 | SELF_TEST=0
+A: SENT #617 [STM32] seq=15  t=21.52 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 0F 68 08 D4 12 3B 01 80 0E
+A: SENT #618 [STM32] seq=16  t=21.53 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 10 69 08 D4 12 3B 01 80 0E
+A: SENT #619 [STM32] seq=17  t=21.54 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 11 6A 08 D4 12 3B 01 80 0E
+A: SENT #620 [STM32] seq=18  t=21.55 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 12 6B 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=15584 frames ok=819 crc fail=0 | sent=620 | SELF_TEST=0
+A: SENT #621 [STM32] seq=19  t=21.56 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 13 6C 08 D4 12 3B 01 80 0E
+A: SENT #622 [STM32] seq=20  t=21.57 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 14 6D 08 D4 12 3B 01 80 0E
+A: SENT #623 [STM32] seq=21  t=21.58 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 15 6E 08 D4 12 3B 01 80 0E
+A: SENT #624 [STM32] seq=22  t=21.59 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 16 6F 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=15660 frames ok=823 crc fail=0 | sent=624 | SELF_TEST=0
+A: SENT #625 [STM32] seq=23  t=21.60 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 17 70 08 D4 12 3B 01 80 0E
+A: SENT #626 [STM32] seq=24  t=21.61 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 18 71 08 D4 12 3B 01 80 0E
+A: SENT #627 [STM32] seq=25  t=21.62 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 19 72 08 D4 12 3B 01 80 0E
+A: SENT #628 [STM32] seq=26  t=21.63 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 1A 73 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=15736 frames ok=827 crc fail=0 | sent=628 | SELF_TEST=0
+A: SENT #629 [STM32] seq=27  t=21.64 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 1B 74 08 D4 12 3B 01 80 0E
+A: SENT #630 [STM32] seq=28  t=21.65 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 1C 75 08 D4 12 3B 01 80 0E
+A: SENT #631 [STM32] seq=29  t=21.66 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 1D 76 08 D4 12 3B 01 80 0E
+A: SENT #632 [STM32] seq=30  t=21.67 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 1E 77 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=15812 frames ok=831 crc fail=0 | sent=632 | SELF_TEST=0
+A: SENT #633 [STM32] seq=31  t=21.68 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 1F 78 08 D4 12 3B 01 80 0E
+A: SENT #634 [STM32] seq=32  t=21.69 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 20 79 08 D4 12 3B 01 80 0E
+A: SENT #635 [STM32] seq=33  t=21.70 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 21 7A 08 D4 12 3B 01 80 0E
+A: SENT #636 [STM32] seq=34  t=21.71 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 22 7B 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=15888 frames ok=835 crc fail=0 | sent=636 | SELF_TEST=0
+A: SENT #637 [STM32] seq=35  t=21.72 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 23 7C 08 D4 12 3B 01 80 0E
+A: SENT #638 [STM32] seq=36  t=21.73 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 24 7D 08 D4 12 3B 01 80 0E
+A: SENT #639 [STM32] seq=37  t=21.74 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 25 7E 08 D4 12 3B 01 80 0E
+A: SENT #640 [STM32] seq=38  t=21.75 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 26 7F 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=15964 frames ok=839 crc fail=0 | sent=640 | SELF_TEST=0
+A: SENT #641 [STM32] seq=39  t=21.76 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 27 80 08 D4 12 3B 01 80 0E
+A: SENT #642 [STM32] seq=40  t=21.77 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 28 81 08 D4 12 3B 01 80 0E
+A: SENT #643 [STM32] seq=41  t=21.78 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 29 82 08 D4 12 3B 01 80 0E
+A: SENT #644 [STM32] seq=42  t=21.79 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 2A 83 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=16040 frames ok=843 crc fail=0 | sent=644 | SELF_TEST=0
+A: SENT #645 [STM32] seq=43  t=21.80 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 2B 84 08 D4 12 3B 01 80 0E
+A: SENT #646 [STM32] seq=44  t=21.81 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 2C 85 08 D4 12 3B 01 80 0E
+A: SENT #647 [STM32] seq=45  t=21.82 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 2D 86 08 D4 12 3B 01 80 0E
+A: SENT #648 [STM32] seq=46  t=21.83 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 2E 87 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=16116 frames ok=847 crc fail=0 | sent=648 | SELF_TEST=0
+A: SENT #649 [STM32] seq=47  t=21.84 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 2F 88 08 D4 12 3B 01 80 0E
+A: SENT #650 [STM32] seq=48  t=21.85 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 30 89 08 D4 12 3B 01 80 0E
+A: SENT #651 [STM32] seq=49  t=21.86 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 31 8A 08 D4 12 3B 01 80 0E
+A: SENT #652 [STM32] seq=50  t=21.87 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 32 8B 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=16192 frames ok=851 crc fail=0 | sent=652 | SELF_TEST=0
+A: SENT #653 [STM32] seq=51  t=21.88 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 33 8C 08 D4 12 3B 01 80 0E
+A: SENT #654 [STM32] seq=52  t=21.89 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 34 8D 08 D4 12 3B 01 80 0E
+A: SENT #655 [STM32] seq=53  t=21.90 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 35 8E 08 D4 12 3B 01 80 0E
+A: SENT #656 [STM32] seq=54  t=21.91 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 36 8F 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=16268 frames ok=855 crc fail=0 | sent=656 | SELF_TEST=0
+A: SENT #657 [STM32] seq=55  t=21.92 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 37 90 08 D4 12 3B 01 80 0E
+A: SENT #658 [STM32] seq=56  t=21.93 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 38 91 08 D4 12 3B 01 80 0E
+A: SENT #659 [STM32] seq=57  t=21.94 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 39 92 08 D4 12 3B 01 80 0E
+A: SENT #660 [STM32] seq=58  t=21.95 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 3A 93 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=16344 frames ok=859 crc fail=0 | sent=660 | SELF_TEST=0
+A: SENT #661 [STM32] seq=59  t=21.96 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 3B 94 08 D4 12 3B 01 80 0E
+A: SENT #662 [STM32] seq=60  t=21.97 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 3C 95 08 D4 12 3B 01 80 0E
+A: SENT #663 [STM32] seq=61  t=21.98 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 3D 96 08 D4 12 3B 01 80 0E
+A: SENT #664 [STM32] seq=62  t=21.99 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 3E 97 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=16420 frames ok=863 crc fail=0 | sent=664 | SELF_TEST=0
+A: SENT #665 [STM32] seq=63  t=22.00 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 3F 98 08 D4 12 3B 01 80 0E
+A: SENT #666 [STM32] seq=64  t=22.01 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 40 99 08 D4 12 3B 01 80 0E
+A: SENT #667 [STM32] seq=65  t=22.02 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 41 9A 08 D4 12 3B 01 80 0E
+A: SENT #668 [STM32] seq=66  t=22.03 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 42 9B 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=16496 frames ok=867 crc fail=0 | sent=668 | SELF_TEST=0
+A: SENT #669 [STM32] seq=67  t=22.04 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 43 9C 08 D4 12 3B 01 80 0E
+A: SENT #670 [STM32] seq=68  t=22.05 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 44 9D 08 D4 12 3B 01 80 0E
+A: SENT #671 [STM32] seq=69  t=22.06 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 45 9E 08 D4 12 3B 01 80 0E
+A: SENT #672 [STM32] seq=70  t=22.07 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 46 9F 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=16572 frames ok=871 crc fail=0 | sent=672 | SELF_TEST=0
+A: SENT #673 [STM32] seq=71  t=22.08 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 47 A0 08 D4 12 3B 01 80 0E
+A: SENT #674 [STM32] seq=72  t=22.09 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 48 A1 08 D4 12 3B 01 80 0E
+A: SENT #675 [STM32] seq=73  t=22.10 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 49 A2 08 D4 12 3B 01 80 0E
+A: SENT #676 [STM32] seq=74  t=22.11 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 4A A3 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=16648 frames ok=875 crc fail=0 | sent=676 | SELF_TEST=0
+A: SENT #677 [STM32] seq=75  t=22.12 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 4B A4 08 D4 12 3B 01 80 0E
+A: SENT #678 [STM32] seq=76  t=22.13 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 4C A5 08 D4 12 3B 01 80 0E
+A: SENT #679 [STM32] seq=77  t=22.14 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 4D A6 08 D4 12 3B 01 80 0E
+A: SENT #680 [STM32] seq=78  t=22.15 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 4E A7 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=16724 frames ok=879 crc fail=0 | sent=680 | SELF_TEST=0
+A: SENT #681 [STM32] seq=79  t=22.16 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 4F A8 08 D4 12 3B 01 80 0E
+A: SENT #682 [STM32] seq=80  t=22.17 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 50 A9 08 D4 12 3B 01 80 0E
+A: SENT #683 [STM32] seq=81  t=22.18 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 51 AA 08 D4 12 3B 01 80 0E
+A: SENT #684 [STM32] seq=82  t=22.19 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 52 AB 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=16800 frames ok=883 crc fail=0 | sent=684 | SELF_TEST=0
+A: SENT #685 [STM32] seq=83  t=22.20 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 53 AC 08 D4 12 3B 01 80 0E
+A: SENT #686 [STM32] seq=84  t=22.21 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 54 AD 08 D4 12 3B 01 80 0E
+A: SENT #687 [STM32] seq=85  t=22.22 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 55 AE 08 D4 12 3B 01 80 0E
+A: SENT #688 [STM32] seq=86  t=22.23 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 56 AF 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=16876 frames ok=887 crc fail=0 | sent=688 | SELF_TEST=0
+A: SENT #689 [STM32] seq=87  t=22.24 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 57 B0 08 D4 12 3B 01 80 0E
+A: SENT #690 [STM32] seq=88  t=22.25 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 58 B1 08 D4 12 3B 01 80 0E
+A: SENT #691 [STM32] seq=89  t=22.26 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 59 B2 08 D4 12 3B 01 80 0E
+A: SENT #692 [STM32] seq=90  t=22.27 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 5A B3 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=16952 frames ok=891 crc fail=0 | sent=692 | SELF_TEST=0
+A: SENT #693 [STM32] seq=91  t=22.28 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 5B B4 08 D4 12 3B 01 80 0E
+A: SENT #694 [STM32] seq=92  t=22.29 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 5C B5 08 D4 12 3B 01 80 0E
+A: SENT #695 [STM32] seq=93  t=22.30 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 5D B6 08 D4 12 3B 01 80 0E
+A: SENT #696 [STM32] seq=94  t=22.31 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 5E B7 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=17028 frames ok=895 crc fail=0 | sent=696 | SELF_TEST=0
+A: SENT #697 [STM32] seq=95  t=22.32 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 5F B8 08 D4 12 3B 01 80 0E
+A: SENT #698 [STM32] seq=96  t=22.33 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 60 B9 08 D4 12 3B 01 80 0E
+A: SENT #699 [STM32] seq=97  t=22.34 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 61 BA 08 D4 12 3B 01 80 0E
+A: SENT #700 [STM32] seq=98  t=22.35 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 62 BB 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=17104 frames ok=899 crc fail=0 | sent=700 | SELF_TEST=0
+A: SENT #701 [STM32] seq=99  t=22.36 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 63 BC 08 D4 12 3B 01 80 0E
+A: SENT #702 [STM32] seq=100  t=21.37 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 64 59 08 D4 12 3B 01 80 0E
+A: SENT #703 [STM32] seq=101  t=21.38 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 65 5A 08 D4 12 3B 01 80 0E
+A: SENT #704 [STM32] seq=102  t=21.39 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 66 5B 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=17180 frames ok=903 crc fail=0 | sent=704 | SELF_TEST=0
+A: SENT #705 [STM32] seq=103  t=21.40 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 67 5C 08 D4 12 3B 01 80 0E
+A: SENT #706 [STM32] seq=104  t=21.41 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 68 5D 08 D4 12 3B 01 80 0E
+A: SENT #707 [STM32] seq=105  t=21.42 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 69 5E 08 D4 12 3B 01 80 0E
+A: SENT #708 [STM32] seq=106  t=21.43 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 6A 5F 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=17256 frames ok=907 crc fail=0 | sent=708 | SELF_TEST=0
+A: SENT #709 [STM32] seq=107  t=21.44 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 6B 60 08 D4 12 3B 01 80 0E
+A: SENT #710 [STM32] seq=108  t=21.45 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 6C 61 08 D4 12 3B 01 80 0E
+A: SENT #711 [STM32] seq=109  t=21.46 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 6D 62 08 D4 12 3B 01 80 0E
+A: SENT #712 [STM32] seq=110  t=21.47 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 6E 63 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=17332 frames ok=911 crc fail=0 | sent=712 | SELF_TEST=0
+A: SENT #713 [STM32] seq=111  t=21.48 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 6F 64 08 D4 12 3B 01 80 0E
+A: SENT #714 [STM32] seq=112  t=21.49 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 70 65 08 D4 12 3B 01 80 0E
+A: SENT #715 [STM32] seq=113  t=21.50 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 71 66 08 D4 12 3B 01 80 0E
+A: SENT #716 [STM32] seq=114  t=21.51 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 72 67 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=17408 frames ok=915 crc fail=0 | sent=716 | SELF_TEST=0
+A: SENT #717 [STM32] seq=115  t=21.52 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 73 68 08 D4 12 3B 01 80 0E
+A: SENT #718 [STM32] seq=116  t=21.53 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 74 69 08 D4 12 3B 01 80 0E
+A: SENT #719 [STM32] seq=117  t=21.54 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 75 6A 08 D4 12 3B 01 80 0E
+A: SENT #720 [STM32] seq=118  t=21.55 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 76 6B 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=17484 frames ok=919 crc fail=0 | sent=720 | SELF_TEST=0
+A: SENT #721 [STM32] seq=119  t=21.56 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 77 6C 08 D4 12 3B 01 80 0E
+A: SENT #722 [STM32] seq=120  t=21.57 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 78 6D 08 D4 12 3B 01 80 0E
+A: SENT #723 [STM32] seq=121  t=21.58 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 79 6E 08 D4 12 3B 01 80 0E
+A: SENT #724 [STM32] seq=122  t=21.59 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 7A 6F 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=17560 frames ok=923 crc fail=0 | sent=724 | SELF_TEST=0
+A: SENT #725 [STM32] seq=123  t=21.60 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 7B 70 08 D4 12 3B 01 80 0E
+A: SENT #726 [STM32] seq=124  t=21.61 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 7C 71 08 D4 12 3B 01 80 0E
+A: SENT #727 [STM32] seq=125  t=21.62 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 7D 72 08 D4 12 3B 01 80 0E
+A: SENT #728 [STM32] seq=126  t=21.63 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 7E 73 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=17636 frames ok=927 crc fail=0 | sent=728 | SELF_TEST=0
+A: SENT #729 [STM32] seq=127  t=21.64 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 7F 74 08 D4 12 3B 01 80 0E
+A: SENT #730 [STM32] seq=128  t=21.65 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 80 75 08 D4 12 3B 01 80 0E
+A: SENT #731 [STM32] seq=129  t=21.66 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 81 76 08 D4 12 3B 01 80 0E
+A: SENT #732 [STM32] seq=130  t=21.67 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 82 77 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=17712 frames ok=931 crc fail=0 | sent=732 | SELF_TEST=0
+A: SENT #733 [STM32] seq=131  t=21.68 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 83 78 08 D4 12 3B 01 80 0E
+A: SENT #734 [STM32] seq=132  t=21.69 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 84 79 08 D4 12 3B 01 80 0E
+A: SENT #735 [STM32] seq=133  t=21.70 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 85 7A 08 D4 12 3B 01 80 0E
+A: SENT #736 [STM32] seq=134  t=21.71 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 86 7B 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=17788 frames ok=935 crc fail=0 | sent=736 | SELF_TEST=0
+A: SENT #737 [STM32] seq=135  t=21.72 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 87 7C 08 D4 12 3B 01 80 0E
+A: SENT #738 [STM32] seq=136  t=21.73 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 88 7D 08 D4 12 3B 01 80 0E
+A: SENT #739 [STM32] seq=137  t=21.74 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 89 7E 08 D4 12 3B 01 80 0E
+A: SENT #740 [STM32] seq=138  t=21.75 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 8A 7F 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=17864 frames ok=939 crc fail=0 | sent=740 | SELF_TEST=0
+A: SENT #741 [STM32] seq=139  t=21.76 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 8B 80 08 D4 12 3B 01 80 0E
+A: SENT #742 [STM32] seq=140  t=21.77 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 8C 81 08 D4 12 3B 01 80 0E
+A: SENT #743 [STM32] seq=141  t=21.78 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 8D 82 08 D4 12 3B 01 80 0E
+A: SENT #744 [STM32] seq=142  t=21.79 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 8E 83 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=17940 frames ok=943 crc fail=0 | sent=744 | SELF_TEST=0
+A: SENT #745 [STM32] seq=143  t=21.80 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 8F 84 08 D4 12 3B 01 80 0E
+A: SENT #746 [STM32] seq=144  t=21.81 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 90 85 08 D4 12 3B 01 80 0E
+A: SENT #747 [STM32] seq=145  t=21.82 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 91 86 08 D4 12 3B 01 80 0E
+A: SENT #748 [STM32] seq=146  t=21.83 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 92 87 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=18016 frames ok=947 crc fail=0 | sent=748 | SELF_TEST=0
+A: SENT #749 [STM32] seq=147  t=21.84 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 93 88 08 D4 12 3B 01 80 0E
+A: SENT #750 [STM32] seq=148  t=21.85 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 94 89 08 D4 12 3B 01 80 0E
+A: SENT #751 [STM32] seq=149  t=21.86 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 95 8A 08 D4 12 3B 01 80 0E
+A: SENT #752 [STM32] seq=150  t=21.87 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 96 8B 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=18092 frames ok=951 crc fail=0 | sent=752 | SELF_TEST=0
+A: SENT #753 [STM32] seq=151  t=21.88 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 97 8C 08 D4 12 3B 01 80 0E
+A: SENT #754 [STM32] seq=152  t=21.89 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 98 8D 08 D4 12 3B 01 80 0E
+A: SENT #755 [STM32] seq=153  t=21.90 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 99 8E 08 D4 12 3B 01 80 0E
+A: SENT #756 [STM32] seq=154  t=21.91 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 9A 8F 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=18168 frames ok=955 crc fail=0 | sent=756 | SELF_TEST=0
+A: SENT #757 [STM32] seq=155  t=21.92 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 9B 90 08 D4 12 3B 01 80 0E
+A: SENT #758 [STM32] seq=156  t=21.93 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 9C 91 08 D4 12 3B 01 80 0E
+A: SENT #759 [STM32] seq=157  t=21.94 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 9D 92 08 D4 12 3B 01 80 0E
+A: SENT #760 [STM32] seq=158  t=21.95 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 9E 93 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=18244 frames ok=959 crc fail=0 | sent=760 | SELF_TEST=0
+A: SENT #761 [STM32] seq=159  t=21.96 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 9F 94 08 D4 12 3B 01 80 0E
+A: SENT #762 [STM32] seq=160  t=21.97 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF A0 95 08 D4 12 3B 01 80 0E
+A: SENT #763 [STM32] seq=161  t=21.98 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF A1 96 08 D4 12 3B 01 80 0E
+A: SENT #764 [STM32] seq=162  t=21.99 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF A2 97 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=18320 frames ok=963 crc fail=0 | sent=764 | SELF_TEST=0
+A: SENT #765 [STM32] seq=163  t=22.00 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF A3 98 08 D4 12 3B 01 80 0E
+A: SENT #766 [STM32] seq=164  t=22.01 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF A4 99 08 D4 12 3B 01 80 0E
+A: SENT #767 [STM32] seq=165  t=22.02 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF A5 9A 08 D4 12 3B 01 80 0E
+A: SENT #768 [STM32] seq=166  t=22.03 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF A6 9B 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=18396 frames ok=967 crc fail=0 | sent=768 | SELF_TEST=0
+A: SENT #769 [STM32] seq=167  t=22.04 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF A7 9C 08 D4 12 3B 01 80 0E
+A: SENT #770 [STM32] seq=168  t=22.05 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF A8 9D 08 D4 12 3B 01 80 0E
+A: SENT #771 [STM32] seq=169  t=22.06 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF A9 9E 08 D4 12 3B 01 80 0E
+A: SENT #772 [STM32] seq=170  t=22.07 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF AA 9F 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=18472 frames ok=971 crc fail=0 | sent=772 | SELF_TEST=0
+A: SENT #773 [STM32] seq=171  t=22.08 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF AB A0 08 D4 12 3B 01 80 0E
+A: SENT #774 [STM32] seq=172  t=22.09 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF AC A1 08 D4 12 3B 01 80 0E
+A: SENT #775 [STM32] seq=173  t=22.10 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF AD A2 08 D4 12 3B 01 80 0E
+A: SENT #776 [STM32] seq=174  t=22.11 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF AE A3 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=18548 frames ok=975 crc fail=0 | sent=776 | SELF_TEST=0
+A: SENT #777 [STM32] seq=175  t=22.12 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF AF A4 08 D4 12 3B 01 80 0E
+A: SENT #778 [STM32] seq=176  t=22.13 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF B0 A5 08 D4 12 3B 01 80 0E
+A: SENT #779 [STM32] seq=177  t=22.14 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF B1 A6 08 D4 12 3B 01 80 0E
+A: SENT #780 [STM32] seq=178  t=22.15 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF B2 A7 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=18624 frames ok=979 crc fail=0 | sent=780 | SELF_TEST=0
+A: SENT #781 [STM32] seq=179  t=22.16 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF B3 A8 08 D4 12 3B 01 80 0E
+A: SENT #782 [STM32] seq=180  t=22.17 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF B4 A9 08 D4 12 3B 01 80 0E
+A: SENT #783 [STM32] seq=181  t=22.18 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF B5 AA 08 D4 12 3B 01 80 0E
+A: SENT #784 [STM32] seq=182  t=22.19 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF B6 AB 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=18700 frames ok=983 crc fail=0 | sent=784 | SELF_TEST=0
+A: SENT #785 [STM32] seq=183  t=22.20 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF B7 AC 08 D4 12 3B 01 80 0E
+A: SENT #786 [STM32] seq=184  t=22.21 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF B8 AD 08 D4 12 3B 01 80 0E
+A: SENT #787 [STM32] seq=185  t=22.22 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF B9 AE 08 D4 12 3B 01 80 0E
+A: SENT #788 [STM32] seq=186  t=22.23 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF BA AF 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=18776 frames ok=987 crc fail=0 | sent=788 | SELF_TEST=0
+A: SENT #789 [STM32] seq=187  t=22.24 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF BB B0 08 D4 12 3B 01 80 0E
+A: SENT #790 [STM32] seq=188  t=22.25 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF BC B1 08 D4 12 3B 01 80 0E
+A: SENT #791 [STM32] seq=189  t=22.26 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF BD B2 08 D4 12 3B 01 80 0E
+A: SENT #792 [STM32] seq=190  t=22.27 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF BE B3 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=18852 frames ok=991 crc fail=0 | sent=792 | SELF_TEST=0
+A: SENT #793 [STM32] seq=191  t=22.28 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF BF B4 08 D4 12 3B 01 80 0E
+A: SENT #794 [STM32] seq=192  t=22.29 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF C0 B5 08 D4 12 3B 01 80 0E
+A: SENT #795 [STM32] seq=193  t=22.30 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF C1 B6 08 D4 12 3B 01 80 0E
+A: SENT #796 [STM32] seq=194  t=22.31 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF C2 B7 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=18928 frames ok=995 crc fail=0 | sent=796 | SELF_TEST=0
+A: SENT #797 [STM32] seq=195  t=22.32 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF C3 B8 08 D4 12 3B 01 80 0E
+A: SENT #798 [STM32] seq=196  t=22.33 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF C4 B9 08 D4 12 3B 01 80 0E
+A: SENT #799 [STM32] seq=197  t=22.34 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF C5 BA 08 D4 12 3B 01 80 0E
+A: SENT #800 [STM32] seq=198  t=22.35 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF C6 BB 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=19004 frames ok=999 crc fail=0 | sent=800 | SELF_TEST=0
+A: SENT #801 [STM32] seq=199  t=22.36 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF C7 BC 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=801 | SELF_TEST=0
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=801 | SELF_TEST=0
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=801 | SELF_TEST=0
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=801 | SELF_TEST=0
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=801 | SELF_TEST=0
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=801 | SELF_TEST=0
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=801 | SELF_TEST=0
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=801 | SELF_TEST=0
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=801 | SELF_TEST=0
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=801 | SELF_TEST=0
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=801 | SELF_TEST=0
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=801 | SELF_TEST=0
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=801 | SELF_TEST=0
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=801 | SELF_TEST=0
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=801 | SELF_TEST=0
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=801 | SELF_TEST=0
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=801 | SELF_TEST=0
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=801 | SELF_TEST=0
+A: SELF_TEST = 1 (advertising the fixed test reading, STM32 frames ignored)
+A: SENT #802 [self-test] seq=0  t=21.37 C  rh=48.20 %  soil=31.5 %  batt=3712 mV
+   bytes: 0C FF FF FF 00 59 08 D4 12 3B 01 80 0E
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=802 | SELF_TEST=1
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=802 | SELF_TEST=1
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=802 | SELF_TEST=1
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=802 | SELF_TEST=1
+A: alive | STM32 uart: bytes=19023 frames ok=1000 crc fail=0 | sent=802 | SELF_TEST=1
+A: alive | STM32 uart: bytes=19026 frames ok=1000 crc fail=0 | sent=802 | SELF_TEST=1
+A: frames from the STM32 are being ignored while SELF_TEST = 1
+A: alive | STM32 uart: bytes=19045 frames ok=1001 crc fail=0 | sent=802 | SELF_TEST=1
+A: alive | STM32 uart: bytes=19121 frames ok=1005 crc fail=0 | sent=802 | SELF_TEST=1
+A: alive | STM32 uart: bytes=19197 frames ok=1009 crc fail=0 | sent=802 | SELF_TEST=1
+A: alive | STM32 uart: bytes=19273 frames ok=1013 crc fail=0 | sent=802 | SELF_TEST=1
+A: alive | STM32 uart: bytes=19349 frames ok=1017 crc fail=0 | sent=802 | SELF_TEST=1
+A: alive | STM32 uart: bytes=19425 frames ok=1021 crc fail=0 | sent=802 | SELF_TEST=1
+A: alive | STM32 uart: bytes=19501 frames ok=1025 crc fail=0 | sent=802 | SELF_TEST=1
+A: alive | STM32 uart: bytes=19577 frames ok=1029 crc fail=0 | sent=802 | SELF_TEST=1
+A: alive | STM32 uart: bytes=19653 frames ok=1033 crc fail=0 | sent=802 | SELF_TEST=1
+A: alive | STM32 uart: bytes=19729 frames ok=1037 crc fail=0 | sent=802 | SELF_TEST=1
+A: alive | STM32 uart: bytes=19805 frames ok=1041 crc fail=0 | sent=802 | SELF_TEST=1
+A: alive | STM32 uart: bytes=19881 frames ok=1045 crc fail=0 | sent=802 | SELF_TEST=1
+A: alive | STM32 uart: bytes=19957 frames ok=1049 crc fail=0 | sent=802 | SELF_TEST=1
+A: alive | STM32 uart: bytes=20033 frames ok=1053 crc fail=0 | sent=802 | SELF_TEST=1

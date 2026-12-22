@@ -1,0 +1,313 @@
+
+B alive: forwarded=600 lastSeq=199
+B alive: forwarded=600 lastSeq=199
+B alive: forwarded=600 lastSeq=199
+B alive: forwarded=600 lastSeq=199
+B alive: forwarded=600 lastSeq=199
+B alive: forwarded=600 lastSeq=199
+B alive: forwarded=600 lastSeq=199
+B alive: forwarded=600 lastSeq=199
+B alive: forwarded=600 lastSeq=199
+B: received seq=0  t=21.37 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B: received seq=1  t=21.38 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=602 lastSeq=1
+B: received seq=2  t=21.39 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=3  t=21.40 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=604 lastSeq=3
+B: received seq=4  t=21.41 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=5  t=21.42 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=606 lastSeq=5
+B: received seq=6  t=21.43 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=7  t=21.44 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=608 lastSeq=7
+B: received seq=8  t=21.45 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=9  t=21.46 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=610 lastSeq=9
+B: received seq=10  t=21.47 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=11  t=21.48 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=612 lastSeq=11
+B: received seq=12  t=21.49 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=13  t=21.50 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=614 lastSeq=13
+B: received seq=14  t=21.51 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-79 dBm
+B: received seq=15  t=21.52 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=616 lastSeq=15
+B: received seq=16  t=21.53 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B: received seq=17  t=21.54 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B alive: forwarded=618 lastSeq=17
+B: received seq=18  t=21.55 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B: received seq=19  t=21.56 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B alive: forwarded=620 lastSeq=19
+B: received seq=20  t=21.57 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=21  t=21.58 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=622 lastSeq=21
+B: received seq=22  t=21.59 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B: received seq=23  t=21.60 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=624 lastSeq=23
+B: received seq=24  t=21.61 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=25  t=21.62 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=626 lastSeq=25
+B: received seq=26  t=21.63 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=27  t=21.64 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=628 lastSeq=27
+B: received seq=28  t=21.65 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=29  t=21.66 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=630 lastSeq=29
+B: received seq=30  t=21.67 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=31  t=21.68 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=632 lastSeq=31
+B: received seq=32  t=21.69 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=33  t=21.70 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=634 lastSeq=33
+B: received seq=34  t=21.71 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=35  t=21.72 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=636 lastSeq=35
+B: received seq=36  t=21.73 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=37  t=21.74 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=638 lastSeq=37
+B: received seq=38  t=21.75 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B: received seq=39  t=21.76 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B alive: forwarded=640 lastSeq=39
+B: received seq=40  t=21.77 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B: received seq=41  t=21.78 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B alive: forwarded=642 lastSeq=41
+B: received seq=42  t=21.79 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B: received seq=43  t=21.80 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B alive: forwarded=644 lastSeq=43
+B: received seq=44  t=21.81 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B: received seq=45  t=21.82 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-79 dBm
+B alive: forwarded=646 lastSeq=45
+B: received seq=46  t=21.83 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=47  t=21.84 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=648 lastSeq=47
+B: received seq=48  t=21.85 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=49  t=21.86 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=650 lastSeq=49
+B: received seq=50  t=21.87 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=51  t=21.88 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=652 lastSeq=51
+B: received seq=52  t=21.89 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=53  t=21.90 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=654 lastSeq=53
+B: received seq=54  t=21.91 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=55  t=21.92 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=656 lastSeq=55
+B: received seq=56  t=21.93 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=57  t=21.94 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=658 lastSeq=57
+B: received seq=58  t=21.95 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=59  t=21.96 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=660 lastSeq=59
+B: received seq=60  t=21.97 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B: received seq=61  t=21.98 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=662 lastSeq=61
+B: received seq=62  t=21.99 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B: received seq=63  t=22.00 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=664 lastSeq=63
+B: received seq=64  t=22.01 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=665 lastSeq=64
+B: received seq=65  t=22.02 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=66  t=22.03 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B: received seq=67  t=22.04 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-82 dBm
+B alive: forwarded=668 lastSeq=67
+B: received seq=68  t=22.05 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=69  t=22.06 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=670 lastSeq=69
+B: received seq=70  t=22.07 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=71  t=22.08 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=672 lastSeq=71
+B: received seq=72  t=22.09 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=73  t=22.10 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=674 lastSeq=73
+B: received seq=74  t=22.11 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=75  t=22.12 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=676 lastSeq=75
+B: received seq=76  t=22.13 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=77  t=22.14 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=678 lastSeq=77
+B: received seq=78  t=22.15 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=79  t=22.16 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=680 lastSeq=79
+B: received seq=80  t=22.17 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=81  t=22.18 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B alive: forwarded=682 lastSeq=81
+B: received seq=82  t=22.19 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B: received seq=83  t=22.20 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=684 lastSeq=83
+B: received seq=84  t=22.21 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B: received seq=85  t=22.22 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=686 lastSeq=85
+B: received seq=86  t=22.23 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B: received seq=87  t=22.24 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=688 lastSeq=87
+B: received seq=88  t=22.25 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B: received seq=89  t=22.26 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-79 dBm
+B alive: forwarded=690 lastSeq=89
+B: received seq=90  t=22.27 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=91  t=22.28 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=692 lastSeq=91
+B: received seq=92  t=22.29 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=93  t=22.30 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=694 lastSeq=93
+B: received seq=94  t=22.31 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=95  t=22.32 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=696 lastSeq=95
+B: received seq=96  t=22.33 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=97  t=22.34 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=698 lastSeq=97
+B: received seq=98  t=22.35 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=99  t=22.36 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=700 lastSeq=99
+B: received seq=100  t=21.37 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=101  t=21.38 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=702 lastSeq=101
+B: received seq=102  t=21.39 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=103  t=21.40 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B alive: forwarded=704 lastSeq=103
+B: received seq=104  t=21.41 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B: received seq=105  t=21.42 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B alive: forwarded=706 lastSeq=105
+B: received seq=106  t=21.43 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=707 lastSeq=106
+B: received seq=107  t=21.44 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=108  t=21.45 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B: received seq=109  t=21.46 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=710 lastSeq=109
+B: received seq=110  t=21.47 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B: received seq=111  t=21.48 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=712 lastSeq=111
+B: received seq=112  t=21.49 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=113  t=21.50 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=714 lastSeq=113
+B: received seq=114  t=21.51 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-79 dBm
+B: received seq=115  t=21.52 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=716 lastSeq=115
+B: received seq=116  t=21.53 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=717 lastSeq=116
+B: received seq=117  t=21.54 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=118  t=21.55 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=119  t=21.56 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=720 lastSeq=119
+B: received seq=120  t=21.57 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=121  t=21.58 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=722 lastSeq=121
+B: received seq=122  t=21.59 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=123  t=21.60 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=724 lastSeq=123
+B: received seq=124  t=21.61 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=125  t=21.62 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=726 lastSeq=125
+B: received seq=126  t=21.63 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B: received seq=127  t=21.64 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=728 lastSeq=127
+B: received seq=128  t=21.65 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=729 lastSeq=128
+B: received seq=129  t=21.66 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=130  t=21.67 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B: received seq=131  t=21.68 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=732 lastSeq=131
+B: received seq=132  t=21.69 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=133  t=21.70 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=734 lastSeq=133
+B: received seq=134  t=21.71 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=135  t=21.72 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=736 lastSeq=135
+B: received seq=136  t=21.73 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=137  t=21.74 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=738 lastSeq=137
+B: received seq=138  t=21.75 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=139  t=21.76 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=740 lastSeq=139
+B: received seq=140  t=21.77 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=741 lastSeq=140
+B: received seq=141  t=21.78 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=142  t=21.79 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=743 lastSeq=142
+B: received seq=143  t=21.80 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B: received seq=144  t=21.81 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=745 lastSeq=144
+B: received seq=145  t=21.82 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B: received seq=146  t=21.83 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=147  t=21.84 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=748 lastSeq=147
+B: received seq=148  t=21.85 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B: received seq=149  t=21.86 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=750 lastSeq=149
+B: received seq=150  t=21.87 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B: received seq=151  t=21.88 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=752 lastSeq=151
+B: received seq=152  t=21.89 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=753 lastSeq=152
+B: received seq=153  t=21.90 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=154  t=21.91 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=155  t=21.92 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=756 lastSeq=155
+B: received seq=156  t=21.93 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=157  t=21.94 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=758 lastSeq=157
+B: received seq=158  t=21.95 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=159  t=21.96 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=760 lastSeq=159
+B: received seq=160  t=21.97 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=161  t=21.98 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=762 lastSeq=161
+B: received seq=162  t=21.99 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=163  t=22.00 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=764 lastSeq=163
+B: received seq=164  t=22.01 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=165  t=22.02 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=766 lastSeq=165
+B: received seq=166  t=22.03 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=167  t=22.04 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=768 lastSeq=167
+B: received seq=168  t=22.05 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=169  t=22.06 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=770 lastSeq=169
+B: received seq=170  t=22.07 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B: received seq=171  t=22.08 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B alive: forwarded=772 lastSeq=171
+B: received seq=172  t=22.09 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B: received seq=173  t=22.10 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B alive: forwarded=774 lastSeq=173
+B: received seq=174  t=22.11 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=175  t=22.12 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-21 dBm
+B alive: forwarded=776 lastSeq=175
+B: received seq=176  t=22.13 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=177  t=22.14 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=778 lastSeq=177
+B: received seq=178  t=22.15 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=179  t=22.16 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=780 lastSeq=179
+B: received seq=180  t=22.17 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=181  t=22.18 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=782 lastSeq=181
+B: received seq=182  t=22.19 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=183  t=22.20 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=784 lastSeq=183
+B: received seq=184  t=22.21 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=185  t=22.22 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=786 lastSeq=185
+B: received seq=186  t=22.23 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=187  t=22.24 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=788 lastSeq=187
+B: received seq=188  t=22.25 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=189  t=22.26 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B alive: forwarded=790 lastSeq=189
+B: received seq=190  t=22.27 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-18 dBm
+B: received seq=191  t=22.28 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=792 lastSeq=191
+B: received seq=192  t=22.29 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B: received seq=193  t=22.30 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=794 lastSeq=193
+B: received seq=194  t=22.31 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B: received seq=195  t=22.32 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=796 lastSeq=195
+B: received seq=196  t=22.33 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-22 dBm
+B alive: forwarded=797 lastSeq=196
+B: received seq=197  t=22.34 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=198  t=22.35 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B: received seq=199  t=22.36 C  rh=48.20 %  soil=31.5 %  batt=3712 mV  rssi=-17 dBm
+B alive: forwarded=800 lastSeq=199
+B alive: forwarded=800 lastSeq=199
+B alive: forwarded=800 lastSeq=199
+B alive: forwarded=800 lastSeq=199
