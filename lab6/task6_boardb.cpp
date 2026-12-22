@@ -1,39 +1,35 @@
 /*
- * Lecture 7 / Lab 6a - BOARD B: the gateway (scanner / observer)
- * Board : ESP32-S3-DevKitC-1, arduino-esp32 3.x
- *
- * Job   : scan continuously (passive), pick out manufacturer data with
- *         company ID 0xFFFF, and return each NEW reading to the STM32 on
- *         Serial1 (USART6) as a MSG_REPORT frame, with the RSSI.
- *
+ * Lecture 7 / Lab 6a - BOARD B (gateway), NimBLE-Arduino 2.x version
  * Wiring: ESP32 GPIO18 (RX) <- STM32 PC6 (USART6_TX)
  *         ESP32 GPIO17 (TX) -> STM32 PC7 (USART6_RX)
- *         GND to GND
- *
- * UART frame (ASSUMED Lecture 5 format - keep identical to board A and STM32):
- *   [0xA5][len][type][payload (len bytes)][crc8]
- *   crc8 = poly 0x07, init 0x00, over len, type and payload.
  */
-#include <BLEDevice.h>
-#include <BLEScan.h>
-#include <BLEAdvertisedDevice.h>
+#include <NimBLEDevice.h>
 #include <string.h>
 
 #define PIN_RX 18
 #define PIN_TX 17
-
 #define FRAME_START 0xA5
 #define MSG_REPORT  0x02
 
-// Report sent to the STM32 (10 bytes, same layout on the STM32)
 typedef struct __attribute__((packed)) {
   uint8_t  seq;
-  int16_t  temp_x100;   // 0.01 degC
-  uint16_t rh_x100;     // 0.01 %
-  uint16_t soil_x10;    // 0.1 %
-  uint16_t batt_mv;     // mV
-  int8_t   rssi;        // dBm
+  int16_t  temp_x100;
+  uint16_t rh_x100;
+  uint16_t soil_x10;
+  uint16_t batt_mv;
+  int8_t   rssi;
 } report_t;
+
+#ifdef RGB_BUILTIN
+  #define LED_SET(r, g, b) neopixelWrite(RGB_BUILTIN, (r), (g), (b))
+#else
+  #define LED_SET(r, g, b) ((void)0)
+#endif
+
+static report_t g_lastReport;
+static volatile bool     g_newReport = false;
+static volatile uint32_t g_forwarded = 0;
+static volatile int      g_lastSeq   = -1;
 
 static uint8_t crc8(const uint8_t *d, size_t n) {
   uint8_t c = 0;
@@ -55,58 +51,101 @@ static void frame_send(uint8_t type, const void *payload, uint8_t len) {
 
 static inline uint16_t le16(const uint8_t *p) { return (uint16_t)(p[0] | (p[1] << 8)); }
 
-// Called for every advertising packet heard (3 per event, every event)
-class AdvCB : public BLEAdvertisedDeviceCallbacks {
-  void onResult(BLEAdvertisedDevice dev) override {
-    if (!dev.haveManufacturerData()) return;
+// p points at manufacturer data: company(2) + seq + temp(2) + rh(2) + soil(2) + batt(2)
+static void forward_reading(const uint8_t *p, int rssi) {
+  uint8_t seq = p[2];
+  if ((int)seq == g_lastSeq) return;      // forward only the first time a seq is seen
+  g_lastSeq = seq;
 
-    auto md = dev.getManufacturerData();           // String (3.x) or std::string (2.x)
-    const uint8_t *p = (const uint8_t *)md.c_str();
-    size_t n = md.length();
+  report_t r;
+  r.seq       = seq;
+  r.temp_x100 = (int16_t)le16(&p[3]);
+  r.rh_x100   = le16(&p[5]);
+  r.soil_x10  = le16(&p[7]);
+  r.batt_mv   = le16(&p[9]);
+  r.rssi      = (int8_t)rssi;
+  frame_send(MSG_REPORT, &r, sizeof r);
+  g_lastReport = r;
+  g_newReport = true;
+  g_forwarded++;
+}
 
-    // company ID (2 bytes) + 9 reading bytes = 11; company 0xFFFF = ours
-    if (n != 11 || p[0] != 0xFF || p[1] != 0xFF) return;
+static volatile uint32_t g_advSeen = 0, g_nodeSeen = 0, g_msdSeen = 0;
 
-    // The same reading is heard many times (3 channels, repeated events).
-    // Forward only the FIRST time a sequence number is seen: that is the
-    // moment of discovery the STM32 times.
-    static int lastSeq = -1;
-    uint8_t seq = p[2];
-    if (seq == lastSeq) return;
-    lastSeq = seq;
+class ScanCB : public NimBLEScanCallbacks {
+  void onResult(const NimBLEAdvertisedDevice* dev) override {
+    g_advSeen++;
+    auto pl = dev->getPayload();
+    const uint8_t *d = pl.data();
+    size_t len = pl.size();
 
-    report_t r;
-    r.seq       = seq;
-    r.temp_x100 = (int16_t)le16(&p[3]);
-    r.rh_x100   = le16(&p[5]);
-    r.soil_x10  = le16(&p[7]);
-    r.batt_mv   = le16(&p[9]);
-    r.rssi      = (int8_t)dev.getRSSI();
-    frame_send(MSG_REPORT, &r, sizeof r);
+    // Print the payload of NODE-07 only, at most once per second
+    if (dev->getName() == "NODE-07") {
+      g_nodeSeen++;
+      static uint32_t lastPrint = 0;
+      if (millis() - lastPrint > 1000) {
+        lastPrint = millis();
+        Serial.printf("B: NODE-07 payload (%u bytes):", (unsigned)len);
+        for (size_t k = 0; k < len; k++) Serial.printf(" %02X", d[k]);
+        Serial.println();
+      }
+    }
+
+    size_t i = 0;
+    while (i + 1 < len) {
+      uint8_t l = d[i];
+      if (l == 0 || i + 1 + l > len) break;
+      if (l == 12 && d[i + 1] == 0xFF && d[i + 2] == 0xFF && d[i + 3] == 0xFF) {
+        g_msdSeen++;
+        forward_reading(&d[i + 2], dev->getRSSI());
+        return;
+      }
+      i += 1 + l;
+    }
   }
 };
-
-static AdvCB cb;
+static ScanCB scanCb;
 
 void setup() {
-  Serial1.begin(115200, SERIAL_8N1, PIN_RX, PIN_TX);   // to the STM32
+  Serial.begin(115200);
+  delay(1500);
+  Serial1.begin(115200, SERIAL_8N1, PIN_RX, PIN_TX);
+  Serial.println("B: starting");
 
-  BLEDevice::init("GATEWAY");
-  BLEScan *scan = BLEDevice::getScan();
-  // true = report duplicates: the address never changes but the payload does.
-  scan->setAdvertisedDeviceCallbacks(&cb, true);
-  scan->setActiveScan(false);       // passive: we only listen
-  scan->setInterval(100);           // ms
-  scan->setWindow(100);             // window = interval: listening all the time
-  scan->start(0, nullptr, false);   // duration 0 = scan forever
+  NimBLEDevice::init("GATEWAY");
+  NimBLEScan *scan = NimBLEDevice::getScan();
+  scan->setScanCallbacks(&scanCb, true);   // true = also report duplicates
+  scan->setActiveScan(false);              // passive
+  scan->setDuplicateFilter(0);             // do not filter repeats in the controller
+  scan->setInterval(160);                  // 160 x 0.625 ms = 100 ms
+  scan->setWindow(158);                    // just under the interval
+  scan->start(0, false);                   // 0 = scan forever
+  Serial.println("B: scanning");
 }
 
 void loop() {
-  delay(1000);                      // everything happens in the callback
-}
+  static uint32_t last = 0, ledOffAt = 0;
 
-/*
- * Method names follow arduino-esp32 3.x. If it will not compile, check the
- * signatures of onResult(), setAdvertisedDeviceCallbacks() and start()
- * against the BLE library in the installed core (Lecture 7, slide 93).
- */
+  if (g_newReport) {
+    report_t r = g_lastReport;
+    g_newReport = false;
+    LED_SET(0, 0, 30);
+    ledOffAt = millis() + 100;
+    int t = r.temp_x100;
+    Serial.printf("B: received seq=%u  t=%s%d.%02d C  rh=%u.%02u %%  soil=%u.%u %%  batt=%u mV  rssi=%d dBm\n",
+                  (unsigned)r.seq, (t < 0) ? "-" : "", abs(t) / 100, abs(t) % 100,
+                  (unsigned)(r.rh_x100 / 100), (unsigned)(r.rh_x100 % 100),
+                  (unsigned)(r.soil_x10 / 10), (unsigned)(r.soil_x10 % 10),
+                  (unsigned)r.batt_mv, (int)r.rssi);
+  }
+  if (ledOffAt && millis() >= ledOffAt) { LED_SET(0, 0, 0); ledOffAt = 0; }
+
+  if (millis() - last >= 1000) {
+    last = millis();
+    Serial.printf("B alive: forwarded=%lu lastSeq=%d advSeen=%lu nodeSeen=%lu msdSeen=%lu\n",
+              (unsigned long)g_forwarded, (int)g_lastSeq,
+              (unsigned long)g_advSeen, (unsigned long)g_nodeSeen,
+              (unsigned long)g_msdSeen);
+  }
+  delay(10);
+}
