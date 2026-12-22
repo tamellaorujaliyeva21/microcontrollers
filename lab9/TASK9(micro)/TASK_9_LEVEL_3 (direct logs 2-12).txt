@@ -1,0 +1,785 @@
+DIRECT (WITHOUT BOARD A)
+
+
+
+--- NOTE: Logging is enabled into file log.onoff_server.20261204150456.txt
+W (63262) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (63272) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,62943,0x0001,0x0065,127,0,0x8202
+I (63272) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (63282) EXAMPLE: onoff 0x01
+I (63282) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (65512) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (65522) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,65193,0x0001,0x0065,127,0,0x8202
+I (65522) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (65532) EXAMPLE: onoff 0x00
+I (65532) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (67452) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (67462) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,67128,0x0001,0x0065,127,0,0x8202
+I (67462) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (67462) EXAMPLE: onoff 0x01
+I (67472) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (69252) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (69262) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,68927,0x0001,0x0065,127,0,0x8202
+I (69262) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (69262) EXAMPLE: onoff 0x00
+I (69262) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (70872) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (70882) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,70546,0x0001,0x0065,127,0,0x8202
+I (70882) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (70882) EXAMPLE: onoff 0x01
+I (70882) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (72762) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (72772) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,72441,0x0001,0x0065,127,0,0x8202
+I (72772) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (72772) EXAMPLE: onoff 0x00
+I (72782) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (74652) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (74662) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,74332,0x0001,0x0065,127,0,0x8202
+I (74662) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (74672) EXAMPLE: onoff 0x01
+I (74672) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (76362) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (76362) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,76034,0x0001,0x0065,127,0,0x8202
+I (76372) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (76372) EXAMPLE: onoff 0x00
+I (76372) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (78112) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (78122) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,77793,0x0001,0x0065,127,0,0x8202
+I (78122) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (78132) EXAMPLE: onoff 0x01
+I (78132) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (79822) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (79832) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,79503,0x0001,0x0065,127,0,0x8202
+I (79832) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (79842) EXAMPLE: onoff 0x00
+I (79842) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (81352) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (81362) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,81033,0x0001,0x0065,127,0,0x8202
+I (81362) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (81372) EXAMPLE: onoff 0x01
+I (81372) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (82972) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (82982) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,82653,0x0001,0x0065,127,0,0x8202
+I (82982) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (82992) EXAMPLE: onoff 0x00
+I (82992) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (84552) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (84562) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,84228,0x0001,0x0065,127,0,0x8202
+I (84562) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (84562) EXAMPLE: onoff 0x01
+I (84562) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (86352) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (86362) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,86027,0x0001,0x0065,127,0,0x8202
+I (86362) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (86362) EXAMPLE: onoff 0x00
+I (86362) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (87792) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (87802) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,87468,0x0001,0x0065,127,0,0x8202
+I (87802) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (87802) EXAMPLE: onoff 0x01
+I (87812) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (89452) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (89462) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,89132,0x0001,0x0065,127,0,0x8202
+I (89462) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (89472) EXAMPLE: onoff 0x00
+I (89472) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (90982) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (90992) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,90665,0x0001,0x0065,127,0,0x8202
+I (91002) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (91002) EXAMPLE: onoff 0x01
+I (91002) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (92462) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (92482) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,92149,0x0001,0x0065,127,0,0x8202
+I (92482) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (92482) EXAMPLE: onoff 0x00
+I (92492) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (93682) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (93692) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,93363,0x0001,0x0065,127,0,0x8202
+I (93692) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (93702) EXAMPLE: onoff 0x01
+I (93702) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (95262) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (95272) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,94938,0x0001,0x0065,127,0,0x8202
+I (95272) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (95272) EXAMPLE: onoff 0x00
+I (95282) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+SENT,100801,1
+W (101132) BLE_MESH: No outbound bearer found, inbound bearer 1
+W (101742) BLE_MESH: No outbound bearer found, inbound bearer 1
+SENT,101411,1
+SENT,101811,1
+W (102142) BLE_MESH: No outbound bearer found, inbound bearer 1
+W (102852) BLE_MESH: No outbound bearer found, inbound bearer 1
+SENT,102521,1
+SENT,103021,1
+W (103352) BLE_MESH: No outbound bearer found, inbound bearer 1
+W (103862) BLE_MESH: No outbound bearer found, inbound bearer 1
+SENT,103531,1
+SENT,108261,0
+W (108602) BLE_MESH: No outbound bearer found, inbound bearer 1
+W (117392) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (117412) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,117078,0x0001,0x0065,127,0,0x8202
+I (117412) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (117412) EXAMPLE: onoff 0x01
+I (117422) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (119332) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (119342) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,119012,0x0001,0x0065,127,0,0x8202
+I (119342) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (119352) EXAMPLE: onoff 0x00
+I (119352) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (120952) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (120962) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,120635,0x0001,0x0065,127,0,0x8202
+I (120962) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (120972) EXAMPLE: onoff 0x01
+I (120972) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (122612) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (122632) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,122296,0x0001,0x0065,127,0,0x8202
+I (122632) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (122632) EXAMPLE: onoff 0x00
+I (122632) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (124422) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (124432) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,124098,0x0001,0x0065,127,0,0x8202
+I (124432) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (124432) EXAMPLE: onoff 0x01
+I (124442) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (125902) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (125912) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,125583,0x0001,0x0065,127,0,0x8202
+I (125912) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (125922) EXAMPLE: onoff 0x00
+I (125922) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (127482) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (127492) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,127158,0x0001,0x0065,127,0,0x8202
+I (127492) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (127492) EXAMPLE: onoff 0x01
+I (127502) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (128922) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (128932) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,128599,0x0001,0x0065,127,0,0x8202
+I (128932) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (128932) EXAMPLE: onoff 0x00
+I (128942) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (130222) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (130232) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,129905,0x0001,0x0065,127,0,0x8202
+I (130232) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (130242) EXAMPLE: onoff 0x01
+I (130242) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (131712) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (131722) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,131389,0x0001,0x0065,127,0,0x8202
+I (131722) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (131722) EXAMPLE: onoff 0x00
+I (131732) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (133012) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (133022) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,132693,0x0001,0x0065,127,0,0x8202
+I (133022) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (133032) EXAMPLE: onoff 0x01
+I (133032) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (134502) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (134512) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,134178,0x0001,0x0065,127,0,0x8202
+I (134512) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (134512) EXAMPLE: onoff 0x00
+I (134522) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (135712) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (135722) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,135393,0x0001,0x0065,127,0,0x8202
+I (135722) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (135732) EXAMPLE: onoff 0x01
+I (135732) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (137242) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (137252) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,136923,0x0001,0x0065,127,0,0x8202
+I (137252) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (137262) EXAMPLE: onoff 0x00
+I (137262) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (138462) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (138472) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,138139,0x0001,0x0065,127,0,0x8202
+I (138472) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (138472) EXAMPLE: onoff 0x01
+I (138482) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (140352) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (140362) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,140029,0x0001,0x0065,127,0,0x8202
+I (140362) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (140362) EXAMPLE: onoff 0x00
+I (140372) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (141702) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (141712) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,141382,0x0001,0x0065,127,0,0x8202
+I (141712) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (141722) EXAMPLE: onoff 0x01
+I (141722) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (143052) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (143062) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,142729,0x0001,0x0065,127,0,0x8202
+I (143062) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (143062) EXAMPLE: onoff 0x00
+I (143072) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (144352) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (144362) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,144034,0x0001,0x0065,127,0,0x8202
+I (144362) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (144372) EXAMPLE: onoff 0x01
+I (144372) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (145842) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (145852) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,145519,0x0001,0x0065,127,0,0x8202
+I (145852) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (145852) EXAMPLE: onoff 0x00
+I (145862) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (152852) BLE_MESH: No outbound bearer found, inbound bearer 1
+SENT,152521,1
+W (154062) BLE_MESH: No outbound bearer found, inbound bearer 1
+SENT,153731,0
+W (155172) BLE_MESH: No outbound bearer found, inbound bearer 1
+SENT,154841,1
+SENT,155841,0
+W (156182) BLE_MESH: No outbound bearer found, inbound bearer 1
+W (166722) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (166732) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,166396,0x0001,0x0065,127,0,0x8202
+I (166732) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (166732) EXAMPLE: onoff 0x01
+I (166732) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (169062) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (169072) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,168739,0x0001,0x0065,127,0,0x8202
+I (169072) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (169072) EXAMPLE: onoff 0x00
+I (169082) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (170632) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (170642) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,170314,0x0001,0x0065,127,0,0x8202
+I (170642) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (170652) EXAMPLE: onoff 0x01
+I (170652) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (172662) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (172672) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,172338,0x0001,0x0065,127,0,0x8202
+I (172672) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (172672) EXAMPLE: onoff 0x00
+I (172682) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (174142) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (174152) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,173823,0x0001,0x0065,127,0,0x8202
+I (174152) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (174162) EXAMPLE: onoff 0x01
+I (174162) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (175852) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (175872) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,175536,0x0001,0x0065,127,0,0x8202
+I (175872) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (175872) EXAMPLE: onoff 0x00
+I (175872) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (177342) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (177352) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,177023,0x0001,0x0065,127,0,0x8202
+I (177352) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (177362) EXAMPLE: onoff 0x01
+I (177362) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (179322) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (179332) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,179000,0x0001,0x0065,127,0,0x8202
+I (179332) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (179332) EXAMPLE: onoff 0x00
+I (179342) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (180942) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (180952) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,180621,0x0001,0x0065,127,0,0x8202
+I (180952) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (180952) EXAMPLE: onoff 0x01
+I (180962) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (182832) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (182842) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,182508,0x0001,0x0065,127,0,0x8202
+I (182842) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (182842) EXAMPLE: onoff 0x00
+I (182852) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (184632) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (184642) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,184309,0x0001,0x0065,127,0,0x8202
+I (184642) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (184642) EXAMPLE: onoff 0x01
+I (184652) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (186522) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (186532) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,186198,0x0001,0x0065,127,0,0x8202
+I (186532) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (186532) EXAMPLE: onoff 0x00
+I (186542) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (188052) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (188062) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,187729,0x0001,0x0065,127,0,0x8202
+I (188062) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (188062) EXAMPLE: onoff 0x01
+I (188072) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (189982) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (189992) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,189663,0x0001,0x0065,127,0,0x8202
+I (189992) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (190002) EXAMPLE: onoff 0x00
+I (190002) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (191422) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (191432) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,191103,0x0001,0x0065,127,0,0x8202
+I (191432) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (191442) EXAMPLE: onoff 0x01
+I (191442) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (193312) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (193322) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,192993,0x0001,0x0065,127,0,0x8202
+I (193322) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (193332) EXAMPLE: onoff 0x00
+I (193332) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (194802) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (194812) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,194477,0x0001,0x0065,127,0,0x8202
+I (194812) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (194812) EXAMPLE: onoff 0x01
+I (194812) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (196422) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (196432) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,196096,0x0001,0x0065,127,0,0x8202
+I (196432) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (196432) EXAMPLE: onoff 0x00
+I (196432) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (197682) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (197692) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,197356,0x0001,0x0065,127,0,0x8202
+I (197692) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (197692) EXAMPLE: onoff 0x01
+I (197692) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (199392) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (199402) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,199069,0x0001,0x0065,127,0,0x8202
+I (199402) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (199402) EXAMPLE: onoff 0x00
+I (199412) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+SENT,206051,1
+W (206382) BLE_MESH: No outbound bearer found, inbound bearer 1
+W (207292) BLE_MESH: No outbound bearer found, inbound bearer 1
+SENT,206961,0
+W (208102) BLE_MESH: No outbound bearer found, inbound bearer 1
+SENT,207771,1
+SENT,208371,0
+W (208702) BLE_MESH: No outbound bearer found, inbound bearer 1
+W (221982) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (221992) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,221660,0x0001,0x0065,127,0,0x8202
+I (221992) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (221992) EXAMPLE: onoff 0x01
+I (222002) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (225352) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (225362) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,225033,0x0001,0x0065,127,0,0x8202
+I (225362) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (225372) EXAMPLE: onoff 0x00
+I (225372) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (227112) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (227122) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,226787,0x0001,0x0065,127,0,0x8202
+I (227122) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (227122) EXAMPLE: onoff 0x01
+I (227122) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (228912) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (228922) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,228586,0x0001,0x0065,127,0,0x8202
+I (228922) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (228922) EXAMPLE: onoff 0x00
+I (228922) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (230302) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (230322) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,229987,0x0001,0x0065,127,0,0x8202
+I (230322) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (230322) EXAMPLE: onoff 0x01
+I (230332) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (232192) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (232202) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,231873,0x0001,0x0065,127,0,0x8202
+I (232202) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (232212) EXAMPLE: onoff 0x00
+I (232212) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (233452) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (233462) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,233136,0x0001,0x0065,127,0,0x8202
+I (233472) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (233472) EXAMPLE: onoff 0x01
+I (233472) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (235662) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (235672) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,235339,0x0001,0x0065,127,0,0x8202
+I (235672) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (235672) EXAMPLE: onoff 0x00
+I (235682) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (237232) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (237242) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,236913,0x0001,0x0065,127,0,0x8202
+I (237242) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (237252) EXAMPLE: onoff 0x01
+I (237252) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (239032) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (239042) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,238713,0x0001,0x0065,127,0,0x8202
+I (239042) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (239052) EXAMPLE: onoff 0x00
+I (239052) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (240522) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (240532) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,240199,0x0001,0x0065,127,0,0x8202
+I (240532) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (240532) EXAMPLE: onoff 0x01
+I (240542) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (242142) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (242152) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,241818,0x0001,0x0065,127,0,0x8202
+I (242152) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (242152) EXAMPLE: onoff 0x00
+I (242162) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (243352) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (243362) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,243033,0x0001,0x0065,127,0,0x8202
+I (243362) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (243372) EXAMPLE: onoff 0x01
+I (243372) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (245332) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (245342) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,245014,0x0001,0x0065,127,0,0x8202
+I (245342) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (245352) EXAMPLE: onoff 0x00
+I (245352) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (246772) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (246782) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,246452,0x0001,0x0065,127,0,0x8202
+I (246782) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (246792) EXAMPLE: onoff 0x01
+I (246792) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (248662) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (248672) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,248342,0x0001,0x0065,127,0,0x8202
+I (248672) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (248682) EXAMPLE: onoff 0x00
+I (248682) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (249742) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (249752) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,249423,0x0001,0x0065,127,0,0x8202
+I (249752) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (249762) EXAMPLE: onoff 0x01
+I (249762) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (251362) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (251372) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,251044,0x0001,0x0065,127,0,0x8202
+I (251372) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (251382) EXAMPLE: onoff 0x00
+I (251382) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (252532) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (252542) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,252214,0x0001,0x0065,127,0,0x8202
+I (252542) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (252552) EXAMPLE: onoff 0x01
+I (252552) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (254332) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (254342) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,254015,0x0001,0x0065,127,0,0x8202
+I (254352) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (254352) EXAMPLE: onoff 0x00
+I (254352) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (262732) BLE_MESH: No outbound bearer found, inbound bearer 1
+SENT,262401,1
+SENT,263201,0
+W (263532) BLE_MESH: No outbound bearer found, inbound bearer 1
+SENT,264211,1
+W (264542) BLE_MESH: No outbound bearer found, inbound bearer 1
+SENT,265321,0
+W (265652) BLE_MESH: No outbound bearer found, inbound bearer 1
+W (266462) BLE_MESH: No outbound bearer found, inbound bearer 1
+SENT,266131,1
+W (267172) BLE_MESH: No outbound bearer found, inbound bearer 1
+SENT,266841,0
+W (280482) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (280492) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,280160,0x0001,0x0065,127,0,0x8202
+I (280492) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (280492) EXAMPLE: onoff 0x01
+I (280502) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (282322) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (282332) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,282003,0x0001,0x0065,127,0,0x8202
+I (282332) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (282342) EXAMPLE: onoff 0x00
+I (282342) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (283722) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (283732) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,283399,0x0001,0x0065,127,0,0x8202
+I (283732) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (283732) EXAMPLE: onoff 0x01
+I (283742) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (285562) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (285572) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,285245,0x0001,0x0065,127,0,0x8202
+I (285582) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (285582) EXAMPLE: onoff 0x00
+I (285582) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (286962) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (286972) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,286639,0x0001,0x0065,127,0,0x8202
+I (286972) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (286972) EXAMPLE: onoff 0x01
+I (286982) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (288712) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (288722) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,288392,0x0001,0x0065,127,0,0x8202
+I (288722) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (288732) EXAMPLE: onoff 0x00
+I (288732) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (290512) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (290532) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,290196,0x0001,0x0065,127,0,0x8202
+I (290532) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (290532) EXAMPLE: onoff 0x01
+I (290532) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (292452) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (292462) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,292128,0x0001,0x0065,127,0,0x8202
+I (292462) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (292462) EXAMPLE: onoff 0x00
+I (292472) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (293802) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (293812) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,293481,0x0001,0x0065,127,0,0x8202
+I (293812) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (293812) EXAMPLE: onoff 0x01
+I (293822) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (295692) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (295702) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,295371,0x0001,0x0065,127,0,0x8202
+I (295702) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (295712) EXAMPLE: onoff 0x00
+I (295712) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (296682) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (296692) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,296359,0x0001,0x0065,127,0,0x8202
+I (296692) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (296692) EXAMPLE: onoff 0x01
+I (296702) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (298702) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (298722) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,298387,0x0001,0x0065,127,0,0x8202
+I (298722) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (298722) EXAMPLE: onoff 0x00
+I (298722) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (299872) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (299892) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,299557,0x0001,0x0065,127,0,0x8202
+I (299892) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (299892) EXAMPLE: onoff 0x01
+I (299892) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (301582) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (301592) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,301263,0x0001,0x0065,127,0,0x8202
+I (301592) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (301602) EXAMPLE: onoff 0x00
+I (301602) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (303022) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (303032) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,302704,0x0001,0x0065,127,0,0x8202
+I (303032) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (303042) EXAMPLE: onoff 0x01
+I (303042) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (304692) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (304702) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,304369,0x0001,0x0065,127,0,0x8202
+I (304702) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (304702) EXAMPLE: onoff 0x00
+I (304712) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (305862) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (305872) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,305541,0x0001,0x0065,127,0,0x8202
+I (305872) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (305872) EXAMPLE: onoff 0x01
+I (305882) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (307302) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (307312) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,306979,0x0001,0x0065,127,0,0x8202
+I (307312) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (307312) EXAMPLE: onoff 0x00
+I (307322) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (308692) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (308702) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,308375,0x0001,0x0065,127,0,0x8202
+I (308712) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (308712) EXAMPLE: onoff 0x01
+I (308712) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (309822) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (309832) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,309501,0x0001,0x0065,127,0,0x8202
+I (309832) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (309842) EXAMPLE: onoff 0x00
+I (309842) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+SENT,321371,1
+W (321702) BLE_MESH: No outbound bearer found, inbound bearer 1
+W (322412) BLE_MESH: No outbound bearer found, inbound bearer 1
+SENT,322081,0
+SENT,322681,1
+W (323022) BLE_MESH: No outbound bearer found, inbound bearer 1
+W (323622) BLE_MESH: No outbound bearer found, inbound bearer 1
+SENT,323291,0
+SENT,323791,1
+W (324132) BLE_MESH: No outbound bearer found, inbound bearer 1
+SENT,324401,0
+W (324732) BLE_MESH: No outbound bearer found, inbound bearer 1
+W (377002) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (377012) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,376686,0x0001,0x0065,127,0,0x8202
+I (377022) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (377022) EXAMPLE: onoff 0x01
+I (377022) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (378672) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (378682) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,378351,0x0001,0x0065,127,0,0x8202
+I (378682) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (378692) EXAMPLE: onoff 0x00
+I (378692) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (379882) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (379902) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,379567,0x0001,0x0065,127,0,0x8202
+I (379902) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (379902) EXAMPLE: onoff 0x01
+I (379902) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (381412) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (381422) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,381094,0x0001,0x0065,127,0,0x8202
+I (381422) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (381432) EXAMPLE: onoff 0x00
+I (381432) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (382632) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (382642) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,382310,0x0001,0x0065,127,0,0x8202
+I (382642) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (382642) EXAMPLE: onoff 0x01
+I (382652) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (384112) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (384122) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,383796,0x0001,0x0065,127,0,0x8202
+I (384132) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (384132) EXAMPLE: onoff 0x00
+I (384132) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (385552) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (385562) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,385235,0x0001,0x0065,127,0,0x8202
+I (385572) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (385572) EXAMPLE: onoff 0x01
+I (385572) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (387222) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (387232) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,386900,0x0001,0x0065,127,0,0x8202
+I (387232) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (387232) EXAMPLE: onoff 0x00
+I (387242) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (388482) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (388492) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,388159,0x0001,0x0065,127,0,0x8202
+I (388492) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (388492) EXAMPLE: onoff 0x01
+I (388502) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (390142) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (390162) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,389826,0x0001,0x0065,127,0,0x8202
+I (390162) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (390162) EXAMPLE: onoff 0x00
+I (390162) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (391362) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (391372) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,391041,0x0001,0x0065,127,0,0x8202
+I (391372) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (391382) EXAMPLE: onoff 0x01
+I (391382) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (392982) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (392992) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,392662,0x0001,0x0065,127,0,0x8202
+I (392992) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (393002) EXAMPLE: onoff 0x00
+I (393002) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (394152) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (394162) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,393830,0x0001,0x0065,127,0,0x8202
+I (394162) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (394162) EXAMPLE: onoff 0x01
+I (394172) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (395862) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (395872) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,395544,0x0001,0x0065,127,0,0x8202
+I (395872) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (395882) EXAMPLE: onoff 0x00
+I (395882) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (397032) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (397042) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,396710,0x0001,0x0065,127,0,0x8202
+I (397042) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (397042) EXAMPLE: onoff 0x01
+I (397052) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (398742) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (398752) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,398419,0x0001,0x0065,127,0,0x8202
+I (398752) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (398752) EXAMPLE: onoff 0x00
+I (398762) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (399862) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (399882) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,399546,0x0001,0x0065,127,0,0x8202
+I (399882) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (399882) EXAMPLE: onoff 0x01
+I (399882) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (401352) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (401362) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,401032,0x0001,0x0065,127,0,0x8202
+I (401362) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (401372) EXAMPLE: onoff 0x00
+I (401372) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+W (402292) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (402302) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,401973,0x0001,0x0065,127,0,0x8202
+I (402302) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (402312) EXAMPLE: onoff 0x01
+I (402312) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff ON
+W (403832) BLE_MESH: No outbound bearer found, inbound bearer 1
+I (403842) EXAMPLE: event 0x00, opcode 0x8202, src 0x0001, dst 0x0065
+MSG,403510,0x0001,0x0065,127,0,0x8202
+I (403842) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (403842) EXAMPLE: onoff 0x00
+I (403852) EXAMPLE: Recv onoff message (unicast 0x0065), element index 0, onoff OFF
+
+--- NOTE: Logging is disabled and file log.onoff_server.20261204150456.txt has been closed
+
+
+
+for this level: IT IS NOT WORING ON THE DISTANCE OF 14 METERS NONE OF THE MESSAGES WERE SENT 

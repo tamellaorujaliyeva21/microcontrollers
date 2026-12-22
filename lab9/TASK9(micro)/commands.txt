@@ -1,0 +1,10 @@
+idf.py -p COM6 build flash monitor
+
+
+idf.py fullclean
+
+
+cd D:\esp32s3\lab9\board_A
+
+
+idf.py -p COM6 erase-flash

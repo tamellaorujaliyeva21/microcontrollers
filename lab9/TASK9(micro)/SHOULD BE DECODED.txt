@@ -1,0 +1,2 @@
+I (160683) SENSOR_A: published 37.40 C: 52 82 0A 9C 0E
+I (170683) SENSOR_A: published 37.40 C: 52 82 0A 9C 0E
